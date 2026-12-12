@@ -122,11 +122,13 @@ def main():
             notes.append(f"{d['name']}: 旧国が決まっていません(地方不明)")
         elif pr["id"] not in p2r:
             notes.append(f"{d['name']}: 旧国 {pr['name']} が province_to_region にありません(地方不明)")
-    # config に書いた藩の QID が、実際のデータに無い(書き間違い、または Wikidata 側で藩主職が消えた)
+    # config に書いた藩の QID が、実際のデータに無い(書き間違い、または Wikidata 側で藩主職が消えた・統合された)。
+    # Wikidata を直すと普通に起こるので error にはしない(使われない設定が残るだけで、データは正しく作れる)。
     for key in ("province_overrides", "seat_overrides", "branch_domains"):
-        for q in CONFIG.get(key, {}):
+        for q, v in CONFIG.get(key, {}).items():
             if q not in D:
-                errors.append(f"config {key}: {q} が domains.json にありません")
+                name = v.get("name") if isinstance(v, dict) else None
+                notes.append(f"config {key}: {name or q}({q})は今のデータにありません(使われない設定です。不要なら削除)")
     for q, v in CONFIG.get("province_overrides", {}).items():
         if v["province"] not in p2r:
             errors.append(f"config province_overrides {q}: 旧国 {v['province']} が province_to_region にありません")
