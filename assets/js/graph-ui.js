@@ -1,11 +1,11 @@
-/* 藩別の家系図(tree.html)と全体の家系図(all.html)で共有する、見た目と詳細パネル・氏の強調・検索。 */
+/* 藩別の家系図(tree.html)と全体の家系図(all.html)で共有する、見た目と詳細パネル・藩の強調・検索。 */
 (function (root) {
-  const { el, wikipediaUrl, wikidataUrl, CLAN_SOURCE_LABEL, domainsByRegion, provinceName } = Han;
+  const { el, wikipediaUrl, wikidataUrl, domainsByRegion, provinceName } = Han;
 
   const INK = "#2a2622", EDGE = "#a39a86", VERMILION = "#b43a2c", INDIGO = "#223a5e", GOLD = "#a8801f";
 
   // Cytoscape のスタイル。色は data(fill)/data(border) から読む(藩ごとの色はモデル側で決める)。
-  // 藩主でない人物(実父・祖先)は灰色+破線、氏が確定のノードは金、推定のノードは薄い金の破線、要確認は朱の二重枠。
+  // 藩主でない人物(実父・祖先)は灰色+破線、要確認は朱の二重枠。
   function style(opts) {
     const taxi = !(opts && opts.curved);
     // round: 人物を丸で描く(全体の系図用)。丸の中に「藩・代+名前」は収まらないので、名前は丸の下に出す。
@@ -34,8 +34,6 @@
       { selector: "node[?nonRuler]", style: { "border-style": "dashed", "color": "#555" } },
       { selector: "node[hidden > 0]", style: { "border-width": 3 } },
       { selector: "node[?warn]", style: { "border-width": 3.5, "border-style": "double", "border-color": VERMILION } },
-      { selector: "node.hl", style: { "background-color": "#f4d98a", "border-color": GOLD, "border-width": 3, "border-style": "solid" } },
-      { selector: "node.hl-inferred", style: { "background-color": "#fbefc9", "border-color": GOLD, "border-width": 3, "border-style": "dashed" } },
       { selector: "node.hl-domain", style: { "border-width": 3.5, "border-color": INDIGO, "border-style": "solid" } },
       { selector: "node.dim, node.faded", style: { "opacity": 0.22 } },
       { selector: "node:selected", style: { "border-width": 4, "border-color": INDIGO, "border-style": "solid",
@@ -50,12 +48,6 @@
       { selector: "edge[?flagged]", style: { "width": 3, "line-color": VERMILION } },
       { selector: "edge.dim, edge.faded", style: { "opacity": 0.12 } },
     ].concat(round);
-  }
-
-  function fillClanSelect(model, select) {
-    [...model.clans.values()].sort((a, b) => b.members.size - a.members.size).forEach((c) => {
-      select.append(el("option", { value: c.id, text: c.name + " (" + c.members.size + ")" }));
-    });
   }
 
   // 藩の選択欄。地方ごとの optgroup に分け、藩名に旧国を添える(同名・似た名の藩を見分けるため)。
@@ -82,19 +74,12 @@
     domainsByRegion(data).forEach((g) => select.append(el("option", { value: g.region, text: g.region + "(" + g.domains.length + "藩)" })));
   }
 
-  // 氏・藩による強調。強調に当たらないノードは薄くする。
+  // 藩による強調。その藩に在任したことがある人(転封で入った藩主も含む)を強調し、ほかは薄くする。
   function applyHighlight(cy, model, sel) {
-    cy.elements().removeClass("hl hl-inferred hl-domain dim");
-    const clan = sel.clanId, dom = sel.domainId;
-    if (!clan && !dom) return;
-    cy.nodes().forEach((n) => {
-      const id = n.id();
-      const okClan = !clan || n.data("clanIds").includes(clan);
-      const okDom = !dom || model.ruledDomain(id, dom);   // その藩に在任したことがある人(転封で入った藩主も含む)
-      if (okClan && okDom) {
-        n.addClass(clan ? (n.data("clanSource") === "wikidata" ? "hl" : "hl-inferred") : "hl-domain");
-      } else n.addClass("dim");
-    });
+    cy.elements().removeClass("hl-domain dim");
+    const dom = sel.domainId;
+    if (!dom) return;
+    cy.nodes().forEach((n) => n.addClass(model.ruledDomain(n.id(), dom) ? "hl-domain" : "dim"));
     cy.edges().forEach((e) => { if (e.source().hasClass("dim") || e.target().hasClass("dim")) e.addClass("dim"); });
   }
 
@@ -137,16 +122,6 @@
     if (d) box.append(el("p", { class: "sub", text: [d.region, provinceName(d)].filter(Boolean).join(" ・ ") }));
     if (l.image) box.append(imageBlock(l));
 
-    const clanText = l.clans.length
-      ? l.clans.map((c) => c.name).join("・")
-      : "不明";
-    const row = el("p", {}, [el("span", { class: "k", text: "氏 " }), clanText]);
-    if (l.clans.length) {
-      const src = CLAN_SOURCE_LABEL[l.clan_source] || "出所不明";
-      row.append(" ", el("span", { class: "tag" + (l.clan_source === "wikidata" ? "" : " uncertain"), text: src }));
-    }
-    box.append(row);
-
     const warnings = model.warningsFor(id);
     if (warnings.length) {
       const ul = el("ul", { class: "warnings" });
@@ -154,7 +129,6 @@
       box.append(el("h4", { text: "要確認" }), ul);
     }
     const acts = ((ctx && ctx.actions) || []).slice();   // 呼び出し側の配列を書き換えないようコピーする
-    if (l.clans.length) acts.push({ text: "この氏を強調", onclick: () => ctx.onClan && ctx.onClan(l.clans[0].id) });
     if (acts.length) {
       const btns = el("div", { class: "buttons" });
       acts.forEach((a) => btns.append(el("button", { type: "button", class: "btn", text: a.text, onclick: a.onclick })));
@@ -183,5 +157,5 @@
     return has;
   }
 
-  root.Han.GraphUI = { syncAdoptionUI, style, fillClanSelect, fillDomainSelect, fillRegionSelect, applyHighlight, renderInfo, bindSearch, imageBlock };
+  root.Han.GraphUI = { syncAdoptionUI, style, fillDomainSelect, fillRegionSelect, applyHighlight, renderInfo, bindSearch, imageBlock };
 })(window);

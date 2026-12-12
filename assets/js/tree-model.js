@@ -40,16 +40,6 @@
     const warningsBySubject = new Map();
     data.warnings.forEach((w) => push(warningsBySubject, w.subject, w));
 
-    // 氏 → 所属する人物。推定(inferred_name / inherited_father)は別に数える。
-    const clans = new Map();
-    data.lords.forEach((l) => {
-      l.clans.forEach((c) => {
-        if (!clans.has(c.id)) clans.set(c.id, { id: c.id, name: c.name, members: new Set(), certain: new Set() });
-        const rec = clans.get(c.id);
-        rec.members.add(l.id);
-        if (l.clan_source === "wikidata") rec.certain.add(l.id);
-      });
-    });
 
     function holders(domainId) {
       const seen = new Set();
@@ -133,7 +123,7 @@
       const c = colorOf(l.id);
       const img = opts && opts.images ? thumbUrl(l) : null;
       const d = { id: l.id, nonRuler: !l.has_tenure, warn: hasWarn(l.id), fill: c.fill, border: c.border,
-                  clanIds: l.clans.map((x) => x.id), clanSource: l.clan_source || "none", hasImg: !!img };
+                  hasImg: !!img };
       if (img) d.img = img;
       return d;
     }
@@ -267,7 +257,7 @@
       return data.lords.filter((l) => l.name.includes(q) || (l.gen_label || "").includes(q)).slice(0, limit || 12);
     }
 
-    return { thumbUrl, lords, domains, colors, tenuresByLord, tenuresByDomain, parents, children, clans, holders, neighbors,
+    return { thumbUrl, lords, domains, colors, tenuresByLord, tenuresByDomain, parents, children, holders, neighbors,
              warningsFor, ancestors, nodeLabel, elements, components, islands, packCircles, primaryTenure,
              isRuler, ruledDomain, regionOfLord, search };
   }

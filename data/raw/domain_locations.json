@@ -137,8 +137,10 @@
   "Q10863341",
   "Q10863342",
   "Q10863343",
+  "Q10863344",
   "Q10863345",
   "Q10863346",
+  "Q10863351",
   "Q10863353",
   "Q10863355",
   "Q10863356",
@@ -197,6 +199,7 @@
   "Q10863423",
   "Q10863425",
   "Q10863426",
+  "Q10863428",
   "Q10863430",
   "Q10863431",
   "Q10863433",
@@ -230,6 +233,7 @@
   "Q10863473",
   "Q10863474",
   "Q10863475",
+  "Q10863476",
   "Q10863477",
   "Q10863479",
   "Q10863480",
@@ -249,11 +253,13 @@
   "Q10863497",
   "Q10863498",
   "Q10863499",
+  "Q10863500",
   "Q10863501",
   "Q10863502",
   "Q10863503",
   "Q10863504",
   "Q10863505",
+  "Q10863506",
   "Q10863507",
   "Q10863508",
   "Q10863509",
@@ -263,6 +269,8 @@
   "Q10863516",
   "Q10863517",
   "Q10863523",
+  "Q10863524",
+  "Q10863525",
   "Q10863526",
   "Q10863527",
   "Q10863528",
@@ -271,9 +279,11 @@
   "Q10863532",
   "Q10863534",
   "Q10863535",
+  "Q10863536",
   "Q10863537",
   "Q10863538",
   "Q10863539",
+  "Q10863540",
   "Q10863541",
   "Q10863542",
   "Q10863544",
@@ -281,6 +291,7 @@
   "Q10863546",
   "Q10863547",
   "Q10863548",
+  "Q10863550",
   "Q10863551",
   "Q10863553",
   "Q10863554",
@@ -323,6 +334,7 @@
   "Q12589487",
   "Q12603905",
   "Q12608573",
+  "Q12609769",
   "Q12626275",
   "Q12681092",
   "Q12832700",
@@ -331,9 +343,9 @@
   "Q141654758",
   "Q141654775",
   "Q141654806",
-  "Q141661613",
   "Q141732613",
   "Q141732683",
+  "Q141732722",
   "Q141732887",
   "Q141733522",
   "Q141737697",
@@ -341,9 +353,14 @@
   "Q141737782",
   "Q141737862",
   "Q141786081",
+  "Q141945147",
+  "Q142534219",
+  "Q142534278",
+  "Q142534525",
   "Q16180027",
   "Q16282184",
   "Q17224733",
+  "Q17227786",
   "Q18669712",
   "Q18710354",
   "Q1893606",
@@ -1128,6 +1145,11 @@
    "locLabel": "下野国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q10863344",
+   "loc": "http://www.wikidata.org/entity/Q858076",
+   "locLabel": "甲斐国"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q10863345",
    "loc": "http://www.wikidata.org/entity/Q864166",
    "locLabel": "伊勢国"
@@ -1136,6 +1158,11 @@
    "domain": "http://www.wikidata.org/entity/Q10863346",
    "loc": "http://www.wikidata.org/entity/Q864053",
    "locLabel": "紀伊国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q10863351",
+   "loc": "http://www.wikidata.org/entity/Q864170",
+   "locLabel": "駿河国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q10863353",
@@ -1413,12 +1440,7 @@
    "locLabel": "三河国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q10863430",
-   "loc": "http://www.wikidata.org/entity/Q864166",
-   "locLabel": "伊勢国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q10863433",
+   "domain": "http://www.wikidata.org/entity/Q10863428",
    "loc": "http://www.wikidata.org/entity/Q907398",
    "locLabel": "武蔵国"
   },
@@ -1433,14 +1455,14 @@
    "locLabel": "若狭国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q1140943",
-   "loc": "http://www.wikidata.org/entity/Q1047134",
-   "locLabel": "豊前国"
+   "domain": "http://www.wikidata.org/entity/Q10863430",
+   "loc": "http://www.wikidata.org/entity/Q864166",
+   "locLabel": "伊勢国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q1141203",
-   "loc": "http://www.wikidata.org/entity/Q965029",
-   "locLabel": "安芸国"
+   "domain": "http://www.wikidata.org/entity/Q10863433",
+   "loc": "http://www.wikidata.org/entity/Q907398",
+   "locLabel": "武蔵国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q10863434",
@@ -1593,6 +1615,11 @@
    "locLabel": "播磨国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q10863476",
+   "loc": "http://www.wikidata.org/entity/Q11621281",
+   "locLabel": "蒲原郡"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q10863477",
    "loc": "http://www.wikidata.org/entity/Q768158",
    "locLabel": "三河国"
@@ -1713,6 +1740,11 @@
    "locLabel": "三河国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q10863506",
+   "loc": "http://www.wikidata.org/entity/Q1053732",
+   "locLabel": "相模国"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q10863508",
    "loc": "http://www.wikidata.org/entity/Q1055394",
    "locLabel": "上総国"
@@ -1751,6 +1783,16 @@
    "domain": "http://www.wikidata.org/entity/Q10863523",
    "loc": "http://www.wikidata.org/entity/Q864156",
    "locLabel": "美濃国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q10863524",
+   "loc": "http://www.wikidata.org/entity/Q1053695",
+   "locLabel": "下総国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q10863525",
+   "loc": "http://www.wikidata.org/entity/Q1053044",
+   "locLabel": "安房国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q10863526",
@@ -1793,6 +1835,11 @@
    "locLabel": "大和国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q10863536",
+   "loc": "http://www.wikidata.org/entity/Q1053695",
+   "locLabel": "下総国"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q10863537",
    "loc": "http://www.wikidata.org/entity/Q843882",
    "locLabel": "近江国"
@@ -1806,6 +1853,11 @@
    "domain": "http://www.wikidata.org/entity/Q10863539",
    "loc": "http://www.wikidata.org/entity/Q1047523",
    "locLabel": "播磨国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q10863540",
+   "loc": "http://www.wikidata.org/entity/Q1053699",
+   "locLabel": "下野国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q10863541",
@@ -1853,24 +1905,19 @@
    "locLabel": "常陸国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q11449814",
-   "loc": "http://www.wikidata.org/entity/Q1053699",
-   "locLabel": "下野国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q109359686",
-   "loc": "http://www.wikidata.org/entity/Q864159",
-   "locLabel": "筑後国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q109570669",
-   "loc": "http://www.wikidata.org/entity/Q864166",
-   "locLabel": "伊勢国"
-  },
-  {
    "domain": "http://www.wikidata.org/entity/Q208766",
    "loc": "http://www.wikidata.org/entity/Q1047664",
    "locLabel": "筑前国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q1140943",
+   "loc": "http://www.wikidata.org/entity/Q1047134",
+   "locLabel": "豊前国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q1141203",
+   "loc": "http://www.wikidata.org/entity/Q965029",
+   "locLabel": "安芸国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q1189704",
@@ -2063,94 +2110,9 @@
    "locLabel": "常陸国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q3034453",
-   "loc": "http://www.wikidata.org/entity/Q906926",
-   "locLabel": "肥前国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034453",
-   "loc": "http://www.wikidata.org/entity/Q1052938",
-   "locLabel": "壱岐国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034454",
-   "loc": "http://www.wikidata.org/entity/Q1053044",
-   "locLabel": "安房国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034455",
-   "loc": "http://www.wikidata.org/entity/Q259705",
-   "locLabel": "肥後国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034456",
-   "loc": "http://www.wikidata.org/entity/Q1048864",
-   "locLabel": "遠江国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034458",
-   "loc": "http://www.wikidata.org/entity/Q864156",
-   "locLabel": "美濃国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034461",
-   "loc": "http://www.wikidata.org/entity/Q1055353",
-   "locLabel": "常陸国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034464",
-   "loc": "http://www.wikidata.org/entity/Q906926",
-   "locLabel": "肥前国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034465",
-   "loc": "http://www.wikidata.org/entity/Q907398",
-   "locLabel": "武蔵国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034467",
-   "loc": "http://www.wikidata.org/entity/Q907398",
-   "locLabel": "武蔵国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034469",
-   "loc": "http://www.wikidata.org/entity/Q1047117",
-   "locLabel": "和泉国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034472",
-   "loc": "http://www.wikidata.org/entity/Q864166",
-   "locLabel": "伊勢国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034473",
-   "loc": "http://www.wikidata.org/entity/Q768158",
-   "locLabel": "三河国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034474",
-   "loc": "http://www.wikidata.org/entity/Q864148",
-   "locLabel": "豊後国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034475",
-   "loc": "http://www.wikidata.org/entity/Q1053695",
-   "locLabel": "下総国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034477",
+   "domain": "http://www.wikidata.org/entity/Q11449814",
    "loc": "http://www.wikidata.org/entity/Q1053699",
    "locLabel": "下野国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034496",
-   "loc": "http://www.wikidata.org/entity/Q1053699",
-   "locLabel": "下野国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q3034498",
-   "loc": "http://www.wikidata.org/entity/Q1054331",
-   "locLabel": "丹後国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q11490464",
@@ -2213,9 +2175,19 @@
    "locLabel": "因幡国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q16180027",
+   "loc": "http://www.wikidata.org/entity/Q3297721",
+   "locLabel": "陸奥国"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q17224733",
    "loc": "http://www.wikidata.org/entity/Q864148",
    "locLabel": "豊後国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q17227786",
+   "loc": "http://www.wikidata.org/entity/Q857330",
+   "locLabel": "土佐国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q18669712",
@@ -2226,6 +2198,21 @@
    "domain": "http://www.wikidata.org/entity/Q27506184",
    "loc": "http://www.wikidata.org/entity/Q909101",
    "locLabel": "三池郡"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q109359686",
+   "loc": "http://www.wikidata.org/entity/Q864159",
+   "locLabel": "筑後国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q109570669",
+   "loc": "http://www.wikidata.org/entity/Q864166",
+   "locLabel": "伊勢国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q111655770",
+   "loc": "http://www.wikidata.org/entity/Q1155792",
+   "locLabel": "伊達郡"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q123997456",
@@ -2243,9 +2230,9 @@
    "locLabel": "武蔵国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q141732887",
-   "loc": "http://www.wikidata.org/entity/Q907829",
-   "locLabel": "伊予国"
+   "domain": "http://www.wikidata.org/entity/Q141732722",
+   "loc": "http://www.wikidata.org/entity/Q768158",
+   "locLabel": "三河国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q141733522",
@@ -2278,6 +2265,26 @@
    "locLabel": "近江国"
   },
   {
+   "domain": "http://www.wikidata.org/entity/Q141945147",
+   "loc": "http://www.wikidata.org/entity/Q259705",
+   "locLabel": "肥後国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q142534219",
+   "loc": "http://www.wikidata.org/entity/Q1055394",
+   "locLabel": "上総国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q142534278",
+   "loc": "http://www.wikidata.org/entity/Q1055394",
+   "locLabel": "上総国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q142534525",
+   "loc": "http://www.wikidata.org/entity/Q858076",
+   "locLabel": "甲斐国"
+  },
+  {
    "domain": "http://www.wikidata.org/entity/Q369285",
    "loc": "http://www.wikidata.org/entity/Q1055394",
    "locLabel": "上総国"
@@ -2306,6 +2313,11 @@
    "domain": "http://www.wikidata.org/entity/Q676187",
    "loc": "http://www.wikidata.org/entity/Q667475",
    "locLabel": "薩摩国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q743925",
+   "loc": "http://www.wikidata.org/entity/Q906926",
+   "locLabel": "肥前国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q743925",
@@ -2488,54 +2500,94 @@
    "locLabel": "陸奥国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q909259",
-   "loc": "http://www.wikidata.org/entity/Q907389",
-   "locLabel": "陸奥国"
+   "domain": "http://www.wikidata.org/entity/Q3034453",
+   "loc": "http://www.wikidata.org/entity/Q906926",
+   "locLabel": "肥前国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q909278",
-   "loc": "http://www.wikidata.org/entity/Q1049113",
-   "locLabel": "備後国"
+   "domain": "http://www.wikidata.org/entity/Q3034453",
+   "loc": "http://www.wikidata.org/entity/Q1052938",
+   "locLabel": "壱岐国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q909294",
-   "loc": "http://www.wikidata.org/entity/Q907389",
-   "locLabel": "陸奥国"
+   "domain": "http://www.wikidata.org/entity/Q3034454",
+   "loc": "http://www.wikidata.org/entity/Q1053044",
+   "locLabel": "安房国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q909548",
-   "loc": "http://www.wikidata.org/entity/Q907829",
-   "locLabel": "伊予国"
+   "domain": "http://www.wikidata.org/entity/Q3034455",
+   "loc": "http://www.wikidata.org/entity/Q259705",
+   "locLabel": "肥後国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q910993",
+   "domain": "http://www.wikidata.org/entity/Q3034456",
+   "loc": "http://www.wikidata.org/entity/Q1048864",
+   "locLabel": "遠江国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034458",
+   "loc": "http://www.wikidata.org/entity/Q864156",
+   "locLabel": "美濃国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034461",
+   "loc": "http://www.wikidata.org/entity/Q1055353",
+   "locLabel": "常陸国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034464",
+   "loc": "http://www.wikidata.org/entity/Q906926",
+   "locLabel": "肥前国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034465",
+   "loc": "http://www.wikidata.org/entity/Q907398",
+   "locLabel": "武蔵国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034467",
+   "loc": "http://www.wikidata.org/entity/Q907398",
+   "locLabel": "武蔵国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034469",
+   "loc": "http://www.wikidata.org/entity/Q1047117",
+   "locLabel": "和泉国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034472",
+   "loc": "http://www.wikidata.org/entity/Q864166",
+   "locLabel": "伊勢国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034473",
+   "loc": "http://www.wikidata.org/entity/Q768158",
+   "locLabel": "三河国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034474",
+   "loc": "http://www.wikidata.org/entity/Q864148",
+   "locLabel": "豊後国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q3034475",
    "loc": "http://www.wikidata.org/entity/Q1053695",
    "locLabel": "下総国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q988476",
-   "loc": "http://www.wikidata.org/entity/Q289250",
-   "locLabel": "信濃国"
+   "domain": "http://www.wikidata.org/entity/Q3034477",
+   "loc": "http://www.wikidata.org/entity/Q1053699",
+   "locLabel": "下野国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q988499",
-   "loc": "http://www.wikidata.org/entity/Q289250",
-   "locLabel": "信濃国"
+   "domain": "http://www.wikidata.org/entity/Q3034496",
+   "loc": "http://www.wikidata.org/entity/Q1053699",
+   "locLabel": "下野国"
   },
   {
-   "domain": "http://www.wikidata.org/entity/Q994102",
-   "loc": "http://www.wikidata.org/entity/Q907829",
-   "locLabel": "伊予国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q997369",
-   "loc": "http://www.wikidata.org/entity/Q1053695",
-   "locLabel": "下総国"
-  },
-  {
-   "domain": "http://www.wikidata.org/entity/Q997403",
-   "loc": "http://www.wikidata.org/entity/Q843882",
-   "locLabel": "近江国"
+   "domain": "http://www.wikidata.org/entity/Q3034498",
+   "loc": "http://www.wikidata.org/entity/Q1054331",
+   "locLabel": "丹後国"
   },
   {
    "domain": "http://www.wikidata.org/entity/Q3034502",
@@ -2731,6 +2783,56 @@
    "domain": "http://www.wikidata.org/entity/Q56120902",
    "loc": "http://www.wikidata.org/entity/Q1047144",
    "locLabel": "越前国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q909259",
+   "loc": "http://www.wikidata.org/entity/Q907389",
+   "locLabel": "陸奥国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q909278",
+   "loc": "http://www.wikidata.org/entity/Q1049113",
+   "locLabel": "備後国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q909294",
+   "loc": "http://www.wikidata.org/entity/Q907389",
+   "locLabel": "陸奥国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q909548",
+   "loc": "http://www.wikidata.org/entity/Q907829",
+   "locLabel": "伊予国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q910993",
+   "loc": "http://www.wikidata.org/entity/Q1053695",
+   "locLabel": "下総国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q988476",
+   "loc": "http://www.wikidata.org/entity/Q289250",
+   "locLabel": "信濃国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q988499",
+   "loc": "http://www.wikidata.org/entity/Q289250",
+   "locLabel": "信濃国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q994102",
+   "loc": "http://www.wikidata.org/entity/Q907829",
+   "locLabel": "伊予国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q997369",
+   "loc": "http://www.wikidata.org/entity/Q1053695",
+   "locLabel": "下総国"
+  },
+  {
+   "domain": "http://www.wikidata.org/entity/Q997403",
+   "loc": "http://www.wikidata.org/entity/Q843882",
+   "locLabel": "近江国"
   }
  ]
 }

@@ -34,12 +34,13 @@
       <label class="field">地方<select id="region"></select></label>
       <label class="check"><input type="checkbox" id="showFaces" checked> 藩主の肖像をマーカーに表示</label>
     </section>
-    <section class="card">
-      <h2>藩主の氏で色分け</h2>
-      <div id="legend" class="legend-btns"></div>
-      <button type="button" class="btn" id="clearClan">強調を解除</button>
-      <p class="sub">氏をクリックすると、その氏の藩だけを強調します。縁が破線のマーカーは、氏が名前・実父からの推定、または位置が概略・仮置きです。</p>
-    </section>
+    <details class="card" open><summary>凡例</summary>
+      <ul class="legend">
+        <li><span class="chip" style="background:#c9573f;border-color:#7a2a1c"></span>この年に藩主がいる藩(肖像があれば肖像を重ねて表示)</li>
+        <li><span class="chip" style="background:#fff;border-color:#6f6f6f"></span>藩の存続期間内だが、在任者データなし</li>
+        <li><span class="chip" style="background:#fff;border-color:#6f6f6f;border-style:dashed"></span>縁が破線: 位置が概略・仮置き(城・陣屋の座標ではない)</li>
+      </ul>
+    </details>
     <p id="kyukokuNote" class="sub" hidden>旧国境のデータ(data/kyukoku.geojson)は未取得です。<code>python scripts/fetch_kyukoku.py</code> で取得できます。</p>
     <details class="card"><summary>座標がなく地図に出せない藩(<span id="missingCount"></span>)</summary>
       <ul id="missing" class="lords"></ul>

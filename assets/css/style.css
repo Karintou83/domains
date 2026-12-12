@@ -130,7 +130,7 @@ ul.lords { list-style:none; margin:.3rem 0; padding:0; font-size:.84rem; } ul.lo
 .ord { display:inline-block; min-width:2.5rem; color:var(--muted); font-size:.78rem; }
 #detail h3 { margin:.1rem 0 .4rem; font-family:var(--serif); font-size:1.25rem; letter-spacing:.08em; } #detail h4 { margin:.9rem 0 .25rem; }
 .warn-note { color:var(--vermilion); font-size:.85rem; }
-/* 顔写真マーカー: 白い縁の円形。外側のリングが氏の色(--c) */
+/* 顔写真マーカー: 白い縁の円形。外側のリングがマーカーの色(--c) */
 .face-icon span { display:block; width:var(--s,44px); height:var(--s,44px); border-radius:50%; border:var(--b,3px) solid #fff; background-size:cover; background-position:center top; background-color:#fff; box-shadow:0 0 0 2.5px var(--c,#777), 0 3px 8px rgba(30,20,0,.4); }
 .playrow { display:flex; align-items:center; justify-content:space-between; gap:.5rem; margin:.3rem 0 .2rem; }
 .playrow .btn.play { margin:0; min-width:5.6rem; background:var(--vermilion); border-color:var(--vermilion); color:#fff; }

@@ -1,12 +1,6 @@
 [
  {
   "level": "warn",
-  "kind": "branch_parent_no_coord",
-  "subject": "Q10863382",
-  "message": "大聖寺新田藩: 本藩 大聖寺藩 に座標が無いため、地図に出せません"
- },
- {
-  "level": "warn",
   "kind": "coord_missing",
   "subject": "Q1073005",
   "message": "麻田藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
@@ -134,12 +128,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q10863264",
-  "message": "揖斐藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q10863265",
   "message": "板橋藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -260,12 +248,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q10863382",
-  "message": "大聖寺新田藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q10863383",
   "message": "小久保藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -284,12 +266,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q10863403",
-  "message": "蔵王堂藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q10863408",
   "message": "高井藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -304,12 +280,6 @@
   "kind": "coord_missing",
   "subject": "Q10863414",
   "message": "高徳藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
-  "subject": "Q10863420",
-  "message": "摂津中島藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
  {
   "level": "warn",
@@ -416,6 +386,12 @@
  {
   "level": "warn",
   "kind": "coord_missing",
+  "subject": "Q10863506",
+  "message": "深見藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
+ },
+ {
+  "level": "warn",
+  "kind": "coord_missing",
   "subject": "Q10863516",
   "message": "美濃脇坂藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -448,6 +424,12 @@
   "kind": "coord_missing",
   "subject": "Q10863532",
   "message": "吉江藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
+ },
+ {
+  "level": "warn",
+  "kind": "coord_missing",
+  "subject": "Q10863540",
+  "message": "下野山川藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
  {
   "level": "warn",
@@ -500,12 +482,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q111655770",
-  "message": "下手渡藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q114397604",
   "message": "伊予吉田藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -548,8 +524,8 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q141654715",
-  "message": "岩崎藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
+  "subject": "Q12609769",
+  "message": "湯本藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
  {
   "level": "warn",
@@ -572,12 +548,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q141661613",
-  "message": "湯本藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q141732613",
   "message": "野本藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -586,6 +556,12 @@
   "kind": "coord_missing",
   "subject": "Q141732683",
   "message": "東方藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
+ },
+ {
+  "level": "warn",
+  "kind": "coord_missing",
+  "subject": "Q141732887",
+  "message": "Q141732887: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
  {
   "level": "warn",
@@ -638,12 +614,6 @@
  {
   "level": "warn",
   "kind": "coord_missing",
-  "subject": "Q3034431",
-  "message": "大聖寺藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
   "subject": "Q3034442",
   "message": "花房藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
@@ -652,12 +622,6 @@
   "kind": "coord_missing",
   "subject": "Q3034458",
   "message": "加納藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
- },
- {
-  "level": "warn",
-  "kind": "coord_missing",
-  "subject": "Q3034477",
-  "message": "黒羽藩: 座標を取得できません(藩の座標 P625、本部所在地 P159、首都 P36、所在地 P131 の郡・市町村のいずれにも座標が無い。所在地が令制国だけの藩は、国の中心では粗すぎるため使っていません)"
  },
  {
   "level": "warn",
@@ -710,32 +674,23 @@
  {
   "level": "warn",
   "kind": "domain_position_mismatch",
-  "subject": "Q123997456",
-  "message": "鹿奴藩: 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141737845'] / 藩→役職: ['Q141733594'])",
+  "subject": "Q1040575",
+  "message": "請西藩: 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q142534309'] / 藩→役職: ['Q141694061', 'Q142534309'])",
   "positions": [
-   "Q141737845"
+   "Q142534309"
   ],
   "back": [
-   "Q141733594"
+   "Q141694061",
+   "Q142534309"
   ]
  },
  {
   "level": "warn",
   "kind": "domain_position_mismatch",
-  "subject": "Q141732613",
-  "message": "野本藩: 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732701'] / 藩→役職: [])",
+  "subject": "Q141732887",
+  "message": "Q141732887: 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732946'] / 藩→役職: [])",
   "positions": [
-   "Q141732701"
-  ],
-  "back": []
- },
- {
-  "level": "warn",
-  "kind": "domain_position_mismatch",
-  "subject": "Q141732683",
-  "message": "東方藩: 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732700'] / 藩→役職: [])",
-  "positions": [
-   "Q141732700"
+   "Q141732946"
   ],
   "back": []
  },
@@ -864,6 +819,12 @@
   "kind": "lord_no_father",
   "subject": "Q10860072",
   "message": "本庄道堅: 実父(P22)がありません"
+ },
+ {
+  "level": "warn",
+  "kind": "lord_no_father",
+  "subject": "Q10860095",
+  "message": "牧野忠泰: 実父(P22)がありません"
  },
  {
   "level": "warn",
@@ -1008,6 +969,12 @@
   "kind": "lord_no_father",
   "subject": "Q11423550",
   "message": "土方雄豊: 実父(P22)がありません"
+ },
+ {
+  "level": "warn",
+  "kind": "lord_no_father",
+  "subject": "Q11425381",
+  "message": "坂本重治: 実父(P22)がありません"
  },
  {
   "level": "warn",
@@ -1210,6 +1177,12 @@
  {
   "level": "warn",
   "kind": "lord_no_father",
+  "subject": "Q11482626",
+  "message": "平岡道弘: 実父(P22)がありません"
+ },
+ {
+  "level": "warn",
+  "kind": "lord_no_father",
   "subject": "Q11495562",
   "message": "成瀬正典: 実父(P22)がありません"
  },
@@ -1223,7 +1196,7 @@
   "level": "warn",
   "kind": "lord_no_father",
   "subject": "Q11502209",
-  "message": "新庄直ハツ: 実父(P22)がありません"
+  "message": "新庄直𩑛: 実父(P22)がありません"
  },
  {
   "level": "warn",
@@ -1270,32 +1243,20 @@
  {
   "level": "warn",
   "kind": "lord_no_father",
+  "subject": "Q11533051",
+  "message": "林忠英: 実父(P22)がありません"
+ },
+ {
+  "level": "warn",
+  "kind": "lord_no_father",
   "subject": "Q11534365",
   "message": "柳沢保卓: 実父(P22)がありません"
  },
  {
   "level": "warn",
   "kind": "lord_no_father",
-  "subject": "Q11534376",
-  "message": "柳沢信有: 実父(P22)がありません"
- },
- {
-  "level": "warn",
-  "kind": "lord_no_father",
-  "subject": "Q11534386",
-  "message": "柳沢光被: 実父(P22)がありません"
- },
- {
-  "level": "warn",
-  "kind": "lord_no_father",
   "subject": "Q11534420",
   "message": "柳沢里世: 実父(P22)がありません"
- },
- {
-  "level": "warn",
-  "kind": "lord_no_father",
-  "subject": "Q11534423",
-  "message": "柳沢里旭: 実父(P22)がありません"
  },
  {
   "level": "warn",
@@ -1420,12 +1381,6 @@
  {
   "level": "warn",
   "kind": "lord_no_father",
-  "subject": "Q11644157",
-  "message": "酒井忠経: 実父(P22)がありません"
- },
- {
-  "level": "warn",
-  "kind": "lord_no_father",
   "subject": "Q11670089",
   "message": "高木正善: 実父(P22)がありません"
  },
@@ -1522,12 +1477,6 @@
  {
   "level": "warn",
   "kind": "lord_no_father",
-  "subject": "Q7400591",
-  "message": "岡部長職: 実父(P22)がありません"
- },
- {
-  "level": "warn",
-  "kind": "lord_no_father",
   "subject": "Q8054929",
   "message": "米倉昌寿: 実父(P22)がありません"
  },
@@ -1560,12 +1509,6 @@
   "kind": "multiple_fathers",
   "subject": "Q10862100",
   "message": "戸田宗光: 実父が複数あります(戸田綱光、戸田実光、正親町三条実興)"
- },
- {
-  "level": "warn",
-  "kind": "multiple_fathers",
-  "subject": "Q10862120",
-  "message": "戸田忠時: 実父が複数あります(戸田忠継、Q141794049)"
  },
  {
   "level": "warn",
@@ -1756,12 +1699,6 @@
  {
   "level": "warn",
   "kind": "multiple_fathers",
-  "subject": "Q672741",
-  "message": "德川家達: 実父が複数あります(徳川家茂、徳川慶頼)"
- },
- {
-  "level": "warn",
-  "kind": "multiple_fathers",
   "subject": "Q6959828",
   "message": "内藤信成: 実父が複数あります(松平広忠、嶋田景信)"
  },
@@ -1803,15 +1740,9 @@
  },
  {
   "level": "warn",
-  "kind": "p22_without_p40",
-  "subject": "Q11516784",
-  "message": "三浦朗次 の実父が 有馬徳純 ですが、父側に P40 がありません"
- },
- {
-  "level": "warn",
   "kind": "p39_p1308_mismatch",
-  "subject": "Q11161255",
-  "message": "井伊直幸: 彦根藩主 の在任年が P39=1755–1789 / P1308=1754–1755 で食い違います(要文献確認)"
+  "subject": "Q10517531",
+  "message": "有馬道純: 丸岡藩主 の在任年が P39=1863–1864 / P1308=1855–1871 で食い違います(要文献確認)"
  },
  {
   "level": "warn",
@@ -1824,6 +1755,12 @@
   "kind": "p39_p1308_mismatch",
   "subject": "Q11413061",
   "message": "吉川経幹: 岩国藩主 の在任年が P39=1844–1868 / P1308=1868–1868 で食い違います(要文献確認)"
+ },
+ {
+  "level": "warn",
+  "kind": "p39_p1308_mismatch",
+  "subject": "Q11425381",
+  "message": "坂本重治: 深見藩主 の在任年が P39=1862–1867 / P1308=1682–1687 で食い違います(要文献確認)"
  },
  {
   "level": "warn",
@@ -1852,8 +1789,20 @@
  {
   "level": "warn",
   "kind": "p39_p1308_mismatch",
+  "subject": "Q5369127",
+  "message": "松平家清: 八幡山藩主 の在任年が P39=1591–1601 / P1308=1590–1601 で食い違います(要文献確認)"
+ },
+ {
+  "level": "warn",
+  "kind": "p39_p1308_mismatch",
   "subject": "Q5994900",
   "message": "井伊直勝: 彦根藩主 の在任年が P39=1608–1615 / P1308=1606–1615 で食い違います(要文献確認)"
+ },
+ {
+  "level": "warn",
+  "kind": "p39_p1308_mismatch",
+  "subject": "Q6638511",
+  "message": "松平頼之: 守山藩主 の在任年が P39=1869–1870 / P1308=1869–1871 で食い違います(要文献確認)"
  },
  {
   "level": "warn",
@@ -1866,12 +1815,6 @@
   "kind": "p40_without_p22",
   "subject": "Q10565523",
   "message": "水野忠鼎 の子として P40 にありますが、水野忠寛 側に P22 がありません"
- },
- {
-  "level": "warn",
-  "kind": "p40_without_p22",
-  "subject": "Q10862120",
-  "message": "戸田忠継 の子として P40 にありますが、戸田忠時 側に P22 がありません"
  },
  {
   "level": "warn",
@@ -1906,8 +1849,8 @@
  {
   "level": "warn",
   "kind": "p40_without_p22",
-  "subject": "Q672741",
-  "message": "徳川家茂 の子として P40 にありますが、德川家達 側に P22 がありません"
+  "subject": "Q8081574",
+  "message": "大久保教義 の子として P40 にありますが、大久保忠礼 側に P22 がありません"
  },
  {
   "level": "warn",
@@ -1960,8 +1903,20 @@
  {
   "level": "warn",
   "kind": "province_missing",
+  "subject": "Q10863500",
+  "message": "松川藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
+ },
+ {
+  "level": "warn",
+  "kind": "province_missing",
   "subject": "Q10863507",
   "message": "深谷藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
+ },
+ {
+  "level": "warn",
+  "kind": "province_missing",
+  "subject": "Q10863550",
+  "message": "茂木藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
  },
  {
   "level": "warn",
@@ -2038,6 +1993,12 @@
  {
   "level": "warn",
   "kind": "province_missing",
+  "subject": "Q141732887",
+  "message": "Q141732887: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
+ },
+ {
+  "level": "warn",
+  "kind": "province_missing",
   "subject": "Q16282184",
   "message": "高島藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
  },
@@ -2052,6 +2013,12 @@
   "kind": "province_missing",
   "subject": "Q613073",
   "message": "清末藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
+ },
+ {
+  "level": "warn",
+  "kind": "province_override_conflict",
+  "subject": "Q16180027",
+  "message": "斗南藩: config の province_overrides は陸奥国ですが、Wikidata では陸奥国です(要確認)"
  },
  {
   "level": "warn",
@@ -2164,12 +2131,6 @@
  {
   "level": "info",
   "kind": "coord_approx",
-  "subject": "Q10863237",
-  "message": "伊勢上野藩: 首都(上野村)の座標で代用した概略位置です"
- },
- {
-  "level": "info",
-  "kind": "coord_approx",
   "subject": "Q10863241",
   "message": "伊勢崎藩: 本部所在地(城・陣屋)の所在地(伊勢崎市)の座標で代用した概略位置です"
  },
@@ -2232,12 +2193,6 @@
   "kind": "coord_approx",
   "subject": "Q10863282",
   "message": "綾部藩: 首都(綾部市)の座標で代用した概略位置です"
- },
- {
-  "level": "info",
-  "kind": "coord_approx",
-  "subject": "Q10863284",
-  "message": "茨木藩: 首都(茨木市)の座標で代用した概略位置です"
  },
  {
   "level": "info",
@@ -2382,12 +2337,6 @@
   "kind": "coord_approx",
   "subject": "Q10863366",
   "message": "下総山川藩: 首都(山川村)の座標で代用した概略位置です"
- },
- {
-  "level": "info",
-  "kind": "coord_approx",
-  "subject": "Q10863377",
-  "message": "園部藩: 首都(園部町)の座標で代用した概略位置です"
  },
  {
   "level": "info",
@@ -2542,12 +2491,6 @@
  {
   "level": "info",
   "kind": "coord_approx",
-  "subject": "Q10863470",
-  "message": "長沼藩: 本部所在地(城・陣屋)の所在地(長野市)の座標で代用した概略位置です"
- },
- {
-  "level": "info",
-  "kind": "coord_approx",
   "subject": "Q10863473",
   "message": "鶴舞藩: 首都(鶴舞町)の座標で代用した概略位置です"
  },
@@ -2644,6 +2587,12 @@
  {
   "level": "info",
   "kind": "coord_approx",
+  "subject": "Q10863525",
+  "message": "船形藩: 首都(船形町)の座標で代用した概略位置です"
+ },
+ {
+  "level": "info",
+  "kind": "coord_approx",
   "subject": "Q10863526",
   "message": "藤井藩: 首都(藤井村)の座標で代用した概略位置です"
  },
@@ -2692,14 +2641,20 @@
  {
   "level": "info",
   "kind": "coord_approx",
-  "subject": "Q10863551",
-  "message": "谷村藩: 首都(谷村町)の座標で代用した概略位置です"
+  "subject": "Q10863550",
+  "message": "茂木藩: 首都(茂木町)の座標で代用した概略位置です"
  },
  {
   "level": "info",
   "kind": "coord_approx",
   "subject": "Q10863554",
   "message": "龍ヶ崎藩: 首都(龍ケ崎市)の座標で代用した概略位置です"
+ },
+ {
+  "level": "info",
+  "kind": "coord_approx",
+  "subject": "Q111655770",
+  "message": "下手渡藩: 本部所在地(城・陣屋)の所在地(伊達市)の座標で代用した概略位置です"
  },
  {
   "level": "info",
@@ -2718,6 +2673,12 @@
   "kind": "coord_approx",
   "subject": "Q12681092",
   "message": "広瀬藩: 首都(広瀬町)の座標で代用した概略位置です"
+ },
+ {
+  "level": "info",
+  "kind": "coord_approx",
+  "subject": "Q141654715",
+  "message": "岩崎藩: 本部所在地(城・陣屋)の所在地(湯沢市)の座標で代用した概略位置です"
  },
  {
   "level": "info",
@@ -2855,7 +2816,7 @@
   "level": "info",
   "kind": "coord_approx",
   "subject": "Q3034568",
-  "message": "柳本藩: 首都(柳本町)の座標で代用した概略位置です"
+  "message": "柳本藩: 本部所在地(城・陣屋)の所在地(天理市)の座標で代用した概略位置です"
  },
  {
   "level": "info",
@@ -2926,6 +2887,18 @@
  {
   "level": "info",
   "kind": "coord_branch",
+  "subject": "Q10863344",
+  "message": "甲府新田藩: 本藩 甲府藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
+ },
+ {
+  "level": "info",
+  "kind": "coord_branch",
+  "subject": "Q10863382",
+  "message": "大聖寺新田藩: 本藩 大聖寺藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
+ },
+ {
+  "level": "info",
+  "kind": "coord_branch",
   "subject": "Q109359721",
   "message": "広島新田藩: 本藩 広島藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
  },
@@ -2986,12 +2959,6 @@
  {
   "level": "info",
   "kind": "coord_branch",
-  "subject": "Q141732887",
-  "message": "松山新田藩: 本藩 伊予松山藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
- },
- {
-  "level": "info",
-  "kind": "coord_branch",
   "subject": "Q141733522",
   "message": "松江新田藩: 本藩 松江藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
  },
@@ -3006,6 +2973,12 @@
   "kind": "coord_branch",
   "subject": "Q141737862",
   "message": "鳥取新田藩: 本藩 鳥取藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
+ },
+ {
+  "level": "info",
+  "kind": "coord_branch",
+  "subject": "Q142534525",
+  "message": "甲府新田藩: 本藩 甲府藩 の座標を便宜的に使っています(陣屋の位置ではありません)"
  },
  {
   "level": "info",
@@ -3034,6 +3007,12 @@
  {
   "level": "info",
   "kind": "domain_duplicate_name",
+  "subject": "Q10863344",
+  "message": "同名の藩項目が複数あります: 甲府新田藩"
+ },
+ {
+  "level": "info",
+  "kind": "domain_duplicate_name",
   "subject": "Q10863417",
   "message": "同名の藩項目が複数あります: 高田藩"
  },
@@ -3048,6 +3027,12 @@
   "kind": "domain_duplicate_name",
   "subject": "Q141737862",
   "message": "同名の藩項目が複数あります: 鳥取新田藩"
+ },
+ {
+  "level": "info",
+  "kind": "domain_duplicate_name",
+  "subject": "Q142534525",
+  "message": "同名の藩項目が複数あります: 甲府新田藩"
  },
  {
   "level": "info",
@@ -3264,22 +3249,6 @@
  {
   "level": "info",
   "kind": "multiple_stints",
-  "subject": "Q11451595",
-  "message": "安部信発: 岡部藩主 に在任声明が2件(再任、または重複入力)",
-  "spans": [
-   [
-    1863,
-    1868
-   ],
-   [
-    1868,
-    1871
-   ]
-  ]
- },
- {
-  "level": "info",
-  "kind": "multiple_stints",
   "subject": "Q11459092",
   "message": "小出吉英: 出石藩主 に在任声明が2件(再任、または重複入力)",
   "spans": [
@@ -3386,22 +3355,6 @@
    [
     1616,
     1619
-   ]
-  ]
- },
- {
-  "level": "info",
-  "kind": "multiple_stints",
-  "subject": "Q11605990",
-  "message": "細川興貫: 谷田部藩主 に在任声明が2件(再任、または重複入力)",
-  "spans": [
-   [
-    1852,
-    1871
-   ],
-   [
-    1871,
-    1871
    ]
   ]
  },
@@ -3569,22 +3522,6 @@
   "level": "info",
   "kind": "multiple_stints",
   "subject": "Q8012981",
-  "message": "阿部正静: 棚倉藩主 に在任声明が2件(再任、または重複入力)",
-  "spans": [
-   [
-    1866,
-    1868
-   ],
-   [
-    1868,
-    1868
-   ]
-  ]
- },
- {
-  "level": "info",
-  "kind": "multiple_stints",
-  "subject": "Q8012981",
   "message": "阿部正静: 白河藩主 に在任声明が2件(再任、または重複入力)",
   "spans": [
    [
@@ -3600,16 +3537,16 @@
  {
   "level": "info",
   "kind": "multiple_stints",
-  "subject": "Q8081736",
-  "message": "太田資美: 松尾藩主 に在任声明が2件(再任、または重複入力)",
+  "subject": "Q8012981",
+  "message": "阿部正静: 棚倉藩主 に在任声明が2件(再任、または重複入力)",
   "spans": [
    [
-    1868,
-    1871
+    1866,
+    1868
    ],
    [
-    1871,
-    1871
+    1868,
+    1868
    ]
   ]
  },
@@ -3635,7 +3572,7 @@
   "level": "info",
   "kind": "p1039_skipped",
   "subject": "Q11921506",
-  "message": "P1038の関係 Q11921506(孫（男性）) 1件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
+  "message": "P1038の関係 Q11921506(孫（男性）) 2件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
  },
  {
   "level": "info",
@@ -3725,7 +3662,7 @@
   "level": "info",
   "kind": "p1039_skipped",
   "subject": "Q3752578",
-  "message": "P1038の関係 Q3752578(娘婿) 22件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
+  "message": "P1038の関係 Q3752578(娘婿) 23件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
  },
  {
   "level": "info",
@@ -3755,25 +3692,13 @@
   "level": "info",
   "kind": "p1039_skipped",
   "subject": "Q9238344",
-  "message": "P1038の関係 Q9238344(祖父) 10件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
+  "message": "P1038の関係 Q9238344(祖父) 11件は養子関係ではないため辺にしていません(養子関係として扱うなら config.json の p1039_roles で指定)"
  },
  {
   "level": "info",
   "kind": "p1308_count_mismatch",
   "subject": "Q10729485",
   "message": "松平乗真: 奥殿藩主 の在任声明数が P39=1 / P1308=2 で異なります"
- },
- {
-  "level": "info",
-  "kind": "p1308_count_mismatch",
-  "subject": "Q11161221",
-  "message": "井伊直定: 彦根藩主 の在任声明数が P39=2 / P1308=1 で異なります"
- },
- {
-  "level": "info",
-  "kind": "p1308_count_mismatch",
-  "subject": "Q11161255",
-  "message": "井伊直幸: 彦根藩主 の在任声明数が P39=1 / P1308=2 で異なります"
  },
  {
   "level": "info",
@@ -3790,20 +3715,8 @@
  {
   "level": "info",
   "kind": "p1308_count_mismatch",
-  "subject": "Q11451595",
-  "message": "安部信発: 岡部藩主 の在任声明数が P39=2 / P1308=1 で異なります"
- },
- {
-  "level": "info",
-  "kind": "p1308_count_mismatch",
   "subject": "Q11605976",
   "message": "細川興元: 谷田部藩主 の在任声明数が P39=2 / P1308=1 で異なります"
- },
- {
-  "level": "info",
-  "kind": "p1308_count_mismatch",
-  "subject": "Q11605990",
-  "message": "細川興貫: 谷田部藩主 の在任声明数が P39=2 / P1308=1 で異なります"
  },
  {
   "level": "info",
@@ -3828,30 +3741,6 @@
   "kind": "p1308_count_mismatch",
   "subject": "Q8514326",
   "message": "松前章広: 松前藩主 の在任声明数が P39=1 / P1308=2 で異なります"
- },
- {
-  "level": "info",
-  "kind": "p22_without_p40",
-  "subject": "Q11459507",
-  "message": "小堀政峯 の実父 小堀政養 側に P40 がありません"
- },
- {
-  "level": "info",
-  "kind": "p22_without_p40",
-  "subject": "Q141640638",
-  "message": "松平頼純 の実父 father of 松平頼純 側に P40 がありません"
- },
- {
-  "level": "info",
-  "kind": "p22_without_p40",
-  "subject": "Q141794049",
-  "message": "戸田忠時 の実父 Q141794049 側に P40 がありません"
- },
- {
-  "level": "info",
-  "kind": "p22_without_p40",
-  "subject": "Q29410909",
-  "message": "藤堂高英 の実父 藤堂高清 側に P40 がありません"
  },
  {
   "level": "info",
@@ -3886,6 +3775,12 @@
  {
   "level": "info",
   "kind": "seat_ambiguous",
+  "subject": "Q1067698",
+  "message": "対馬府中藩: 座標候補が複数あり先頭を採用 (金石城, 桟原城)"
+ },
+ {
+  "level": "info",
+  "kind": "seat_ambiguous",
   "subject": "Q10863297",
   "message": "上有知藩: 座標候補が複数あり先頭を採用 (小倉山城, 鉈尾山城)"
  },
@@ -3894,5 +3789,11 @@
   "kind": "seat_ambiguous",
   "subject": "Q10863374",
   "message": "佐野藩: 座標候補が複数あり先頭を採用 (佐野城, 佐野陣屋)"
+ },
+ {
+  "level": "info",
+  "kind": "seat_ambiguous",
+  "subject": "Q876267",
+  "message": "長州藩: 座標候補が複数あり先頭を採用 (萩城, 山口城)"
  }
 ]

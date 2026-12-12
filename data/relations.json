@@ -81,8 +81,8 @@
   "source": "Q11670091",
   "target": "Q11670089",
   "type": "adoption",
-  "rel": "Q20746742",
-  "rel_label": "養親",
+  "rel": "Q20746725",
+  "rel_label": "養男子",
   "flags": [
    "adoption_root"
   ]
@@ -3795,6 +3795,13 @@
   "flags": []
  },
  {
+  "id": "blood:Q109678713:Q10521158",
+  "source": "Q109678713",
+  "target": "Q10521158",
+  "type": "blood",
+  "flags": []
+ },
+ {
   "id": "blood:Q109678713:Q845447",
   "source": "Q109678713",
   "target": "Q845447",
@@ -3805,6 +3812,13 @@
   "id": "blood:Q109679023:Q1062738",
   "source": "Q109679023",
   "target": "Q1062738",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q109921507:Q110946608",
+  "source": "Q109921507",
+  "target": "Q110946608",
   "type": "blood",
   "flags": []
  },
@@ -8472,7 +8486,9 @@
   "source": "Q11432007",
   "target": "Q8081574",
   "type": "blood",
-  "flags": []
+  "flags": [
+   "p40_only"
+  ]
  },
  {
   "id": "blood:Q11432007:Q8081580",
@@ -9354,9 +9370,7 @@
   "source": "Q11459507",
   "target": "Q11459502",
   "type": "blood",
-  "flags": [
-   "p22_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q11459510:Q11459503",
@@ -9842,6 +9856,13 @@
   "flags": []
  },
  {
+  "id": "blood:Q11473886:Q7400591",
+  "source": "Q11473886",
+  "target": "Q7400591",
+  "type": "blood",
+  "flags": []
+ },
+ {
   "id": "blood:Q11473887:Q11473826",
   "source": "Q11473887",
   "target": "Q11473826",
@@ -10322,9 +10343,7 @@
   "source": "Q11516784",
   "target": "Q11356463",
   "type": "blood",
-  "flags": [
-   "p22_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q11516786:Q11516841",
@@ -12322,6 +12341,27 @@
   "flags": []
  },
  {
+  "id": "blood:Q11533049:Q2412891",
+  "source": "Q11533049",
+  "target": "Q2412891",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q11533051:Q11533047",
+  "source": "Q11533051",
+  "target": "Q11533047",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q11533051:Q11533049",
+  "source": "Q11533051",
+  "target": "Q11533049",
+  "type": "blood",
+  "flags": []
+ },
+ {
   "id": "blood:Q11534364:Q11364748",
   "source": "Q11534364",
   "target": "Q11364748",
@@ -12353,6 +12393,13 @@
   "id": "blood:Q11534364:Q11546092",
   "source": "Q11534364",
   "target": "Q11546092",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q11534365:Q11534376",
+  "source": "Q11534365",
+  "target": "Q11534376",
   "type": "blood",
   "flags": []
  },
@@ -12395,6 +12442,13 @@
   "id": "blood:Q11534372:Q11534394",
   "source": "Q11534372",
   "target": "Q11534394",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q11534376:Q11534386",
+  "source": "Q11534376",
+  "target": "Q11534386",
   "type": "blood",
   "flags": []
  },
@@ -18176,6 +18230,13 @@
   "flags": []
  },
  {
+  "id": "blood:Q136296059:Q4352847",
+  "source": "Q136296059",
+  "target": "Q4352847",
+  "type": "blood",
+  "flags": []
+ },
+ {
   "id": "blood:Q136533607:Q136535523",
   "source": "Q136533607",
   "target": "Q136535523",
@@ -18355,9 +18416,7 @@
   "source": "Q141640638",
   "target": "Q6993673",
   "type": "blood",
-  "flags": [
-   "p22_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q141655378:Q8513920",
@@ -18588,9 +18647,7 @@
   "source": "Q141680434",
   "target": "Q10862120",
   "type": "blood",
-  "flags": [
-   "p40_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q141680434:Q3530227",
@@ -19216,6 +19273,13 @@
   "flags": []
  },
  {
+  "id": "blood:Q141740095:Q142534942",
+  "source": "Q141740095",
+  "target": "Q142534942",
+  "type": "blood",
+  "flags": []
+ },
+ {
   "id": "blood:Q141740096:Q8514449",
   "source": "Q141740096",
   "target": "Q8514449",
@@ -19503,15 +19567,6 @@
   "flags": []
  },
  {
-  "id": "blood:Q141794049:Q10862120",
-  "source": "Q141794049",
-  "target": "Q10862120",
-  "type": "blood",
-  "flags": [
-   "p22_only"
-  ]
- },
- {
   "id": "blood:Q141794051:Q10522675",
   "source": "Q141794051",
   "target": "Q10522675",
@@ -19557,6 +19612,13 @@
   "id": "blood:Q141924102:Q141924039",
   "source": "Q141924102",
   "target": "Q141924039",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q142534942:Q11534423",
+  "source": "Q142534942",
+  "target": "Q11534423",
   "type": "blood",
   "flags": []
  },
@@ -20134,9 +20196,7 @@
   "source": "Q29410909",
   "target": "Q115586800",
   "type": "blood",
-  "flags": [
-   "p22_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q2948444:Q8514073",
@@ -20886,15 +20946,6 @@
   "target": "Q11379290",
   "type": "blood",
   "flags": []
- },
- {
-  "id": "blood:Q348466:Q672741",
-  "source": "Q348466",
-  "target": "Q672741",
-  "type": "blood",
-  "flags": [
-   "p40_only"
-  ]
  },
  {
   "id": "blood:Q3530226:Q3530228",
@@ -22085,6 +22136,13 @@
   "id": "blood:Q6455258:Q11668863",
   "source": "Q6455258",
   "target": "Q11668863",
+  "type": "blood",
+  "flags": []
+ },
+ {
+  "id": "blood:Q6463917:Q11644157",
+  "source": "Q6463917",
+  "target": "Q11644157",
   "type": "blood",
   "flags": []
  },
@@ -26320,9 +26378,7 @@
   "source": "Q860214",
   "target": "Q20038495",
   "type": "blood",
-  "flags": [
-   "p40_only"
-  ]
+  "flags": []
  },
  {
   "id": "blood:Q860214:Q4666427",

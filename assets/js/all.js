@@ -51,16 +51,14 @@
     ];
   }
 
-  // 一覧での強調: 選んだ藩に在任した人、選んだ氏の人を含む島を金の縁にし、ほかを薄くする。
+  // 一覧での強調: 選んだ藩に在任した人を含む島を金の縁にし、ほかを薄くする。
   function highlightIslands() {
-    const clan = $("clan").value, dom = $("domain").value;
+    const dom = $("domain").value;
     cy.nodes().removeClass("hl dim");
-    if (!clan && !dom) return;
-    const c = clan && model.clans.get(clan);
+    if (!dom) return;
     cy.nodes().forEach((n) => {
       const isl = islandById.get(n.id());
-      const ok = isl.members.some((id) => (!c || c.members.has(id)) && (!dom || model.ruledDomain(id, dom)));
-      n.addClass(ok ? "hl" : "dim");
+      n.addClass(isl.members.some((id) => model.ruledDomain(id, dom)) ? "hl" : "dim");
     });
   }
 
@@ -110,7 +108,7 @@
 
   function highlight() {
     if (state.mode === "islands") highlightIslands();
-    else UI.applyHighlight(cy, model, { clanId: $("clan").value, domainId: $("domain").value });
+    else UI.applyHighlight(cy, model, { domainId: $("domain").value });
   }
 
   // 選んだ人物とその直接の親族以外を薄くして、つながりを追いやすくする
@@ -126,7 +124,6 @@
     const l = model.lords.get(id);
     const t = model.primaryTenure(id);
     UI.renderInfo($("info"), model, id, {
-      onClan: (clanId) => { $("clan").value = clanId; highlight(); },
       links: [{ text: "藩別の家系図で見る", href: "tree.html?" + (t ? "domain=" + encodeURIComponent(t.domain) + "&" : "") + "lord=" + encodeURIComponent(l.id) },
              ].concat(t ? [{ text: "地図で見る", href: "map.html?lord=" + encodeURIComponent(l.id) }] : []),
     });
@@ -178,7 +175,6 @@
     islands.forEach((isl) => isl.members.forEach((id) => islandOf.set(id, isl.id)));
     UI.syncAdoptionUI(data);
     UI.fillRegionSelect(data, $("region"));
-    UI.fillClanSelect(model, $("clan"));
 
     cy = cytoscape({ container: $("cy"), elements: [], style: islandStyle(), wheelSensitivity: 0.3,
                      minZoom: 0.03, maxZoom: 2.5, boxSelectionEnabled: false, textureOnViewport: true });
@@ -188,7 +184,6 @@
     });
     cy.on("tap", (ev) => { if (ev.target === cy && state.mode === "family") { clearFocus(); syncUrl(); } });
 
-    $("clan").addEventListener("change", highlight);
     $("domain").addEventListener("change", () => {
       highlight();
       const dom = $("domain").value;
