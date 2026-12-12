@@ -150,7 +150,6 @@ def main():
         nc = [d["name"] for d in ds if not d.get("coord")]
         print(f"  {r}: {len(ds)} / {len(ls)} / {len(nc)}" + (f"({'・'.join(nc[:8])}{'…' if len(nc) > 8 else ''})" if nc else ""))
     print("旧国の出所:", dict(Counter(d.get("province_source") or "none" for d in domains)))
-    print("氏の出所(藩主):", dict(Counter(l["clan_source"] or "none" for l in rulers)))
     approx = [d["name"] for d in domains if (d.get("coord") or {}).get("precision") == "approx"]
     print(f"座標なし: {sum(1 for d in domains if not d.get('coord'))}  概略位置: {len(approx)}")
     print(f"実父が複数ある人物: {len(multi)}")

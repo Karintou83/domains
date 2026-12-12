@@ -21,12 +21,9 @@
     cy.fit(cy.elements(), 40);
   }
 
-  function highlight() { UI.applyHighlight(cy, model, { clanId: $("clan").value }); }
-
   function redraw() {
     cy.elements().remove();
     cy.add(model.elements(visible, opts()));
-    highlight();
     layout();
     $("count").textContent = cy.nodes().length + " 人 / " + cy.edges().length + " 本";
   }
@@ -62,7 +59,6 @@
     const t = model.primaryTenure(id);
     UI.renderInfo($("info"), model, id, {
       actions: hidden > 0 ? [{ text: "親族を展開 (+" + hidden + ")", onclick: () => expand(id) }] : [],
-      onClan: (clanId) => { $("clan").value = clanId; highlight(); },
       // 「地図で見る」は藩主だけ(地図は藩の位置に藩主を出すもので、藩主でない人物には行き先が無いため)。
       links: (t ? [{ text: "地図で見る", href: "map.html?lord=" + encodeURIComponent(l.id) }] : [])
         .concat([{ text: "全体の系図で見る", href: "all.html?lord=" + encodeURIComponent(l.id) }]),
@@ -102,7 +98,6 @@
     model = TreeModel.build(data);
     UI.syncAdoptionUI(data);
     UI.fillDomainSelect(model, data, $("domain"), false);
-    UI.fillClanSelect(model, $("clan"));
 
     cy = cytoscape({ container: $("cy"), elements: [], style: UI.style(), wheelSensitivity: 0.3,
                      minZoom: 0.1, maxZoom: 2.5, boxSelectionEnabled: false });
@@ -111,7 +106,6 @@
     cy.on("tap", (ev) => { if (ev.target === cy) { cy.nodes().unselect(); $("info").replaceChildren(el("p", { class: "sub", text: "人物をクリックすると詳細を表示します。" })); } });
 
     $("domain").addEventListener("change", () => showDomain($("domain").value));
-    $("clan").addEventListener("change", highlight);
     $("gens").addEventListener("change", () => showDomain(state.domainId));
     $("showAdoption").addEventListener("change", () => showDomain(state.domainId));
     $("showImages").addEventListener("change", redraw);
@@ -119,13 +113,6 @@
       visible.add(l.id);
       redraw();
       select(l.id, true);
-    });
-    $("clanAdd").addEventListener("click", () => {
-      const c = model.clans.get($("clan").value);
-      if (!c) return;
-      // 全国では同じ氏の人物が多いので、藩主だけを加える(実父・祖先までは広げない)。
-      c.members.forEach((id) => { if (model.isRuler(id)) visible.add(id); });
-      redraw();
     });
     $("reset").addEventListener("click", () => showDomain(state.domainId));
 

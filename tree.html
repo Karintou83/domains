@@ -28,11 +28,6 @@
       <label class="check"><input type="checkbox" id="showImages" checked> 肖像を表示</label>
     </section>
     <section class="card">
-      <h2>氏で強調</h2>
-      <label class="field"><select id="clan"><option value="">(なし)</option></select></label>
-      <button type="button" class="btn" id="clanAdd">この氏の藩主を追加</button>
-    </section>
-    <section class="card">
       <h2>名前で探す</h2>
       <label class="field"><input type="search" id="q" placeholder="例: 島津斉彬" autocomplete="off"></label>
       <ul id="results" class="results"></ul>
@@ -48,8 +43,6 @@
         <li data-adoption><span class="swatch dotted"></span>養子(点線・矢印は養親→養子)。実父がデータに無い人に限り、養親とつないでいます(実父子ではありません)</li>
         <li data-adoption><span class="swatch dashed"></span>婿養子(破線)</li>
         <li><span class="box ext"></span>藩主でない人物(藩主の実父・祖先。灰色・破線)</li>
-        <li><span class="box hl"></span>氏が確定(Wikidata)</li>
-        <li><span class="box hli"></span>氏は推定(名前・実父から)</li>
         <li><span class="box warn"></span>⚠ データ上の要確認あり(朱の二重枠)</li>
         <li><span class="box img"></span>顔写真つきの人物は肖像(Wikimedia Commons)。作者・ライセンスは人物をクリックで表示、<a href="credits.html">一覧</a></li>
         <li>ノードの色は、その人が藩主を務めた藩(最初の藩)を表します</li>
@@ -61,7 +54,7 @@
 </main>
 <footer class="site">
   データ: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>(CC0)。人物名のリンクは日本語版Wikipedia。
-  氏の「推定」は名前や実父からの機械的な推定で、確定情報ではありません。肖像は <a href="credits.html">Wikimedia Commons(作者・ライセンス一覧)</a>。 <span id="generated"></span>
+  肖像は <a href="credits.html">Wikimedia Commons(作者・ライセンス一覧)</a>。 <span id="generated"></span>
 </footer>
 <script src="assets/js/common.js"></script>
 <script src="assets/js/tree-model.js"></script>

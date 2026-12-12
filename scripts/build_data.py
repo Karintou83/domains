@@ -87,12 +87,11 @@ SELECT ?domain ?prop ?seat ?seatLabel ?coord WHERE {{
 
 # 在任は statement ノード(p:/ps:/pq:)で取る。修飾子(年・前任・後任)は声明に付いているため。
 Q_P39 = f"""
-SELECT ?st ?person ?personLabel ?pos ?start ?end ?prev ?next ?clan ?clanLabel WHERE {{
+SELECT ?st ?person ?personLabel ?pos ?start ?end ?prev ?next WHERE {{
   {POS_FILTER}
   ?person p:P39 ?st . ?st ps:P39 ?pos .
   OPTIONAL {{ ?st pq:P580 ?start }}  OPTIONAL {{ ?st pq:P582 ?end }}
   OPTIONAL {{ ?st pq:P1365 ?prev }}  OPTIONAL {{ ?st pq:P1366 ?next }}
-  OPTIONAL {{ ?person wdt:P53 ?clan }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "ja,en". }}
 }}"""
 
@@ -109,14 +108,12 @@ def q_family(ids):
     vals = " ".join(f"wd:{i}" for i in ids)
     return f"""
 SELECT ?person ?kind ?other ?otherLabel ?rel
-       (GROUP_CONCAT(DISTINCT STR(?opos); separator="|") AS ?otherPos)
-       (GROUP_CONCAT(DISTINCT STR(?oclan); separator="|") AS ?otherClan) WHERE {{
+       (GROUP_CONCAT(DISTINCT STR(?opos); separator="|") AS ?otherPos) WHERE {{
   VALUES ?person {{ {vals} }}
   {{ ?person wdt:P22 ?other . BIND("P22" AS ?kind) }}
   UNION {{ ?person wdt:P40 ?other . BIND("P40" AS ?kind) }}
   UNION {{ ?person p:P1038 ?st . ?st ps:P1038 ?other . OPTIONAL {{ ?st pq:P1039 ?rel }} BIND("P1038" AS ?kind) }}
   OPTIONAL {{ ?other wdt:P39 ?opos }}
-  OPTIONAL {{ ?other wdt:P53 ?oclan }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "ja,en". }}
 }} GROUP BY ?person ?kind ?other ?otherLabel ?rel"""
 
@@ -155,14 +152,13 @@ def adopted_by_rows(rows):
 
 
 def q_meta(ids):
-    """日本語版Wikipedia記事名 (sitelink) と氏 (P53)。GROUP BY を使わず行を返し、Python側で畳む
+    """日本語版Wikipedia記事名 (sitelink)。GROUP BY を使わず行を返し、Python側で畳む
     (ラベルサービスと集約の組み合わせは WDQS で不安定なため)。"""
     vals = " ".join(f"wd:{i}" for i in ids)
     return f"""
-SELECT ?item ?itemLabel ?title ?clan ?clanLabel WHERE {{
+SELECT ?item ?itemLabel ?title WHERE {{
   VALUES ?item {{ {vals} }}
   OPTIONAL {{ ?article schema:about ?item ; schema:isPartOf <https://ja.wikipedia.org/> ; schema:name ?title }}
-  OPTIONAL {{ ?item wdt:P53 ?clan }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "ja,en". }}
 }}"""
 
@@ -214,12 +210,11 @@ def q_p39_extra(position):
     """extra_positions(征夷大将軍)の在任。列は Q_P39 と同じにして、build で同じように扱えるようにする。
     役職は ps:P39 に直接書く(BIND で先に ?pos を決めると、WDQS がすべての P39 声明を走査して重くなるため)。"""
     return f"""
-SELECT ?st ?person ?personLabel ?pos ?start ?end ?prev ?next ?clan ?clanLabel WHERE {{
+SELECT ?st ?person ?personLabel ?pos ?start ?end ?prev ?next WHERE {{
   ?person p:P39 ?st . ?st ps:P39 wd:{position} .
   BIND(wd:{position} AS ?pos)
   OPTIONAL {{ ?st pq:P580 ?start }}  OPTIONAL {{ ?st pq:P582 ?end }}
   OPTIONAL {{ ?st pq:P1365 ?prev }}  OPTIONAL {{ ?st pq:P1366 ?next }}
-  OPTIONAL {{ ?person wdt:P53 ?clan }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "ja,en". }}
 }}"""
 
@@ -466,8 +461,7 @@ def update_readme(meta, n_no_coord, n_multi_father, n_adoption):
     path = ROOT / "README.md"
     if not path.exists():
         return
-    c, br, cs = meta["counts"], meta["by_region"], meta["clan_source"]
-    sc = meta.get("clan_inference_selfcheck") or {}
+    c, br = meta["counts"], meta["by_region"]
     lines = [f"現在のデータ({meta['generated_at'][:10]} 生成): 藩 {c['domains']}、人物 {c['lords']}(うち藩主 {c['rulers']})、"
              f"在任 {c['tenures']}、家系の線 {c['relations']}(うち養子の線 {n_adoption})。", "",
              "| 地方 | 藩 | 藩主 | 在任 |", "|---|---:|---:|---:|"]
@@ -477,9 +471,6 @@ def update_readme(meta, n_no_coord, n_multi_father, n_adoption):
             lines.append(f"| {'地方不明' if r == 'unknown' else r} | {v['domains']} | {v['lords']} | {v['tenures']} |")
     lines += ["", f"藩主の数は、その地方の藩に一度でも在任した人数です(転封で複数の地方に数える人がいるので、合計は {c['rulers']} より多くなります)。"
               "関東には江戸幕府(徳川将軍15代)と御三卿を含みます。", "",
-              f"- 氏の出所: Wikidata {cs.get('wikidata', 0)} 人 / 名前から推定 {cs.get('inferred_name', 0)} 人 / "
-              f"実父から継承 {cs.get('inherited_father', 0)} 人 / 不明 {cs.get('none', 0)} 人"
-              + (f"(名前からの推定を、氏が分かっている人物で試すと {sc['evaluated']} 人中 {sc['correct']} 人が一致)" if sc.get("evaluated") else ""),
               f"- 座標が無く地図に出ない藩: {n_no_coord}",
               f"- 実父が2人以上登録されている人物(Wikidata 側の食い違い): {n_multi_father}",
               f"- 家系図から省いた祖先(どの藩主の系統とも合流しない祖先): {meta.get('ancestors_pruned', 0)} 人", ""]
@@ -904,20 +895,14 @@ def build():
         labels_of.setdefault(qid(r["other"]), r.get("otherLabel"))
         if r.get("personLabel"):
             labels_of.setdefault(qid(r["person"]), r["personLabel"])
-    meta = defaultdict(lambda: {"title": None, "clans": {}, "label": None})
+    meta = defaultdict(lambda: {"title": None, "label": None})
     for r in load("meta.json", []):
         m = meta[qid(r["item"])]
         m["label"] = r.get("itemLabel")
         m["title"] = m["title"] or r.get("title")
-        if r.get("clan"):
-            m["clans"][qid(r["clan"])] = r.get("clanLabel")
     have_meta = bool(meta)
     if not have_meta:
-        # meta 未取得でも動くように、P39側の氏(P53)で代用する(Wikipedia記事名は無し)
-        for r in p39:
-            if r.get("clan"):
-                meta[qid(r["person"])]["clans"][qid(r["clan"])] = r.get("clanLabel")
-        warn("warn", "meta_missing", "-", "meta.json が未取得のため、Wikipedia記事名と実父の氏が欠けています")
+        warn("warn", "meta_missing", "-", "meta.json が未取得のため、Wikipedia記事名が欠けています")
 
     # ---------------- relations ----------------
     labels = load_labels()
@@ -1032,7 +1017,6 @@ def build():
     #   "roots" … 実父がデータに無い人(家系図の一番上の人)に限って、養親からの辺を出す。
     #             実父の線で既につながっている養子にまで足すと線が混み合うので、孤立した系統をつなぐ分だけにする。
     #             向きの分からない関係(adoption_unknown)は、誤った親子の向きを描かないよう出さない。
-    # 判定そのもの(adoption)は続ける: 「養子は実父の氏を継がない」という氏の推定で使うため。
     include_adoption = CONFIG.get("include_adoption", True)
     adoption_roots_stats = None
     if include_adoption == "roots":
@@ -1074,36 +1058,6 @@ def build():
     skipped_total = dict(skipped_rel)
     for e in relations:
         e.setdefault("flags", [])
-    adoptees = {e["target"] for e in adoption.values() if e["type"] in ("adoption", "son_in_law")}
-
-    # ---------------- lords (氏: Wikidata → 名前推定 → 実父から継承) ----------------
-    clan_names = {}
-    for p in nodes:
-        for c, lab in meta[p]["clans"].items():
-            clan_names[c] = lab
-    stem_of = {c: (lab or "").removesuffix("氏").removesuffix("家") for c, lab in clan_names.items()}
-    by_stem = defaultdict(Counter)
-    for p in nodes:
-        for c in meta[p]["clans"]:
-            by_stem[stem_of[c]][c] += 1
-    # nodes は set で、並び順が実行ごとに変わる。同数・同じ長さのときの選び方を固定し、結果が揺れないようにする。
-    stems = sorted((s for s in by_stem if s), key=lambda s: (-len(s), s))
-
-    def infer_by_name(name, exclude=None):
-        """名前の先頭が既知の氏の語幹と一致すれば、その氏を返す(最長一致)。
-        exclude: 自己採点用。その人物自身が与えた氏の情報は除いて判定する(leave-one-out)。"""
-        own = Counter(list(meta[exclude]["clans"])) if exclude else Counter()
-        for s in stems:
-            cnt = by_stem[s] - own
-            if cnt and (name or "").startswith(s):
-                return min(cnt.items(), key=lambda kv: (-kv[1], kv[0]))[0]   # 最多の氏。同数なら QID の順
-        return None
-
-    # 推定の精度を、氏が Wikidata にある人物で自己採点する。
-    # 自分自身が根拠になる「カンニング」を避けるため、leave-one-out で評価する。
-    known = [(p, set(meta[p]["clans"])) for p in nodes if meta[p]["clans"]]
-    hit = sum(1 for p, cs in known if infer_by_name(labels_of.get(p), exclude=p) in cs)
-    infer_stats = {"evaluated": len(known), "correct": hit}
 
     father_of = {}
     for (parent, child), _ in blood.items():
@@ -1141,16 +1095,6 @@ def build():
     for t in tenures:
         tenure_by_lord[t["lord"]].append(t)
     for p in sorted(nodes):
-        clans = [{"id": c, "name": lab} for c, lab in meta[p]["clans"].items()]
-        source = "wikidata" if clans else None
-        if not clans:
-            c = infer_by_name(labels_of.get(p))
-            if c:
-                clans, source = [{"id": c, "name": clan_names[c]}], "inferred_name"
-        if not clans and p not in adoptees and father_of.get(p):
-            fc = meta[father_of[p]]["clans"]
-            if fc:
-                clans, source = [{"id": c, "name": lab} for c, lab in fc.items()], "inherited_father"
         ts = sorted(tenure_by_lord.get(p, []), key=lambda t: (t["start"] or 9999, t["ord"] or 0))
 
         def gname(t):
@@ -1162,12 +1106,8 @@ def build():
         primary = next((t["domain"] for t in ts if t["domain"] in domains), None)
         lords[p] = {"id": p, "name": labels_of.get(p) or meta[p]["label"] or p, "wikipedia": meta[p]["title"],
                     "primary_domain": primary, "has_tenure": bool(ts),
-                    "gen_label": gen, "clans": clans, "clan_source": source, "flags": []}
+                    "gen_label": gen, "flags": []}
         lords[p]["image"] = image_of.get(p)
-        if source in ("inferred_name", "inherited_father"):
-            lords[p]["flags"].append("clan_" + source)
-        if not clans:
-            lords[p]["flags"].append("clan_missing")
         if not father_of.get(p) and p in lords_p39:
             lords[p]["flags"].append("no_father")
             warn("warn", "lord_no_father", p, f"{lords[p]['name']}: 実父(P22)がありません")
@@ -1227,7 +1167,6 @@ def build():
         lords = {p: l for p, l in lords.items() if p in keep}
         relations = [e for e in relations if e["source"] in lords and e["target"] in lords]
 
-    nclan = Counter(l["clan_source"] or "none" for l in lords.values())
     # 地方別の藩数・藩主数(index.html に載せる数字)。藩主は「その地方の藩に在任したことがある人」で数えるので、
     # 転封で複数の地方に在任した人は、それぞれの地方に数える(地方の合計は全体の人数より多くなる)。
     regions = CONFIG["regions"] + [None]
@@ -1250,7 +1189,6 @@ def build():
                    "warnings": dict(Counter(w["level"] for w in warnings))},
         "regions": CONFIG["regions"], "by_region": by_region,
         "province_source": dict(Counter(dom["province_source"] or "none" for dom in domains.values())),
-        "clan_source": dict(nclan), "clan_inference_selfcheck": infer_stats,
         "p1038_skipped_non_adoption": skipped_total,
         "p1039_roles": {q: {"label": (labels.get(q) or {}).get("ja"), "role": classify_role(q, labels)} for q in labels},
         "fetched": {"meta": have_meta, "outside_children": have_outside, "gender": have_gender},
@@ -1267,7 +1205,6 @@ def build():
                   sum(1 for e in relations if e["type"] != "blood"))
     report_issues.main()                 # docs/wikidata_issues.md(Wikidata 側で直すとよい点の一覧)も作り直す
     print(f"domains={len(domains)} lords={len(lords)} tenures={len(tenures)} relations={len(relations)}")
-    print("氏の出所:", dict(nclan), "/ 名前推定の自己採点:", infer_stats)
     print("地方別:", {k: v["domains"] for k, v in by_region.items()})
     print("警告:", dict(Counter(w["level"] for w in warnings)))
     for q, v in sorted(labels.items()):

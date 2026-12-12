@@ -1,6 +1,6 @@
-/* 地図ページ。Leaflet で藩の陣屋(城)位置にマーカーを置き、年スライダーで藩主の氏による色分けを切り替える。 */
+/* 地図ページ。Leaflet で藩の陣屋(城)位置にマーカーを置き、年スライダーでその年の藩主を表示する。 */
 (function () {
-  const { el, loadData, showError, wikipediaUrl, wikidataUrl, CLAN_SOURCE_LABEL, regionOf, provinceName } = Han;
+  const { el, loadData, showError, wikipediaUrl, wikidataUrl, regionOf, provinceName } = Han;
   const $ = (id) => document.getElementById(id);
   const PRECISION_LABEL = {
     exact: "藩の所在地の座標(Wikidata P625 または 城・陣屋)",
@@ -19,7 +19,7 @@
   function start(data) {
     const M = Han.MapModel.build(data);
     const [Y0, Y1] = [1590, 1871];
-    const state = { year: 1750, region: "", showFaces: true, clan: "", selected: null };
+    const state = { year: 1750, region: "", showFaces: true, selected: null };
     const thumb = (l) => Han.imageUrl(l.image, 240);
 
     const map = L.map("map", { zoomControl: true }).setView([36.5, 137.5], 5);
@@ -101,33 +101,25 @@
 
     function paint() {
       const y = state.year;
-      const present = new Map(); // 氏 → 数
       let holders = 0, gaps = 0;
       placeable.forEach((d) => {
         const m = markers.get(d.id);
         const st = M.stateAt(d.id, y);
         if (!visible(d) || st.status === "outside") { if (map.hasLayer(m)) map.removeLayer(m); dropFace(d.id); return; }
         if (!map.hasLayer(m)) m.addTo(map);
-        let color = M.NO_CLAN, dashed = d.coord.precision !== "exact", opacity = 0.9, clanId = null;
-        if (st.status === "holder") {
-          holders++;
-          const c = M.clanOf(st.tenure.lord);
-          clanId = c && c.id;
-          if (c) { color = M.clanColor.get(c.id); present.set(c.id, (present.get(c.id) || 0) + 1); }
-          else present.set("", (present.get("") || 0) + 1);
-          if (c && c.source !== "wikidata") dashed = true; // 氏が推定のものは破線の縁で区別
-        } else { gaps++; color = { fill: "#ffffff", border: "#6f6f6f" }; present.set("gap", (present.get("gap") || 0) + 1); }
-        if (state.clan && state.clan !== clanId) opacity = 0.18;
-        m.setStyle({ fillColor: color.fill, color: color.border, fillOpacity: opacity, opacity: opacity > 0.5 ? 1 : 0.35,
+        // 縁が破線のマーカーは、位置が概略・仮置き(城・陣屋の座標ではない)
+        const dashed = d.coord.precision !== "exact", opacity = 0.9;
+        const color = st.status === "holder" ? M.HOLDER : M.GAP;
+        if (st.status === "holder") holders++; else gaps++;
+        m.setStyle({ fillColor: color.fill, color: color.border, fillOpacity: opacity, opacity: 1,
                      dashArray: dashed ? "3 3" : null, weight: d.id === state.selected ? 4 : 2 });
         if (d.id === state.selected) m.bringToFront();
-        // 顔写真: 在任者に表示可能な画像があれば、円形の肖像アイコンを重ねる(縁の色は氏の色)。
+        // 顔写真: 在任者に表示可能な画像があれば、円形の肖像アイコンを重ねる。
         const face = st.status === "holder" ? M.lords.get(st.tenure.lord) : null;
         if (facesOn() && face && face.image && face.image.display) showFace(d, face, color, opacity);
         else dropFace(d.id);
       });
       $("yearLabel").textContent = y + "年";
-      renderLegend(present);
       $("summary").textContent = (state.region || "全国") + "で、この年に存在する藩: " + (holders + gaps) + "(うち在任者データなし " + gaps + ")";
       if (state.selected) renderDetail(state.selected);
     }
@@ -151,22 +143,6 @@
       if (el_) el_.style.opacity = opacity;
     }
 
-    function renderLegend(present) {
-      const box = $("legend"); box.textContent = "";
-      const items = [...present.entries()].sort((a, b) => b[1] - a[1]);
-      items.forEach(([id, n]) => {
-        const label = id === "" ? "氏の情報なし" : id === "gap" ? "在任者データなし" : M.clanName.get(id);
-        const col = id === "" ? M.NO_CLAN : id === "gap" ? { fill: "#fff", border: "#6f6f6f" } : M.clanColor.get(id);
-        const real = id !== "" && id !== "gap";
-        const b = el("button", { type: "button", class: "lg" + (state.clan === id && real ? " on" : ""), "aria-pressed": state.clan === id && real ? "true" : "false",
-          onclick: () => { if (!real) return; state.clan = state.clan === id ? "" : id; paint(); } }, [
-          el("span", { class: "chip", style: "background:" + col.fill + ";border-color:" + col.border }),
-          el("span", { text: label + " " + n }),
-        ]);
-        box.append(b);
-      });
-    }
-
     function select(id) {
       state.selected = id;
       paint();
@@ -180,8 +156,8 @@
       const st = M.stateAt(id, state.year);
       const box = el("div", {}, [el("b", { text: d.name }), el("div", { class: "sub", text: [regionOf(d), provinceName(d)].filter(Boolean).join(" ・ ") })]);
       if (st.status === "holder") {
-        const l = M.lords.get(st.tenure.lord), c = M.clanOf(l.id);
-        box.append(el("div", {}, [state.year + "年: ", lordLink(l, st.tenure), c ? "(" + c.name + ")" : ""]));
+        const l = M.lords.get(st.tenure.lord);
+        box.append(el("div", {}, [state.year + "年: ", lordLink(l, st.tenure)]));
       } else if (st.status === "gap") {
         box.append(el("div", { class: "sub", text: state.year + "年の在任者はデータにありません" }));
       }
@@ -199,10 +175,9 @@
         ? el("p", { class: "sub", text: PRECISION_LABEL[d.coord.precision] + (d.coord.source_label ? "(" + d.coord.source_label + ")" : "") })
         : el("p", { class: "warn-note", text: "この藩は座標のデータがないため、地図上には表示していません。" }));
       if (st.status === "holder") {
-        const l = M.lords.get(st.tenure.lord), c = M.clanOf(l.id);
+        const l = M.lords.get(st.tenure.lord);
         if (l.image) box.append(Han.GraphUI.imageBlock(l));
-        box.append(el("p", {}, [el("b", { text: state.year + "年の藩主: " }), lordLink(l, st.tenure),
-          c ? el("span", { class: "sub", text: "(" + c.name + (c.source !== "wikidata" ? "・" + (CLAN_SOURCE_LABEL[c.source] || "推定") : "") + (c.multiple ? "・複数の氏あり" : "") + ")" }) : el("span", { class: "sub", text: "(氏の情報なし)" })]));
+        box.append(el("p", {}, [el("b", { text: state.year + "年の藩主: " }), lordLink(l, st.tenure)]));
         if (st.others.length) box.append(el("p", { class: "sub", text: "この年に交代: 前任 " + st.others.map((t) => M.lords.get(t.lord).name).join("、") }));
       } else if (st.status === "gap") {
         box.append(el("p", { class: "warn-note", text: state.year + "年の在任者はデータにありません(Wikidata 上の空白)。" }));
@@ -372,7 +347,6 @@
       if (state.region) p.set("region", state.region); else p.delete("region");
       history.replaceState(null, "", "?" + p.toString());
     }
-    $("clearClan").addEventListener("click", () => { state.clan = ""; paint(); });
 
     // URL の指定を反映する: ?region=地方名 / ?domain=藩のQID / ?lord=人物のQID / ?year=年。
     // 家系図ページの「地図で見る」「この藩を地図で見る」から来たときに、その藩を選び、その人が藩主だった年に合わせる。

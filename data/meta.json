@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-30T05:54:46+00:00",
+ "generated_at": "2026-12-12T15:48:09+00:00",
  "source": "Wikidata (CC0). 日本語版Wikipediaへのリンクを出典として残す",
  "counts": {
   "domains": 496,
@@ -75,16 +75,6 @@
   "wikidata_p131": 29,
   "config": 42,
   "config_district": 7
- },
- "clan_source": {
-  "inferred_name": 2702,
-  "wikidata": 429,
-  "none": 1113,
-  "inherited_father": 12
- },
- "clan_inference_selfcheck": {
-  "evaluated": 459,
-  "correct": 249
  },
  "p1038_skipped_non_adoption": {
   "Q12160962": 5,

@@ -1,6 +1,6 @@
 # Wikidata 側で直すとよい点の一覧
 
-このファイルは `scripts/report_issues.py` が `data/warnings.json` から自動で作ります(手で直さない)。データ生成: 2026-10-30。リンクは Wikidata の項目です。
+このファイルは `scripts/report_issues.py` が `data/warnings.json` から自動で作ります(手で直さない)。データ生成: 2026-12-12。リンクは Wikidata の項目です。
 Wikidata を直したあと、生データ(`data/raw/`)を消して `python scripts/build_data.py` を実行すると反映されます。
 
 ## 目次

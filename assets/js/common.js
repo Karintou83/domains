@@ -24,13 +24,6 @@
     return "https://www.wikidata.org/wiki/" + encodeURIComponent(id);
   }
 
-  // 氏の出所。推定値は確定値と区別して画面に出す(中立性・出典の明確さのため)。
-  const CLAN_SOURCE_LABEL = {
-    wikidata: "Wikidata (P53)",
-    inferred_name: "名前から推定",
-    inherited_father: "実父から継承",
-  };
-
   // 肖像のURL。ビルド時に解決した upload.wikimedia.org のサムネイル(im.thumb)があればそれを使う。
   // 無い場合だけ Special:FilePath(リダイレクト+その場での縮小生成が入るので遅い)にフォールバックする。
   // 全画面で同じ1サイズを使うのは、同じURLならブラウザのキャッシュが効くため。
@@ -77,7 +70,7 @@
   }
 
   root.Han = Object.assign(root.Han || {}, {
-    loadData, imageUrl, wikipediaUrl, wikidataUrl, CLAN_SOURCE_LABEL, el, showError,
+    loadData, imageUrl, wikipediaUrl, wikidataUrl, el, showError,
     UNKNOWN_REGION, regionOf, regionsOf, domainsByRegion, provinceName,
   });
 })(typeof window !== "undefined" ? window : globalThis);
