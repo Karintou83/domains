@@ -5,7 +5,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 
 ## 目次
 
-- 旧国が決まらない(地方不明として表示)(28件)
+- 旧国が決まらない(地方不明として表示)(27件)
 - 座標が無く地図に出ない(112件)
 - 実父が2人以上いる(38件)
 - 藩主に実父(P22)が無い(130件)
@@ -23,7 +23,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - 肖像のライセンスを確認できない(2件)
 - その他(2件)
 
-## 旧国が決まらない(地方不明として表示)(28件)
+## 旧国が決まらない(地方不明として表示)(27件)
 
 藩の項目に所在地(P131)の令制国か郡を入れる、または本部所在地(P159)の城・陣屋に所在地を入れると決まります。郡は config.json の district_to_province でも補えます。
 
@@ -48,7 +48,6 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [松川藩](https://www.wikidata.org/wiki/Q10863500) (Q10863500): 所在地 P131 なし
 - [深谷藩](https://www.wikidata.org/wiki/Q10863507) (Q10863507): 所在地 P131 なし
 - [清末藩](https://www.wikidata.org/wiki/Q613073) (Q613073): 所在地 P131 なし
-- [湯本藩](https://www.wikidata.org/wiki/Q12609769) (Q12609769): 所在地 P131 なし
 - [生坂藩](https://www.wikidata.org/wiki/Q123110957) (Q123110957): 所在地 P131 なし
 - [茂木藩](https://www.wikidata.org/wiki/Q10863550) (Q10863550): 所在地 P131 なし
 - [西江原藩](https://www.wikidata.org/wiki/Q10856274) (Q10856274): 所在地 P131 なし

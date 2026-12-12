@@ -1987,12 +1987,6 @@
  {
   "level": "warn",
   "kind": "province_missing",
-  "subject": "Q12609769",
-  "message": "湯本藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
- },
- {
-  "level": "warn",
-  "kind": "province_missing",
   "subject": "Q12626275",
   "message": "彦根新田藩: 旧国を決められません(Wikidata に旧国が無く、config.json の province_overrides・district_to_province にもありません)。地方不明として表示します"
  },

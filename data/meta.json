@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:27:40+00:00",
+ "generated_at": "2026-12-12T16:36:20+00:00",
  "source": "Wikidata (CC0). 日本語版Wikipediaへのリンクを出典として残す",
  "counts": {
   "domains": 513,
@@ -8,7 +8,7 @@
   "relations": 3794,
   "rulers": 3427,
   "warnings": {
-   "warn": 341,
+   "warn": 340,
    "info": 241
   }
  },
@@ -24,9 +24,9 @@
  ],
  "by_region": {
   "北海道・東北": {
-   "domains": 52,
+   "domains": 53,
    "lords": 407,
-   "tenures": 432
+   "tenures": 433
   },
   "関東": {
    "domains": 142,
@@ -64,16 +64,16 @@
    "tenures": 459
   },
   "unknown": {
-   "domains": 28,
-   "lords": 116,
-   "tenures": 116
+   "domains": 27,
+   "lords": 115,
+   "tenures": 115
   }
  },
  "province_source": {
   "wikidata_direct": 408,
-  "config": 41,
+  "config": 42,
   "wikidata_p131": 29,
-  "none": 28,
+  "none": 27,
   "config_district": 7
  },
  "p1038_skipped_non_adoption": {

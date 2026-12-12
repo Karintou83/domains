@@ -9126,9 +9126,12 @@
    "Q141661619"
   ],
   "coord": null,
-  "province": null,
-  "province_source": null,
-  "region": null,
+  "province": {
+   "id": "Q907389",
+   "name": "陸奥国"
+  },
+  "province_source": "config",
+  "region": "北海道・東北",
   "wikipedia": "湯本藩",
   "first_year": 1670,
   "last_year": 1676
