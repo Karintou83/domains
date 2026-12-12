@@ -5,29 +5,29 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 
 ## 目次
 
-- 旧国が決まらない(地方不明として表示)(24件)
-- 座標が無く地図に出ない(117件)
-- 実父が2人以上いる(40件)
-- 藩主に実父(P22)が無い(131件)
-- 父の P40 にあるが、子の側に P22 が無い(8件)
-- 子の P22 にあるが、父の側に P40 が無い(5件)
+- 旧国が決まらない(地方不明として表示)(28件)
+- 座標が無く地図に出ない(112件)
+- 実父が2人以上いる(38件)
+- 藩主に実父(P22)が無い(130件)
+- 父の P40 にあるが、子の側に P22 が無い(7件)
 - 親族(P1038)に関係(P1039)が無く、向きが分からない(3件)
 - 養子関係らしいが、扱っていない関係(P1039)(1件)
 - 在任(P39)に開始年(P580)が無い(5件)
 - 征夷大将軍の在任に開始年が無い(3件)
-- 在任の年が P39 と P1308 で食い違う(9件)
-- P39 と P1308 で在任の数が違う(12件)
-- 役職の P2389 と藩の P2388 が一致しない(3件)
+- 在任の年が P39 と P1308 で食い違う(12件)
+- P39 と P1308 で在任の数が違う(8件)
+- 役職の P2389 と藩の P2388 が一致しない(2件)
 - 藩主の性別(P21)が女性(2件)
 - 性別(P21)が無い(母の可能性)(1件)
-- 同名の藩項目が複数(4件)
+- 同名の藩項目が複数(6件)
 - 肖像のライセンスを確認できない(2件)
 - その他(2件)
 
-## 旧国が決まらない(地方不明として表示)(24件)
+## 旧国が決まらない(地方不明として表示)(28件)
 
 藩の項目に所在地(P131)の令制国か郡を入れる、または本部所在地(P159)の城・陣屋に所在地を入れると決まります。郡は config.json の district_to_province でも補えます。
 
+- [Q141732887](https://www.wikidata.org/wiki/Q141732887) (Q141732887): 所在地 P131 なし
 - [三次藩](https://www.wikidata.org/wiki/Q109359691) (Q109359691): 所在地 P131 なし
 - [上有知藩](https://www.wikidata.org/wiki/Q10863297) (Q10863297): 所在地 P131 なし
 - [下総三浦藩](https://www.wikidata.org/wiki/Q10863364) (Q10863364): 所在地 P131 なし
@@ -45,29 +45,33 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [広島新田藩](https://www.wikidata.org/wiki/Q109359721) (Q109359721): 所在地 P131 なし
 - [彦根新田藩](https://www.wikidata.org/wiki/Q12626275) (Q12626275): 所在地 P131 なし
 - [新谷藩](https://www.wikidata.org/wiki/Q109357353) (Q109357353): 所在地 P131 なし
+- [松川藩](https://www.wikidata.org/wiki/Q10863500) (Q10863500): 所在地 P131 なし
 - [深谷藩](https://www.wikidata.org/wiki/Q10863507) (Q10863507): 所在地 P131 なし
 - [清末藩](https://www.wikidata.org/wiki/Q613073) (Q613073): 所在地 P131 なし
+- [湯本藩](https://www.wikidata.org/wiki/Q12609769) (Q12609769): 所在地 P131 なし
 - [生坂藩](https://www.wikidata.org/wiki/Q123110957) (Q123110957): 所在地 P131 なし
+- [茂木藩](https://www.wikidata.org/wiki/Q10863550) (Q10863550): 所在地 P131 なし
 - [西江原藩](https://www.wikidata.org/wiki/Q10856274) (Q10856274): 所在地 P131 なし
 - [阿保藩](https://www.wikidata.org/wiki/Q10863294) (Q10863294): 所在地 P131 なし
 - [高島藩](https://www.wikidata.org/wiki/Q16282184) (Q16282184): 所在地 P131 なし
 - [鴨方藩](https://www.wikidata.org/wiki/Q123110960) (Q123110960): 所在地 P131 なし
 
-## 座標が無く地図に出ない(117件)
+## 座標が無く地図に出ない(112件)
 
 本部所在地(P159)に城・陣屋を入れ、その項目に座標(P625)を入れるのが確実です。所在地(P131)が令制国だけの藩は、国の中心では粗すぎるため座標に使っていません。
 
+- [Q141732887](https://www.wikidata.org/wiki/Q141732887) (Q141732887): 所在地 P131 なし
 - [三次藩](https://www.wikidata.org/wiki/Q109359691) (Q109359691): 所在地 P131 なし
 - [三河中島藩](https://www.wikidata.org/wiki/Q10863477) (Q10863477): 今の所在地 P131: 三河国
 - [三草藩](https://www.wikidata.org/wiki/Q10863479) (Q10863479): 今の所在地 P131: 播磨国
 - [上総苅谷藩](https://www.wikidata.org/wiki/Q10854976) (Q10854976): 今の所在地 P131: 上総国
 - [上里見藩](https://www.wikidata.org/wiki/Q10854996) (Q10854996): 今の所在地 P131: 上野国
-- [下手渡藩](https://www.wikidata.org/wiki/Q111655770) (Q111655770): 所在地 P131 なし
 - [下松藩](https://www.wikidata.org/wiki/Q141737697) (Q141737697): 今の所在地 P131: 周防国
 - [下総三浦藩](https://www.wikidata.org/wiki/Q10863364) (Q10863364): 所在地 P131 なし
 - [下総飯田藩](https://www.wikidata.org/wiki/Q10863231) (Q10863231): 所在地 P131 なし
 - [下野上田藩](https://www.wikidata.org/wiki/Q10863368) (Q10863368): 今の所在地 P131: 下野国
 - [下野富田藩](https://www.wikidata.org/wiki/Q10863369) (Q10863369): 今の所在地 P131: 下野国
+- [下野山川藩](https://www.wikidata.org/wiki/Q10863540) (Q10863540): 今の所在地 P131: 下野国
 - [中津山藩](https://www.wikidata.org/wiki/Q844227) (Q844227): 今の所在地 P131: 陸奥国
 - [亀田藩](https://www.wikidata.org/wiki/Q847258) (Q847258): 今の所在地 P131: 出羽国
 - [五井藩](https://www.wikidata.org/wiki/Q369285) (Q369285): 今の所在地 P131: 上総国
@@ -89,8 +93,6 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [多度津藩](https://www.wikidata.org/wiki/Q109356835) (Q109356835): 所在地 P131 なし
 - [大久保藩](https://www.wikidata.org/wiki/Q10863309) (Q10863309): 今の所在地 P131: 陸奥国
 - [大山藩](https://www.wikidata.org/wiki/Q141654758) (Q141654758): 所在地 P131 なし
-- [大聖寺新田藩](https://www.wikidata.org/wiki/Q10863382) (Q10863382): 所在地 P131 なし
-- [大聖寺藩](https://www.wikidata.org/wiki/Q3034431) (Q3034431): 今の所在地 P131: 加賀国
 - [大輪藩](https://www.wikidata.org/wiki/Q10863323) (Q10863323): 今の所在地 P131: 下総国
 - [奥仁科藩](https://www.wikidata.org/wiki/Q10863326) (Q10863326): 今の所在地 P131: 安曇郡
 - [安志藩](https://www.wikidata.org/wiki/Q10863256) (Q10863256): 今の所在地 P131: 播磨国
@@ -99,7 +101,6 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [小久保藩](https://www.wikidata.org/wiki/Q10863383) (Q10863383): 今の所在地 P131: 上総国
 - [小張藩](https://www.wikidata.org/wiki/Q10855302) (Q10855302): 今の所在地 P131: 常陸国
 - [山城長岡藩](https://www.wikidata.org/wiki/Q12589487) (Q12589487): 所在地 P131 なし
-- [岩崎藩](https://www.wikidata.org/wiki/Q141654715) (Q141654715): 所在地 P131 なし
 - [岩村田藩](https://www.wikidata.org/wiki/Q10863260) (Q10863260): 今の所在地 P131: 信濃国
 - [岩滝藩](https://www.wikidata.org/wiki/Q10863263) (Q10863263): 今の所在地 P131: 美濃国
 - [川成島藩](https://www.wikidata.org/wiki/Q10855037) (Q10855037): 今の所在地 P131: 駿河国
@@ -108,9 +109,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [庭瀬藩](https://www.wikidata.org/wiki/Q3034514) (Q3034514): 今の所在地 P131: 備中国
 - [徳美藩](https://www.wikidata.org/wiki/Q10863449) (Q10863449): 今の所在地 P131: 甲斐国
 - [徳野藩](https://www.wikidata.org/wiki/Q11490464) (Q11490464): 今の所在地 P131: 美濃国
-- [揖斐藩](https://www.wikidata.org/wiki/Q10863264) (Q10863264): 今の所在地 P131: 美濃国
-- [摂津中島藩](https://www.wikidata.org/wiki/Q10863420) (Q10863420): 今の所在地 P131: 摂津国
-- [斗南藩](https://www.wikidata.org/wiki/Q16180027) (Q16180027): 所在地 P131 なし
+- [斗南藩](https://www.wikidata.org/wiki/Q16180027) (Q16180027): 今の所在地 P131: 陸奥国
 - [新谷藩](https://www.wikidata.org/wiki/Q109357353) (Q109357353): 所在地 P131 なし
 - [木本藩](https://www.wikidata.org/wiki/Q10863393) (Q10863393): 今の所在地 P131: 越前国
 - [村山藩](https://www.wikidata.org/wiki/Q10863541) (Q10863541): 今の所在地 P131: 村山郡
@@ -123,8 +122,9 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [櫛羅藩](https://www.wikidata.org/wiki/Q10863339) (Q10863339): 今の所在地 P131: 大和国
 - [武蔵小室藩](https://www.wikidata.org/wiki/Q10863502) (Q10863502): 今の所在地 P131: 武蔵国
 - [泉藩](https://www.wikidata.org/wiki/Q909946) (Q909946): 所在地 P131 なし
+- [深見藩](https://www.wikidata.org/wiki/Q10863506) (Q10863506): 今の所在地 P131: 相模国
 - [清富藩](https://www.wikidata.org/wiki/Q30925922) (Q30925922): 今の所在地 P131: 但馬国
-- [湯本藩](https://www.wikidata.org/wiki/Q141661613) (Q141661613): 所在地 P131 なし
+- [湯本藩](https://www.wikidata.org/wiki/Q12609769) (Q12609769): 所在地 P131 なし
 - [湯長谷藩](https://www.wikidata.org/wiki/Q844425) (Q844425): 所在地 P131 なし
 - [潤井戸藩](https://www.wikidata.org/wiki/Q10863278) (Q10863278): 今の所在地 P131: 上総国
 - [片野藩](https://www.wikidata.org/wiki/Q10855066) (Q10855066): 今の所在地 P131: 常陸国
@@ -142,7 +142,6 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [興留藩](https://www.wikidata.org/wiki/Q10863353) (Q10863353): 今の所在地 P131: 大和国
 - [花房藩](https://www.wikidata.org/wiki/Q3034442) (Q3034442): 今の所在地 P131: 安房国
 - [菊間藩](https://www.wikidata.org/wiki/Q10855751) (Q10855751): 今の所在地 P131: 上総国
-- [蔵王堂藩](https://www.wikidata.org/wiki/Q10863403) (Q10863403): 今の所在地 P131: 越後国
 - [西江原藩](https://www.wikidata.org/wiki/Q10856274) (Q10856274): 所在地 P131 なし
 - [西谷藩](https://www.wikidata.org/wiki/Q10863462) (Q10863462): 今の所在地 P131: 能登国
 - [谷田部藩](https://www.wikidata.org/wiki/Q10863553) (Q10863553): 今の所在地 P131: 常陸国
@@ -173,9 +172,8 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [鶴田藩](https://www.wikidata.org/wiki/Q123150770) (Q123150770): 所在地 P131 なし
 - [麻生藩](https://www.wikidata.org/wiki/Q10863296) (Q10863296): 今の所在地 P131: 常陸国
 - [麻田藩](https://www.wikidata.org/wiki/Q1073005) (Q1073005): 今の所在地 P131: 摂津国
-- [黒羽藩](https://www.wikidata.org/wiki/Q3034477) (Q3034477): 今の所在地 P131: 下野国
 
-## 実父が2人以上いる(40件)
+## 実父が2人以上いる(38件)
 
 子の P22 か、父の項目の P40 のどちらかが誤りです(P40 で拾った人物が母の場合もあります)。
 
@@ -190,9 +188,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [大内教幸](https://www.wikidata.org/wiki/Q11432530) (Q11432530): 実父が複数あります(大内持盛、大内盛見)
 - [奥平昌邁](https://www.wikidata.org/wiki/Q11445780) (Q11445780): 実父が複数あります(伊達宗敦、伊達宗城)
 - [小堀政峯](https://www.wikidata.org/wiki/Q11459502) (Q11459502): 実父が複数あります(小堀政恒、小堀政養)
-- [德川家達](https://www.wikidata.org/wiki/Q672741) (Q672741): 実父が複数あります(徳川家茂、徳川慶頼)
 - [戸田宗光](https://www.wikidata.org/wiki/Q10862100) (Q10862100): 実父が複数あります(戸田綱光、戸田実光、正親町三条実興)
-- [戸田忠時](https://www.wikidata.org/wiki/Q10862120) (Q10862120): 実父が複数あります(戸田忠継、Q141794049)
 - [村上忠勝](https://www.wikidata.org/wiki/Q11522794) (Q11522794): 実父が複数あります(戸田勝隆、戸田内記)
 - [松平乗穏](https://www.wikidata.org/wiki/Q10729488) (Q10729488): 実父が複数あります(松平盈乗、馬込興承)
 - [松平信光](https://www.wikidata.org/wiki/Q11239114) (Q11239114): 実父が複数あります(松平泰親、松平親氏)
@@ -220,7 +216,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [青山成重](https://www.wikidata.org/wiki/Q11069279) (Q11069279): 実父が複数あります(服部正信、青山忠重)
 - [黒田職隆](https://www.wikidata.org/wiki/Q11678682) (Q11678682): 実父が複数あります(黒田重隆、小寺則職)
 
-## 藩主に実父(P22)が無い(131件)
+## 藩主に実父(P22)が無い(130件)
 
 実父が分かれば P22 を入れると、家系図でほかの藩主とつながることがあります。
 
@@ -256,6 +252,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [佐久間安長](https://www.wikidata.org/wiki/Q11382702) (Q11382702): 実父(P22)がありません
 - [加納久慎](https://www.wikidata.org/wiki/Q11398747) (Q11398747): 実父(P22)がありません
 - [土方雄豊](https://www.wikidata.org/wiki/Q11423550) (Q11423550): 実父(P22)がありません
+- [坂本重治](https://www.wikidata.org/wiki/Q11425381) (Q11425381): 実父(P22)がありません
 - [堀之敏](https://www.wikidata.org/wiki/Q11427207) (Q11427207): 実父(P22)がありません
 - [堀之美](https://www.wikidata.org/wiki/Q11427205) (Q11427205): 実父(P22)がありません
 - [堀田正民](https://www.wikidata.org/wiki/Q11427644) (Q11427644): 実父(P22)がありません
@@ -288,13 +285,13 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [大河内輝声](https://www.wikidata.org/wiki/Q11437058) (Q11437058): 実父(P22)がありません
 - [岡部長住](https://www.wikidata.org/wiki/Q11473877) (Q11473877): 実父(P22)がありません
 - [岡部長修](https://www.wikidata.org/wiki/Q11473878) (Q11473878): 実父(P22)がありません
-- [岡部長職](https://www.wikidata.org/wiki/Q7400591) (Q7400591): 実父(P22)がありません
 - [市橋信直](https://www.wikidata.org/wiki/Q11480545) (Q11480545): 実父(P22)がありません
 - [市橋直挙](https://www.wikidata.org/wiki/Q11480556) (Q11480556): 実父(P22)がありません
 - [市橋長昭](https://www.wikidata.org/wiki/Q11480569) (Q11480569): 実父(P22)がありません
+- [平岡道弘](https://www.wikidata.org/wiki/Q11482626) (Q11482626): 実父(P22)がありません
 - [成瀬正典](https://www.wikidata.org/wiki/Q11495562) (Q11495562): 実父(P22)がありません
 - [成瀬正幸](https://www.wikidata.org/wiki/Q11495569) (Q11495569): 実父(P22)がありません
-- [新庄直ハツ](https://www.wikidata.org/wiki/Q11502209) (Q11502209): 実父(P22)がありません
+- [新庄直𩑛](https://www.wikidata.org/wiki/Q11502209) (Q11502209): 実父(P22)がありません
 - [本多正武](https://www.wikidata.org/wiki/Q11520069) (Q11520069): 実父(P22)がありません
 - [本多正矩](https://www.wikidata.org/wiki/Q10522845) (Q10522845): 実父(P22)がありません
 - [本庄道利](https://www.wikidata.org/wiki/Q11520310) (Q11520310): 実父(P22)がありません
@@ -304,11 +301,9 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [村上頼勝](https://www.wikidata.org/wiki/Q11522938) (Q11522938): 実父(P22)がありません
 - [松平忠誠 (武蔵国忍藩主)](https://www.wikidata.org/wiki/Q11530449) (Q11530449): 実父(P22)がありません
 - [松平輝徳](https://www.wikidata.org/wiki/Q11530597) (Q11530597): 実父(P22)がありません
+- [林忠英](https://www.wikidata.org/wiki/Q11533051) (Q11533051): 実父(P22)がありません
 - [柳沢保卓](https://www.wikidata.org/wiki/Q11534365) (Q11534365): 実父(P22)がありません
-- [柳沢信有](https://www.wikidata.org/wiki/Q11534376) (Q11534376): 実父(P22)がありません
-- [柳沢光被](https://www.wikidata.org/wiki/Q11534386) (Q11534386): 実父(P22)がありません
 - [柳沢里世](https://www.wikidata.org/wiki/Q11534420) (Q11534420): 実父(P22)がありません
-- [柳沢里旭](https://www.wikidata.org/wiki/Q11534423) (Q11534423): 実父(P22)がありません
 - [柳生俊則](https://www.wikidata.org/wiki/Q11534508) (Q11534508): 実父(P22)がありません
 - [柳生俊平](https://www.wikidata.org/wiki/Q10729347) (Q10729347): 実父(P22)がありません
 - [柳生俊方](https://www.wikidata.org/wiki/Q11534512) (Q11534512): 実父(P22)がありません
@@ -338,6 +333,7 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [片桐貞彰](https://www.wikidata.org/wiki/Q11569880) (Q11569880): 実父(P22)がありません
 - [片桐貞照](https://www.wikidata.org/wiki/Q11569884) (Q11569884): 実父(P22)がありません
 - [片桐貞篤](https://www.wikidata.org/wiki/Q6637937) (Q6637937): 実父(P22)がありません
+- [牧野忠泰](https://www.wikidata.org/wiki/Q10860095) (Q10860095): 実父(P22)がありません
 - [稲葉正善](https://www.wikidata.org/wiki/Q6013303) (Q6013303): 実父(P22)がありません
 - [米倉昌寿](https://www.wikidata.org/wiki/Q8054929) (Q8054929): 実父(P22)がありません
 - [織田信就](https://www.wikidata.org/wiki/Q11608282) (Q11608282): 実父(P22)がありません
@@ -348,7 +344,6 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [蒔田定邦](https://www.wikidata.org/wiki/Q141734623) (Q141734623): 実父(P22)がありません
 - [蒔田広運](https://www.wikidata.org/wiki/Q141734627) (Q141734627): 実父(P22)がありません
 - [遠山友随](https://www.wikidata.org/wiki/Q11642019) (Q11642019): 実父(P22)がありません
-- [酒井忠経](https://www.wikidata.org/wiki/Q11644157) (Q11644157): 実父(P22)がありません
 - [酒井忠藎](https://www.wikidata.org/wiki/Q11644092) (Q11644092): 実父(P22)がありません
 - [阿部正能](https://www.wikidata.org/wiki/Q10565452) (Q10565452): 実父(P22)がありません
 - [高木正善](https://www.wikidata.org/wiki/Q11670089) (Q11670089): 実父(P22)がありません
@@ -356,24 +351,15 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [高木正恒](https://www.wikidata.org/wiki/Q11670099) (Q11670099): 実父(P22)がありません
 - [高木正直](https://www.wikidata.org/wiki/Q11670105) (Q11670105): 実父(P22)がありません
 
-## 父の P40 にあるが、子の側に P22 が無い(8件)
+## 父の P40 にあるが、子の側に P22 が無い(7件)
 
 - [別所吉治](https://www.wikidata.org/wiki/Q11245090) (Q11245090): 別所長治 の子として P40 にありますが、別所吉治 側に P22 がありません
 - [加藤泰秋](https://www.wikidata.org/wiki/Q6378611) (Q6378611): 加藤泰祉 の子として P40 にありますが、加藤泰秋 側に P22 がありません
+- [大久保忠礼](https://www.wikidata.org/wiki/Q8081574) (Q8081574): 大久保教義 の子として P40 にありますが、大久保忠礼 側に P22 がありません
 - [奥平昌邁](https://www.wikidata.org/wiki/Q11445780) (Q11445780): 伊達宗敦 の子として P40 にありますが、奥平昌邁 側に P22 がありません
-- [德川家達](https://www.wikidata.org/wiki/Q672741) (Q672741): 徳川家茂 の子として P40 にありますが、德川家達 側に P22 がありません
-- [戸田忠時](https://www.wikidata.org/wiki/Q10862120) (Q10862120): 戸田忠継 の子として P40 にありますが、戸田忠時 側に P22 がありません
 - [水野忠寛](https://www.wikidata.org/wiki/Q10565523) (Q10565523): 水野忠鼎 の子として P40 にありますが、水野忠寛 側に P22 がありません
 - [細川興隆](https://www.wikidata.org/wiki/Q11605992) (Q11605992): 細川興元 の子として P40 にありますが、細川興隆 側に P22 がありません
 - [青山成重](https://www.wikidata.org/wiki/Q11069279) (Q11069279): 青山忠重 の子として P40 にありますが、青山成重 側に P22 がありません
-
-## 子の P22 にあるが、父の側に P40 が無い(5件)
-
-- [Q141794049](https://www.wikidata.org/wiki/Q141794049) (Q141794049): 戸田忠時 の実父 Q141794049 側に P40 がありません
-- [father of 松平頼純](https://www.wikidata.org/wiki/Q141640638) (Q141640638): 松平頼純 の実父 father of 松平頼純 側に P40 がありません
-- [小堀政養](https://www.wikidata.org/wiki/Q11459507) (Q11459507): 小堀政峯 の実父 小堀政養 側に P40 がありません
-- [有馬徳純](https://www.wikidata.org/wiki/Q11516784) (Q11516784): 三浦朗次 の実父が 有馬徳純 ですが、父側に P40 がありません
-- [藤堂高清](https://www.wikidata.org/wiki/Q29410909) (Q29410909): 藤堂高英 の実父 藤堂高清 側に P40 がありません
 
 ## 親族(P1038)に関係(P1039)が無く、向きが分からない(3件)
 
@@ -401,38 +387,36 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 - [Q11074321](https://www.wikidata.org/wiki/Q11074321) (Q11074321): 懐良親王: 征夷大将軍 の在任に開始年が無いため、江戸時代の在任か判断できず載せていません
 - [Q28692536](https://www.wikidata.org/wiki/Q28692536) (Q28692536): 足利将軍家: 征夷大将軍 の在任に開始年が無いため、江戸時代の在任か判断できず載せていません
 
-## 在任の年が P39 と P1308 で食い違う(9件)
+## 在任の年が P39 と P1308 で食い違う(12件)
 
 - [中山信徴](https://www.wikidata.org/wiki/Q11364059) (Q11364059): 常陸松岡藩主 の在任年が P39=1861–1871 / P1308=1861–1868 で食い違います(要文献確認)
 - [井伊直勝](https://www.wikidata.org/wiki/Q5994900) (Q5994900): 彦根藩主 の在任年が P39=1608–1615 / P1308=1606–1615 で食い違います(要文献確認)
-- [井伊直幸](https://www.wikidata.org/wiki/Q11161255) (Q11161255): 彦根藩主 の在任年が P39=1755–1789 / P1308=1754–1755 で食い違います(要文献確認)
 - [吉川経幹](https://www.wikidata.org/wiki/Q11413061) (Q11413061): 岩国藩主 の在任年が P39=1844–1868 / P1308=1868–1868 で食い違います(要文献確認)
+- [坂本重治](https://www.wikidata.org/wiki/Q11425381) (Q11425381): 深見藩主 の在任年が P39=1862–1867 / P1308=1682–1687 で食い違います(要文献確認)
+- [有馬道純](https://www.wikidata.org/wiki/Q10517531) (Q10517531): 丸岡藩主 の在任年が P39=1863–1864 / P1308=1855–1871 で食い違います(要文献確認)
+- [松平家清](https://www.wikidata.org/wiki/Q5369127) (Q5369127): 八幡山藩主 の在任年が P39=1591–1601 / P1308=1590–1601 で食い違います(要文献確認)
+- [松平頼之](https://www.wikidata.org/wiki/Q6638511) (Q6638511): 守山藩主 の在任年が P39=1869–1870 / P1308=1869–1871 で食い違います(要文献確認)
 - [池田徳定](https://www.wikidata.org/wiki/Q11551873) (Q11551873): 鳥取新田藩主 の在任年が P39=1862–1869 / P1308=1862–1870 で食い違います(要文献確認)
 - [渡辺基綱](https://www.wikidata.org/wiki/Q11562165) (Q11562165): 伯太藩主 の在任年が P39=1698–1728 / P1308=1698–1727 で食い違います(要文献確認)
 - [細川興元](https://www.wikidata.org/wiki/Q11605976) (Q11605976): 谷田部藩主 の在任年が P39=1610–1616 / P1308=1616–1619 で食い違います(要文献確認)
 - [蒔田広孝](https://www.wikidata.org/wiki/Q11621238) (Q11621238): 浅尾藩主 の在任年が P39=1858–1863 / P1308=1863–1871 で食い違います(要文献確認)
 - [関一政](https://www.wikidata.org/wiki/Q7447188) (Q7447188): 黒坂藩主 の在任年が P39=1610–1618 / P1308=1611–1618 で食い違います(要文献確認)
 
-## P39 と P1308 で在任の数が違う(12件)
+## P39 と P1308 で在任の数が違う(8件)
 
 - [中山信徴](https://www.wikidata.org/wiki/Q11364059) (Q11364059): 常陸松岡藩主 の在任声明数が P39=1 / P1308=2 で異なります
-- [井伊直定](https://www.wikidata.org/wiki/Q11161221) (Q11161221): 彦根藩主 の在任声明数が P39=2 / P1308=1 で異なります
-- [井伊直幸](https://www.wikidata.org/wiki/Q11161255) (Q11161255): 彦根藩主 の在任声明数が P39=1 / P1308=2 で異なります
 - [吉川経幹](https://www.wikidata.org/wiki/Q11413061) (Q11413061): 岩国藩主 の在任声明数が P39=1 / P1308=2 で異なります
 - [大給恒](https://www.wikidata.org/wiki/Q6788054) (Q6788054): 奥殿藩主 の在任声明数が P39=1 / P1308=2 で異なります
-- [安部信発](https://www.wikidata.org/wiki/Q11451595) (Q11451595): 岡部藩主 の在任声明数が P39=2 / P1308=1 で異なります
 - [徳川慶喜](https://www.wikidata.org/wiki/Q287657) (Q287657): 一橋徳川家当主 の在任声明数が P39=2 / P1308=1 で異なります
 - [松前章広](https://www.wikidata.org/wiki/Q8514326) (Q8514326): 松前藩主 の在任声明数が P39=1 / P1308=2 で異なります
 - [松平乗真](https://www.wikidata.org/wiki/Q10729485) (Q10729485): 奥殿藩主 の在任声明数が P39=1 / P1308=2 で異なります
 - [細川興元](https://www.wikidata.org/wiki/Q11605976) (Q11605976): 谷田部藩主 の在任声明数が P39=2 / P1308=1 で異なります
-- [細川興貫](https://www.wikidata.org/wiki/Q11605990) (Q11605990): 谷田部藩主 の在任声明数が P39=2 / P1308=1 で異なります
 - [蒔田広孝](https://www.wikidata.org/wiki/Q11621238) (Q11621238): 浅尾藩主 の在任声明数が P39=1 / P1308=2 で異なります
 
-## 役職の P2389 と藩の P2388 が一致しない(3件)
+## 役職の P2389 と藩の P2388 が一致しない(2件)
 
-- [東方藩](https://www.wikidata.org/wiki/Q141732683) (Q141732683): 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732700'] / 藩→役職: [])
-- [野本藩](https://www.wikidata.org/wiki/Q141732613) (Q141732613): 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732701'] / 藩→役職: [])
-- [鹿奴藩](https://www.wikidata.org/wiki/Q123997456) (Q123997456): 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141737845'] / 藩→役職: ['Q141733594'])
+- [Q141732887](https://www.wikidata.org/wiki/Q141732887) (Q141732887): 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q141732946'] / 藩→役職: [])
+- [請西藩](https://www.wikidata.org/wiki/Q1040575) (Q1040575): 役職側P2389と藩側P2388が一致しません (役職→藩: ['Q142534309'] / 藩→役職: ['Q141694061', 'Q142534309'])
 
 ## 藩主の性別(P21)が女性(2件)
 
@@ -443,8 +427,10 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 
 - [Q141641625](https://www.wikidata.org/wiki/Q141641625) (Q141641625): 中村吉兵衛: 性別(P21)がなく、子1人には別に実父(P22)がいるため、実父として扱っていません(母の可能性)
 
-## 同名の藩項目が複数(4件)
+## 同名の藩項目が複数(6件)
 
+- [甲府新田藩](https://www.wikidata.org/wiki/Q10863344) (Q10863344): 同名の藩項目が複数あります: 甲府新田藩
+- [甲府新田藩](https://www.wikidata.org/wiki/Q142534525) (Q142534525): 同名の藩項目が複数あります: 甲府新田藩
 - [高田藩](https://www.wikidata.org/wiki/Q10863417) (Q10863417): 同名の藩項目が複数あります: 高田藩
 - [高田藩](https://www.wikidata.org/wiki/Q839422) (Q839422): 同名の藩項目が複数あります: 高田藩
 - [鳥取新田藩](https://www.wikidata.org/wiki/Q141737782) (Q141737782): 同名の藩項目が複数あります: 鳥取新田藩
@@ -458,4 +444,4 @@ Wikidata を直したあと、生データ(`data/raw/`)を消して `python scri
 ## その他(2件)
 
 - [大垣新田藩](https://www.wikidata.org/wiki/Q10863312) (Q10863312): 本部所在地(P159)に陣屋 大垣新田藩畠村陣屋 があるため、本藩 大垣藩 の座標には合わせていません(合わせるなら config.json の branch_domains に指定)
-- [大聖寺新田藩](https://www.wikidata.org/wiki/Q10863382) (Q10863382): 本藩 大聖寺藩 に座標が無いため、地図に出せません
+- [斗南藩](https://www.wikidata.org/wiki/Q16180027) (Q16180027): config の province_overrides は陸奥国ですが、Wikidata では陸奥国です(要確認)

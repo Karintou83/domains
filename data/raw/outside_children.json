@@ -374,7 +374,6 @@
   "Q11418433",
   "Q11419262",
   "Q11423283",
-  "Q11423372",
   "Q11423397",
   "Q11423538",
   "Q1142657",
@@ -715,6 +714,7 @@
   "Q135679000",
   "Q136213135",
   "Q136263991",
+  "Q136296059",
   "Q136433874",
   "Q136533607",
   "Q136535523",
@@ -890,7 +890,6 @@
   "Q141794044",
   "Q141794045",
   "Q141794047",
-  "Q141794049",
   "Q141794051",
   "Q141794053",
   "Q141794056",
@@ -898,6 +897,7 @@
   "Q141794650",
   "Q141924039",
   "Q141924102",
+  "Q142534942",
   "Q15839246",
   "Q171411",
   "Q17192646",
@@ -2351,6 +2351,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q108803108",
    "child": "http://www.wikidata.org/entity/Q108803109"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q108803108",
+   "child": "http://www.wikidata.org/entity/Q115587412"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q108852206",
@@ -4333,10 +4337,6 @@
    "child": "http://www.wikidata.org/entity/Q11423269"
   },
   {
-   "parent": "http://www.wikidata.org/entity/Q11423372",
-   "child": "http://www.wikidata.org/entity/Q11423374"
-  },
-  {
    "parent": "http://www.wikidata.org/entity/Q11423397",
    "child": "http://www.wikidata.org/entity/Q109287797"
   },
@@ -4709,12 +4709,12 @@
    "child": "http://www.wikidata.org/entity/Q7402879"
   },
   {
-   "parent": "http://www.wikidata.org/entity/Q1151731",
-   "child": "http://www.wikidata.org/entity/Q11523692"
-  },
-  {
    "parent": "http://www.wikidata.org/entity/Q11449185",
    "child": "http://www.wikidata.org/entity/Q11449186"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q1151731",
+   "child": "http://www.wikidata.org/entity/Q11523692"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11449186",
@@ -4755,6 +4755,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q11457152",
    "child": "http://www.wikidata.org/entity/Q11457270"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11459507",
+   "child": "http://www.wikidata.org/entity/Q11459502"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11463409",
@@ -5297,6 +5301,14 @@
    "child": "http://www.wikidata.org/entity/Q10521971"
   },
   {
+   "parent": "http://www.wikidata.org/entity/Q11520040",
+   "child": "http://www.wikidata.org/entity/Q11093359"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11520040",
+   "child": "http://www.wikidata.org/entity/Q11520029"
+  },
+  {
    "parent": "http://www.wikidata.org/entity/Q115155307",
    "child": "http://www.wikidata.org/entity/Q11519979"
   },
@@ -5405,14 +5417,6 @@
    "child": "http://www.wikidata.org/entity/Q109667270"
   },
   {
-   "parent": "http://www.wikidata.org/entity/Q11520040",
-   "child": "http://www.wikidata.org/entity/Q11093359"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11520040",
-   "child": "http://www.wikidata.org/entity/Q11520029"
-  },
-  {
    "parent": "http://www.wikidata.org/entity/Q11520055",
    "child": "http://www.wikidata.org/entity/Q10522507"
   },
@@ -5439,6 +5443,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q11520258",
    "child": "http://www.wikidata.org/entity/Q11520260"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11520258",
+   "child": "http://www.wikidata.org/entity/Q135693941"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11521627",
@@ -5495,6 +5503,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q11530333",
    "child": "http://www.wikidata.org/entity/Q11370515"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11530333",
+   "child": "http://www.wikidata.org/entity/Q11530336"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11530333",
@@ -5817,6 +5829,14 @@
    "child": "http://www.wikidata.org/entity/Q109121935"
   },
   {
+   "parent": "http://www.wikidata.org/entity/Q11554274",
+   "child": "http://www.wikidata.org/entity/Q109122980"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11554274",
+   "child": "http://www.wikidata.org/entity/Q109122992"
+  },
+  {
    "parent": "http://www.wikidata.org/entity/Q1156288",
    "child": "http://www.wikidata.org/entity/Q1185372"
   },
@@ -5867,14 +5887,6 @@
   {
    "parent": "http://www.wikidata.org/entity/Q1156545",
    "child": "http://www.wikidata.org/entity/Q11372740"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11554274",
-   "child": "http://www.wikidata.org/entity/Q109122980"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11554274",
-   "child": "http://www.wikidata.org/entity/Q109122992"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11556324",
@@ -6265,6 +6277,10 @@
    "child": "http://www.wikidata.org/entity/Q109666018"
   },
   {
+   "parent": "http://www.wikidata.org/entity/Q11608381",
+   "child": "http://www.wikidata.org/entity/Q11437877"
+  },
+  {
    "parent": "http://www.wikidata.org/entity/Q115586729",
    "child": "http://www.wikidata.org/entity/Q11623752"
   },
@@ -6327,10 +6343,6 @@
   {
    "parent": "http://www.wikidata.org/entity/Q115596164",
    "child": "http://www.wikidata.org/entity/Q134508776"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11608381",
-   "child": "http://www.wikidata.org/entity/Q11437877"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11608384",
@@ -6710,6 +6722,10 @@
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11642301",
+   "child": "http://www.wikidata.org/entity/Q11630191"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11642301",
    "child": "http://www.wikidata.org/entity/Q11642251"
   },
   {
@@ -6847,6 +6863,14 @@
   {
    "parent": "http://www.wikidata.org/entity/Q11650646",
    "child": "http://www.wikidata.org/entity/Q3080602"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11650658",
+   "child": "http://www.wikidata.org/entity/Q11650659"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q11650658",
+   "child": "http://www.wikidata.org/entity/Q107159595"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q1188498",
@@ -7007,14 +7031,6 @@
   {
    "parent": "http://www.wikidata.org/entity/Q1348386",
    "child": "http://www.wikidata.org/entity/Q108423250"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11650658",
-   "child": "http://www.wikidata.org/entity/Q11650659"
-  },
-  {
-   "parent": "http://www.wikidata.org/entity/Q11650658",
-   "child": "http://www.wikidata.org/entity/Q107159595"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q11650659",
@@ -7425,6 +7441,14 @@
    "child": "http://www.wikidata.org/entity/Q136277099"
   },
   {
+   "parent": "http://www.wikidata.org/entity/Q136296059",
+   "child": "http://www.wikidata.org/entity/Q4352847"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q136296059",
+   "child": "http://www.wikidata.org/entity/Q136296287"
+  },
+  {
    "parent": "http://www.wikidata.org/entity/Q136433874",
    "child": "http://www.wikidata.org/entity/Q11635707"
   },
@@ -7547,6 +7571,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q141640613",
    "child": "http://www.wikidata.org/entity/Q11608249"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q141640638",
+   "child": "http://www.wikidata.org/entity/Q6993673"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q141640671",
@@ -8145,6 +8173,10 @@
    "child": "http://www.wikidata.org/entity/Q11534422"
   },
   {
+   "parent": "http://www.wikidata.org/entity/Q141740095",
+   "child": "http://www.wikidata.org/entity/Q142534942"
+  },
+  {
    "parent": "http://www.wikidata.org/entity/Q141740096",
    "child": "http://www.wikidata.org/entity/Q8514449"
   },
@@ -8339,6 +8371,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q141924102",
    "child": "http://www.wikidata.org/entity/Q141924039"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q142534942",
+   "child": "http://www.wikidata.org/entity/Q11534423"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q187550",
@@ -9083,6 +9119,10 @@
   {
    "parent": "http://www.wikidata.org/entity/Q29410697",
    "child": "http://www.wikidata.org/entity/Q110816590"
+  },
+  {
+   "parent": "http://www.wikidata.org/entity/Q29410909",
+   "child": "http://www.wikidata.org/entity/Q115586800"
   },
   {
    "parent": "http://www.wikidata.org/entity/Q349440",

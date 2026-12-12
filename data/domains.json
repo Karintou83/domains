@@ -192,7 +192,7 @@
    "lon": 135.75709,
    "source": "P159",
    "source_item": "Q11462508",
-   "source_label": "小泉城 (大和国)",
+   "source_label": "小泉城",
    "precision": "exact"
   },
   "province": {
@@ -416,10 +416,11 @@
   "id": "Q1040575",
   "name": "請西藩",
   "positions": [
-   "Q141694061"
+   "Q142534309"
   ],
   "back": [
-   "Q141694061"
+   "Q141694061",
+   "Q142534309"
   ],
   "coord": {
    "lat": 35.37994,
@@ -439,8 +440,8 @@
   ],
   "region": "関東",
   "wikipedia": "請西藩",
-  "first_year": 1868,
-  "last_year": 1871
+  "first_year": 1850,
+  "last_year": 1868
  },
  {
   "id": "Q1040856",
@@ -1149,7 +1150,7 @@
    "lon": 135.5812,
    "source": "P159",
    "source_item": "Q1037429",
-   "source_label": "亀山城 (丹波国)",
+   "source_label": "亀山城",
    "precision": "exact"
   },
   "province": {
@@ -1737,12 +1738,12 @@
    "Q141733805"
   ],
   "coord": {
-   "lat": 34.80542,
-   "lon": 136.54797,
-   "source": "P36",
-   "source_item": "Q17176742",
-   "source_label": "上野村",
-   "precision": "approx"
+   "lat": 34.79192,
+   "lon": 136.54303,
+   "source": "P159",
+   "source_item": "Q11360312",
+   "source_label": "上野城",
+   "precision": "exact"
   },
   "province": {
    "id": "Q864166",
@@ -2148,7 +2149,14 @@
   "back": [
    "Q141733949"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 35.49211,
+   "lon": 136.57531,
+   "source": "P159",
+   "source_item": "Q11498409",
+   "source_label": "揖斐城",
+   "precision": "exact"
+  },
   "province": {
    "id": "Q864156",
    "name": "美濃国"
@@ -2512,12 +2520,12 @@
    "Q141733968"
   ],
   "coord": {
-   "lat": 34.81636,
-   "lon": 135.56858,
-   "source": "P36",
-   "source_item": "Q502403",
-   "source_label": "茨木市",
-   "precision": "approx"
+   "lat": 34.82074,
+   "lon": 135.57117,
+   "source": "P159",
+   "source_item": "Q11617856",
+   "source_label": "茨木城",
+   "precision": "exact"
   },
   "province": {
    "id": "Q864163",
@@ -2569,7 +2577,7 @@
    "lon": 136.50046,
    "source": "P159",
    "source_item": "Q10855031",
-   "source_label": "勝山城 (越前国)",
+   "source_label": "勝山城",
    "precision": "exact"
   },
   "province": {
@@ -3465,7 +3473,7 @@
    "lon": 136.78133,
    "source": "P159",
    "source_item": "Q11678587",
-   "source_label": "黒田城 (尾張国)",
+   "source_label": "黒田城",
    "precision": "exact"
   },
   "province": {
@@ -3509,7 +3517,7 @@
   "region": "関東",
   "wikipedia": "岡部藩",
   "first_year": 1649,
-  "last_year": 1871
+  "last_year": 1868
  },
  {
   "id": "Q10863333",
@@ -3768,6 +3776,36 @@
   "last_year": 1871
  },
  {
+  "id": "Q10863344",
+  "name": "甲府新田藩",
+  "positions": [
+   "Q142534541"
+  ],
+  "back": [
+   "Q142534541"
+  ],
+  "coord": {
+   "lat": 35.66214,
+   "lon": 138.56822,
+   "source": "branch_of",
+   "source_item": "Q661116",
+   "source_label": "甲府藩",
+   "precision": "branch"
+  },
+  "province": {
+   "id": "Q858076",
+   "name": "甲斐国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "甲府新田藩",
+  "first_year": 1709,
+  "last_year": 1724
+ },
+ {
   "id": "Q10863345",
   "name": "神戸藩",
   "positions": [
@@ -3826,6 +3864,35 @@
   "wikipedia": "紀伊新宮藩",
   "first_year": 1600,
   "last_year": 1871
+ },
+ {
+  "id": "Q10863351",
+  "name": "興国寺藩",
+  "positions": [
+   "Q142392329"
+  ],
+  "back": [
+   "Q142392329"
+  ],
+  "coord": {
+   "lat": 35.14147,
+   "lon": 138.80713,
+   "source": "P625",
+   "source_item": "Q10863351",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q864170",
+   "name": "駿河国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "東海・甲信",
+  "wikipedia": "興国寺藩",
+  "first_year": 1601,
+  "last_year": 1607
  },
  {
   "id": "Q10863353",
@@ -3981,7 +4048,7 @@
    "lon": 133.38244,
    "source": "P159",
    "source_item": "Q11651242",
-   "source_label": "鏡山城 (伯耆国)",
+   "source_label": "鏡山城",
    "precision": "exact"
   },
   "province": {
@@ -4354,12 +4421,12 @@
    "Q141733981"
   ],
   "coord": {
-   "lat": 35.10739,
-   "lon": 135.47025,
-   "source": "P36",
-   "source_item": "Q3490674",
-   "source_label": "園部町",
-   "precision": "approx"
+   "lat": 35.1051,
+   "lon": 135.46952,
+   "source": "P159",
+   "source_item": "Q11422886",
+   "source_label": "園部城",
+   "precision": "exact"
   },
   "province": {
    "id": "Q954511",
@@ -4443,7 +4510,14 @@
   "back": [
    "Q141733952"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 36.3095,
+   "lon": 136.30747,
+   "source": "branch_of",
+   "source_item": "Q3034431",
+   "source_label": "大聖寺藩",
+   "precision": "branch"
+  },
   "province": null,
   "province_source": null,
   "region": null,
@@ -4908,7 +4982,14 @@
   "back": [
    "Q141733917"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 37.46677,
+   "lon": 138.84944,
+   "source": "P159",
+   "source_item": "Q11621935",
+   "source_label": "蔵王堂城",
+   "precision": "exact"
+  },
   "province": {
    "id": "Q666514",
    "name": "越後国"
@@ -5294,7 +5375,14 @@
   "back": [
    "Q141733970"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 34.72942,
+   "lon": 135.5139,
+   "source": "P159",
+   "source_item": "Q11534677",
+   "source_label": "柴島城",
+   "precision": "exact"
+  },
   "province": {
    "id": "Q864163",
    "name": "摂津国"
@@ -5409,7 +5497,7 @@
    "lon": 137.42331,
    "source": "P159",
    "source_item": "Q11370845",
-   "source_label": "亀山城 (三河国)",
+   "source_label": "亀山城",
    "precision": "exact"
   },
   "province": {
@@ -5424,6 +5512,35 @@
   "wikipedia": "作手藩",
   "first_year": 1602,
   "last_year": 1610
+ },
+ {
+  "id": "Q10863428",
+  "name": "八幡山藩",
+  "positions": [
+   "Q142534431"
+  ],
+  "back": [
+   "Q142534431"
+  ],
+  "coord": {
+   "lat": 36.19306,
+   "lon": 139.12781,
+   "source": "P625",
+   "source_item": "Q10863428",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q907398",
+   "name": "武蔵国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "八幡山藩",
+  "first_year": 1591,
+  "last_year": 1601
  },
  {
   "id": "Q10863430",
@@ -6150,12 +6267,12 @@
    "Q141734048"
   ],
   "coord": {
-   "lat": 36.64867,
-   "lon": 138.19469,
-   "source": "P159/P131",
-   "source_item": "Q128849",
-   "source_label": "長野市",
-   "precision": "approx"
+   "lat": 36.68331,
+   "lon": 138.27369,
+   "source": "P159",
+   "source_item": "Q11653204",
+   "source_label": "長沼城",
+   "precision": "exact"
   },
   "province": {
    "id": "Q289250",
@@ -6314,6 +6431,32 @@
   "last_year": 1871
  },
  {
+  "id": "Q10863476",
+  "name": "三根山藩",
+  "positions": [
+   "Q142505953"
+  ],
+  "back": [
+   "Q142505953"
+  ],
+  "coord": {
+   "lat": 37.75778,
+   "lon": 138.84389,
+   "source": "P625",
+   "source_item": "Q10863476",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q666514",
+   "name": "越後国"
+  },
+  "province_source": "wikidata_p131",
+  "region": "北陸",
+  "wikipedia": "三根山藩",
+  "first_year": 1863,
+  "last_year": 1871
+ },
+ {
   "id": "Q10863477",
   "name": "三河中島藩",
   "positions": [
@@ -6417,7 +6560,7 @@
   "region": "北陸",
   "wikipedia": "丸岡藩",
   "first_year": 1613,
-  "last_year": 1871
+  "last_year": 1864
  },
  {
   "id": "Q10863483",
@@ -6833,7 +6976,7 @@
    "lon": 140.45278,
    "source": "P159",
    "source_item": "Q11529595",
-   "source_label": "松尾城 (上総国)",
+   "source_label": "松尾城",
    "precision": "exact"
   },
   "province": {
@@ -6847,6 +6990,29 @@
   "region": "関東",
   "wikipedia": "松尾藩",
   "first_year": 1868,
+  "last_year": 1871
+ },
+ {
+  "id": "Q10863500",
+  "name": "松川藩",
+  "positions": [
+   "Q142534136"
+  ],
+  "back": [
+   "Q142534136"
+  ],
+  "coord": {
+   "lat": 36.28205,
+   "lon": 140.53143,
+   "source": "P625",
+   "source_item": "Q10863500",
+   "precision": "exact"
+  },
+  "province": null,
+  "province_source": null,
+  "region": null,
+  "wikipedia": "松川藩",
+  "first_year": 1870,
   "last_year": 1871
  },
  {
@@ -6909,7 +7075,7 @@
    "lon": 139.42056,
    "source": "P159",
    "source_item": "Q11529790",
-   "source_label": "松山城 (武蔵国)",
+   "source_label": "松山城",
    "precision": "exact"
   },
   "province": {
@@ -6984,6 +7150,29 @@
   "wikipedia": "深溝藩",
   "first_year": 1601,
   "last_year": 1639
+ },
+ {
+  "id": "Q10863506",
+  "name": "深見藩",
+  "positions": [
+   "Q142534504"
+  ],
+  "back": [
+   "Q142534504"
+  ],
+  "coord": null,
+  "province": {
+   "id": "Q1053732",
+   "name": "相模国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "深見藩",
+  "first_year": 1862,
+  "last_year": 1867
  },
  {
   "id": "Q10863507",
@@ -7143,7 +7332,7 @@
    "lon": 133.69313,
    "source": "P159",
    "source_item": "Q10855030",
-   "source_label": "勝山城 (美作国)",
+   "source_label": "勝山城",
    "precision": "exact"
   },
   "province": {
@@ -7227,6 +7416,65 @@
   "wikipedia": "美濃高松藩",
   "first_year": 1583,
   "last_year": 1600
+ },
+ {
+  "id": "Q10863524",
+  "name": "舟戸藩",
+  "positions": [
+   "Q142534399"
+  ],
+  "back": [
+   "Q142534399"
+  ],
+  "coord": {
+   "lat": 35.64195,
+   "lon": 139.61467,
+   "source": "P625",
+   "source_item": "Q10863524",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q1053695",
+   "name": "下総国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "舟戸藩",
+  "first_year": 1616,
+  "last_year": 1703
+ },
+ {
+  "id": "Q10863525",
+  "name": "船形藩",
+  "positions": [
+   "Q142534473"
+  ],
+  "back": [
+   "Q142534473"
+  ],
+  "coord": {
+   "lat": 35.02797,
+   "lon": 139.84753,
+   "source": "P36",
+   "source_item": "Q11614072",
+   "source_label": "船形町",
+   "precision": "approx"
+  },
+  "province": {
+   "id": "Q1053044",
+   "name": "安房国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "船形藩",
+  "first_year": 1864,
+  "last_year": 1868
  },
  {
   "id": "Q10863526",
@@ -7448,6 +7696,35 @@
   "last_year": 1863
  },
  {
+  "id": "Q10863536",
+  "name": "守谷藩",
+  "positions": [
+   "Q142534353"
+  ],
+  "back": [
+   "Q142534353"
+  ],
+  "coord": {
+   "lat": 35.9473,
+   "lon": 139.99904,
+   "source": "P625",
+   "source_item": "Q10863536",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q1053695",
+   "name": "下総国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "守谷藩",
+  "first_year": 1590,
+  "last_year": 1681
+ },
+ {
   "id": "Q10863537",
   "name": "山上藩",
   "positions": [
@@ -7533,6 +7810,29 @@
   "wikipedia": "山崎藩",
   "first_year": 1615,
   "last_year": 1871
+ },
+ {
+  "id": "Q10863540",
+  "name": "下野山川藩",
+  "positions": [
+   "Q142534026"
+  ],
+  "back": [
+   "Q142534026"
+  ],
+  "coord": null,
+  "province": {
+   "id": "Q1053699",
+   "name": "下野国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": "下野山川藩",
+  "first_year": 1635,
+  "last_year": 1638
  },
  {
   "id": "Q10863541",
@@ -7721,6 +8021,30 @@
   "last_year": 1617
  },
  {
+  "id": "Q10863550",
+  "name": "茂木藩",
+  "positions": [
+   "Q142534595"
+  ],
+  "back": [
+   "Q142534595"
+  ],
+  "coord": {
+   "lat": 36.53211,
+   "lon": 140.18756,
+   "source": "P36",
+   "source_item": "Q644327",
+   "source_label": "茂木町",
+   "precision": "approx"
+  },
+  "province": null,
+  "province_source": null,
+  "region": null,
+  "wikipedia": "茂木藩",
+  "first_year": 1871,
+  "last_year": 1871
+ },
+ {
   "id": "Q10863551",
   "name": "谷村藩",
   "positions": [
@@ -7730,12 +8054,12 @@
    "Q141694115"
   ],
   "coord": {
-   "lat": 35.55156,
-   "lon": 138.90547,
-   "source": "P36",
-   "source_item": "Q11632980",
-   "source_label": "谷村町",
-   "precision": "approx"
+   "lat": 35.55164,
+   "lon": 138.90647,
+   "source": "P159",
+   "source_item": "Q11632966",
+   "source_label": "谷村城",
+   "precision": "exact"
   },
   "province": {
    "id": "Q858076",
@@ -8063,7 +8387,14 @@
   "back": [
    "Q141680414"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 37.81914,
+   "lon": 140.56297,
+   "source": "P159/P131",
+   "source_item": "Q858423",
+   "source_label": "伊達市",
+   "precision": "approx"
+  },
   "province": {
    "id": "Q907389",
    "name": "陸奥国"
@@ -8397,7 +8728,7 @@
   ],
   "region": "四国",
   "wikipedia": "土佐藩",
-  "first_year": 1601,
+  "first_year": 1603,
   "last_year": 1871
  },
  {
@@ -8628,7 +8959,7 @@
   "region": "九州",
   "wikipedia": "肥後新田藩",
   "first_year": 1666,
-  "last_year": 1870
+  "last_year": 1868
  },
  {
   "id": "Q123110957",
@@ -8691,7 +9022,7 @@
    "Q141737845"
   ],
   "back": [
-   "Q141733594"
+   "Q141737845"
   ],
   "coord": {
    "lat": 35.5074,
@@ -8784,6 +9115,23 @@
   "wikipedia": "米沢新田藩",
   "first_year": 1719,
   "last_year": 1869
+ },
+ {
+  "id": "Q12609769",
+  "name": "湯本藩",
+  "positions": [
+   "Q141661619"
+  ],
+  "back": [
+   "Q141661619"
+  ],
+  "coord": null,
+  "province": null,
+  "province_source": null,
+  "region": null,
+  "wikipedia": "湯本藩",
+  "first_year": 1670,
+  "last_year": 1676
  },
  {
   "id": "Q12626275",
@@ -8910,14 +9258,21 @@
    "Q141661611",
    "Q141661612"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 39.16444,
+   "lon": 140.49583,
+   "source": "P159/P131",
+   "source_item": "Q633272",
+   "source_label": "湯沢市",
+   "precision": "approx"
+  },
   "province": {
    "id": "Q876032",
    "name": "出羽国"
   },
   "province_source": "config",
   "region": "北海道・東北",
-  "wikipedia": null,
+  "wikipedia": "岩崎藩",
   "first_year": 1701,
   "last_year": 1871
  },
@@ -8982,32 +9337,14 @@
   "last_year": 1630
  },
  {
-  "id": "Q141661613",
-  "name": "湯本藩",
-  "positions": [
-   "Q141661619"
-  ],
-  "back": [
-   "Q141661619"
-  ],
-  "coord": null,
-  "province": {
-   "id": "Q907389",
-   "name": "陸奥国"
-  },
-  "province_source": "config",
-  "region": "北海道・東北",
-  "wikipedia": null,
-  "first_year": 1670,
-  "last_year": 1676
- },
- {
   "id": "Q141732613",
   "name": "野本藩",
   "positions": [
    "Q141732701"
   ],
-  "back": [],
+  "back": [
+   "Q141732701"
+  ],
   "coord": null,
   "province": {
    "id": "Q907398",
@@ -9028,7 +9365,9 @@
   "positions": [
    "Q141732700"
   ],
-  "back": [],
+  "back": [
+   "Q141732700"
+  ],
   "coord": null,
   "province": {
    "id": "Q907398",
@@ -9044,32 +9383,46 @@
   "last_year": null
  },
  {
-  "id": "Q141732887",
-  "name": "松山新田藩",
+  "id": "Q141732722",
+  "name": "半原藩",
   "positions": [
-   "Q141732946"
+   "Q142534626"
   ],
   "back": [
-   "Q141732946"
+   "Q142534626"
   ],
   "coord": {
-   "lat": 33.84554,
-   "lon": 132.76572,
-   "source": "branch_of",
-   "source_item": "Q1042087",
-   "source_label": "伊予松山藩",
-   "precision": "branch"
+   "lat": 34.85873,
+   "lon": 137.50481,
+   "source": "P625",
+   "source_item": "Q141732722",
+   "precision": "exact"
   },
   "province": {
-   "id": "Q907829",
-   "name": "伊予国"
+   "id": "Q768158",
+   "name": "三河国"
   },
   "province_source": "wikidata_direct",
   "province_property": [
    "P131"
   ],
-  "region": "四国",
-  "wikipedia": "松山新田藩",
+  "region": "東海・甲信",
+  "wikipedia": "半原藩",
+  "first_year": 1868,
+  "last_year": 1871
+ },
+ {
+  "id": "Q141732887",
+  "name": "Q141732887",
+  "positions": [
+   "Q141732946"
+  ],
+  "back": [],
+  "coord": null,
+  "province": null,
+  "province_source": null,
+  "region": null,
+  "wikipedia": null,
   "first_year": 1720,
   "last_year": 1765
  },
@@ -9145,7 +9498,7 @@
    "P131"
   ],
   "region": "中国",
-  "wikipedia": null,
+  "wikipedia": "美作宮川藩",
   "first_year": 1652,
   "last_year": 1697
  },
@@ -9240,6 +9593,123 @@
   "last_year": 1608
  },
  {
+  "id": "Q141945147",
+  "name": "高瀬藩",
+  "positions": [
+   "Q141945212"
+  ],
+  "back": [
+   "Q141945212"
+  ],
+  "coord": {
+   "lat": 32.9321,
+   "lon": 130.55539,
+   "source": "P625",
+   "source_item": "Q141945147",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q259705",
+   "name": "肥後国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "九州",
+  "wikipedia": null,
+  "first_year": 1868,
+  "last_year": 1870
+ },
+ {
+  "id": "Q142534219",
+  "name": "桜井藩",
+  "positions": [
+   "Q141694061"
+  ],
+  "back": [
+   "Q141694061"
+  ],
+  "coord": {
+   "lat": 35.37152,
+   "lon": 139.91141,
+   "source": "P625",
+   "source_item": "Q142534219",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q1055394",
+   "name": "上総国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": null,
+  "first_year": 1868,
+  "last_year": 1871
+ },
+ {
+  "id": "Q142534278",
+  "name": "貝淵藩",
+  "positions": [
+   "Q142534313"
+  ],
+  "back": [
+   "Q142534313"
+  ],
+  "coord": {
+   "lat": 35.37152,
+   "lon": 139.91141,
+   "source": "P625",
+   "source_item": "Q142534278",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q1055394",
+   "name": "上総国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": null,
+  "first_year": 1825,
+  "last_year": 1850
+ },
+ {
+  "id": "Q142534525",
+  "name": "甲府新田藩",
+  "positions": [
+   "Q142534559"
+  ],
+  "back": [
+   "Q142534559"
+  ],
+  "coord": {
+   "lat": 35.66214,
+   "lon": 138.56822,
+   "source": "branch_of",
+   "source_item": "Q661116",
+   "source_label": "甲府藩",
+   "precision": "branch"
+  },
+  "province": {
+   "id": "Q858076",
+   "name": "甲斐国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "関東",
+  "wikipedia": null,
+  "first_year": 1709,
+  "last_year": 1724
+ },
+ {
   "id": "Q16180027",
   "name": "斗南藩",
   "positions": [
@@ -9305,6 +9775,35 @@
   "wikipedia": "日田藩",
   "first_year": 1616,
   "last_year": 1686
+ },
+ {
+  "id": "Q17227786",
+  "name": "浦戸藩",
+  "positions": [
+   "Q142088710"
+  ],
+  "back": [
+   "Q142088710"
+  ],
+  "coord": {
+   "lat": 33.49719,
+   "lon": 133.572,
+   "source": "P625",
+   "source_item": "Q17227786",
+   "precision": "exact"
+  },
+  "province": {
+   "id": "Q857330",
+   "name": "土佐国"
+  },
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
+  "region": "四国",
+  "wikipedia": "浦戸藩",
+  "first_year": 1601,
+  "last_year": 1603
  },
  {
   "id": "Q18669712",
@@ -10161,7 +10660,13 @@
   "back": [
    "Q141733950"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 36.3095,
+   "lon": 136.30747,
+   "source": "P625",
+   "source_item": "Q3034431",
+   "precision": "exact"
+  },
   "province": {
    "id": "Q907469",
    "name": "加賀国"
@@ -10849,7 +11354,14 @@
   "back": [
    "Q141693994"
   ],
-  "coord": null,
+  "coord": {
+   "lat": 36.86944,
+   "lon": 140.12167,
+   "source": "P159",
+   "source_item": "Q11678775",
+   "source_label": "黒羽城",
+   "precision": "exact"
+  },
   "province": {
    "id": "Q1053699",
    "name": "下野国"
@@ -11214,8 +11726,8 @@
    "Q141678914"
   ],
   "coord": {
-   "lat": 36.10064,
-   "lon": 139.7828,
+   "lat": 36.09676,
+   "lon": 139.78017,
    "source": "P159",
    "source_item": "Q2970671",
    "source_label": "関宿城",
@@ -11620,11 +12132,11 @@
    "Q141733875"
   ],
   "coord": {
-   "lat": 34.55936,
-   "lon": 135.84369,
-   "source": "P36",
-   "source_item": "Q1632793",
-   "source_label": "柳本町",
+   "lat": 34.59667,
+   "lon": 135.83722,
+   "source": "P159/P131",
+   "source_item": "Q502196",
+   "source_label": "天理市",
    "precision": "approx"
   },
   "province": {
@@ -12022,7 +12534,10 @@
    "id": "Q906926",
    "name": "肥前国"
   },
-  "province_source": "wikidata_p131",
+  "province_source": "wikidata_direct",
+  "province_property": [
+   "P131"
+  ],
   "region": "九州",
   "wikipedia": "唐津藩",
   "first_year": 1593,
@@ -12766,7 +13281,7 @@
   ],
   "region": "東海・甲信",
   "wikipedia": "三河吉田藩",
-  "first_year": 1600,
+  "first_year": 1601,
   "last_year": 1871
  },
  {
@@ -13473,7 +13988,7 @@
   "region": "北海道・東北",
   "wikipedia": "守山藩",
   "first_year": 1700,
-  "last_year": 1871
+  "last_year": 1870
  },
  {
   "id": "Q910993",

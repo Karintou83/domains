@@ -1,5 +1,810 @@
 [
  {
+  "pos": "http://www.wikidata.org/entity/Q141680190",
+  "domain": "http://www.wikidata.org/entity/Q8192275",
+  "back": "http://www.wikidata.org/entity/Q141680190",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "岡藩主",
+  "domainLabel": "岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680194",
+  "domain": "http://www.wikidata.org/entity/Q12162070",
+  "back": "http://www.wikidata.org/entity/Q141680194",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "東蓮寺藩主",
+  "domainLabel": "東蓮寺藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680192",
+  "domain": "http://www.wikidata.org/entity/Q24900616",
+  "back": "http://www.wikidata.org/entity/Q141680192",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "豊後高松藩主",
+  "domainLabel": "豊後高松藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680206",
+  "domain": "http://www.wikidata.org/entity/Q109359686",
+  "back": "http://www.wikidata.org/entity/Q141680206",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "松崎藩主",
+  "domainLabel": "松崎藩",
+  "coord": "Point(130.580722 33.39625)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680207",
+  "domain": "http://www.wikidata.org/entity/Q426826",
+  "back": "http://www.wikidata.org/entity/Q141680207",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "久留米藩主",
+  "domainLabel": "久留米藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680205",
+  "domain": "http://www.wikidata.org/entity/Q12077489",
+  "back": "http://www.wikidata.org/entity/Q141680205",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "秋月藩主",
+  "domainLabel": "秋月藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680210",
+  "domain": "http://www.wikidata.org/entity/Q743925",
+  "back": "http://www.wikidata.org/entity/Q141680210",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "唐津藩主",
+  "domainLabel": "唐津藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680208",
+  "domain": "http://www.wikidata.org/entity/Q3034574",
+  "back": "http://www.wikidata.org/entity/Q141680208",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "柳河藩主",
+  "domainLabel": "柳河藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680214",
+  "domain": "http://www.wikidata.org/entity/Q2975995",
+  "back": "http://www.wikidata.org/entity/Q141680214",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "佐賀藩主",
+  "domainLabel": "佐賀藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680215",
+  "domain": "http://www.wikidata.org/entity/Q1067713",
+  "back": "http://www.wikidata.org/entity/Q141680215",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大村藩主",
+  "domainLabel": "大村藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680212",
+  "domain": "http://www.wikidata.org/entity/Q12168152",
+  "back": "http://www.wikidata.org/entity/Q141680212",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "平戸新田藩主",
+  "domainLabel": "平戸新田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680213",
+  "domain": "http://www.wikidata.org/entity/Q3034444",
+  "back": "http://www.wikidata.org/entity/Q141680213",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "蓮池藩主",
+  "domainLabel": "蓮池藩",
+  "coord": "Point(130.358693 33.243671)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680218",
+  "domain": "http://www.wikidata.org/entity/Q1067706",
+  "back": "http://www.wikidata.org/entity/Q141680218",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "島原藩主",
+  "domainLabel": "島原藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680221",
+  "domain": "http://www.wikidata.org/entity/Q3034437",
+  "back": "http://www.wikidata.org/entity/Q141680221",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "福江藩主",
+  "domainLabel": "福江藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680226",
+  "domain": "http://www.wikidata.org/entity/Q12168171",
+  "back": "http://www.wikidata.org/entity/Q141680226",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "肥後新田藩主",
+  "domainLabel": "肥後新田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680227",
+  "domain": "http://www.wikidata.org/entity/Q1194248",
+  "back": "http://www.wikidata.org/entity/Q141680227",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "熊本藩主",
+  "domainLabel": "熊本藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680225",
+  "domain": "http://www.wikidata.org/entity/Q1067698",
+  "back": "http://www.wikidata.org/entity/Q141680225",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "対馬府中藩主",
+  "domainLabel": "対馬府中藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680231",
+  "domain": "http://www.wikidata.org/entity/Q10863441",
+  "back": "http://www.wikidata.org/entity/Q141680231",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "延岡藩主",
+  "domainLabel": "延岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680228",
+  "domain": "http://www.wikidata.org/entity/Q3034413",
+  "back": "http://www.wikidata.org/entity/Q141680228",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "宇土藩主",
+  "domainLabel": "宇土藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680229",
+  "domain": "http://www.wikidata.org/entity/Q10863437",
+  "back": "http://www.wikidata.org/entity/Q141680229",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "富岡藩主",
+  "domainLabel": "富岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680234",
+  "domain": "http://www.wikidata.org/entity/Q8192240",
+  "back": "http://www.wikidata.org/entity/Q141680234",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "飫肥藩主",
+  "domainLabel": "飫肥藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680235",
+  "domain": "http://www.wikidata.org/entity/Q676187",
+  "back": "http://www.wikidata.org/entity/Q141680235",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "薩摩藩主",
+  "domainLabel": "薩摩藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680232",
+  "domain": "http://www.wikidata.org/entity/Q3034541",
+  "back": "http://www.wikidata.org/entity/Q141680232",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "高鍋藩主",
+  "domainLabel": "高鍋藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680233",
+  "domain": "http://www.wikidata.org/entity/Q10863373",
+  "back": "http://www.wikidata.org/entity/Q141680233",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "佐土原藩主",
+  "domainLabel": "佐土原藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680237",
+  "domain": "http://www.wikidata.org/entity/Q3034455",
+  "back": "http://www.wikidata.org/entity/Q141680237",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "人吉藩主",
+  "domainLabel": "人吉藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680407",
+  "domain": "http://www.wikidata.org/entity/Q10863417",
+  "back": "http://www.wikidata.org/entity/Q141680407",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "豊後高田藩主",
+  "domainLabel": "高田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680405",
+  "domain": "http://www.wikidata.org/entity/Q3034453",
+  "back": "http://www.wikidata.org/entity/Q141680405",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "平戸藩主",
+  "domainLabel": "平戸藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680414",
+  "domain": "http://www.wikidata.org/entity/Q111655770",
+  "back": "http://www.wikidata.org/entity/Q141680414",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下手渡藩主",
+  "domainLabel": "下手渡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680413",
+  "domain": "http://www.wikidata.org/entity/Q27506184",
+  "back": "http://www.wikidata.org/entity/Q141680413",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "三池藩主",
+  "domainLabel": "三池藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680418",
+  "domain": "http://www.wikidata.org/entity/Q1893606",
+  "back": "http://www.wikidata.org/entity/Q141680418",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "中津藩主",
+  "domainLabel": "中津藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141680419",
+  "domain": "http://www.wikidata.org/entity/Q17224733",
+  "back": "http://www.wikidata.org/entity/Q141680419",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "日田藩主",
+  "domainLabel": "日田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693969",
+  "domain": "http://www.wikidata.org/entity/Q10863258",
+  "back": "http://www.wikidata.org/entity/Q141693969",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "岩富藩主",
+  "domainLabel": "岩富藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693978",
+  "domain": "http://www.wikidata.org/entity/Q1004324",
+  "back": "http://www.wikidata.org/entity/Q141693978",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "安中藩主",
+  "domainLabel": "安中藩",
+  "coord": "Point(138.894031 36.330218)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693979",
+  "domain": "http://www.wikidata.org/entity/Q10863413",
+  "back": "http://www.wikidata.org/entity/Q141693979",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "高崎藩主",
+  "domainLabel": "高崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693977",
+  "domain": "http://www.wikidata.org/entity/Q10863454",
+  "back": "http://www.wikidata.org/entity/Q141693977",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "沼田藩主",
+  "domainLabel": "沼田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693982",
+  "domain": "http://www.wikidata.org/entity/Q3034394",
+  "back": "http://www.wikidata.org/entity/Q141693982",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "小幡藩主",
+  "domainLabel": "小幡藩",
+  "coord": "Point(138.914830555 36.228466666)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693983",
+  "domain": "http://www.wikidata.org/entity/Q10863401",
+  "back": "http://www.wikidata.org/entity/Q141693983",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "総社藩主",
+  "domainLabel": "総社藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693980",
+  "domain": "http://www.wikidata.org/entity/Q10863241",
+  "back": "http://www.wikidata.org/entity/Q141693980",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "伊勢崎藩主",
+  "domainLabel": "伊勢崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693981",
+  "domain": "http://www.wikidata.org/entity/Q3034506",
+  "back": "http://www.wikidata.org/entity/Q141693981",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "七日市藩主",
+  "domainLabel": "七日市藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693986",
+  "domain": "http://www.wikidata.org/entity/Q10863299",
+  "back": "http://www.wikidata.org/entity/Q141693986",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "上野豊岡藩主",
+  "domainLabel": "上野豊岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693987",
+  "domain": "http://www.wikidata.org/entity/Q10863320",
+  "back": "http://www.wikidata.org/entity/Q141693987",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大胡藩主",
+  "domainLabel": "大胡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693984",
+  "domain": "http://www.wikidata.org/entity/Q10863466",
+  "back": "http://www.wikidata.org/entity/Q141693984",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "那波藩主",
+  "domainLabel": "那波藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693985",
+  "domain": "http://www.wikidata.org/entity/Q10863266",
+  "back": "http://www.wikidata.org/entity/Q141693985",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "板鼻藩主",
+  "domainLabel": "板鼻藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693990",
+  "domain": "http://www.wikidata.org/entity/Q10854996",
+  "back": "http://www.wikidata.org/entity/Q141693990",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "上里見藩主",
+  "domainLabel": "上里見藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693991",
+  "domain": "http://www.wikidata.org/entity/Q10863400",
+  "back": "http://www.wikidata.org/entity/Q141693991",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "篠塚藩主",
+  "domainLabel": "篠塚藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693988",
+  "domain": "http://www.wikidata.org/entity/Q10863397",
+  "back": "http://www.wikidata.org/entity/Q141693988",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "白井藩主",
+  "domainLabel": "白井藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693989",
+  "domain": "http://www.wikidata.org/entity/Q10863295",
+  "back": "http://www.wikidata.org/entity/Q141693989",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "青柳藩主",
+  "domainLabel": "青柳藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693994",
+  "domain": "http://www.wikidata.org/entity/Q3034477",
+  "back": "http://www.wikidata.org/entity/Q141693994",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "黒羽藩主",
+  "domainLabel": "黒羽藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693995",
+  "domain": "http://www.wikidata.org/entity/Q10863306",
+  "back": "http://www.wikidata.org/entity/Q141693995",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "喜連川藩主",
+  "domainLabel": "喜連川藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693992",
+  "domain": "http://www.wikidata.org/entity/Q10863294",
+  "back": "http://www.wikidata.org/entity/Q141693992",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "阿保藩主",
+  "domainLabel": "阿保藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693993",
+  "domain": "http://www.wikidata.org/entity/Q10863318",
+  "back": "http://www.wikidata.org/entity/Q141693993",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大田原藩主",
+  "domainLabel": "大田原藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693998",
+  "domain": "http://www.wikidata.org/entity/Q3034496",
+  "back": "http://www.wikidata.org/entity/Q141693998",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "壬生藩主",
+  "domainLabel": "壬生藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693999",
+  "domain": "http://www.wikidata.org/entity/Q10863374",
+  "back": "http://www.wikidata.org/entity/Q141693999",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "佐野藩主",
+  "domainLabel": "佐野藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693996",
+  "domain": "http://www.wikidata.org/entity/Q10863343",
+  "back": "http://www.wikidata.org/entity/Q141693996",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "烏山藩主",
+  "domainLabel": "烏山藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141693997",
+  "domain": "http://www.wikidata.org/entity/Q11449814",
+  "back": "http://www.wikidata.org/entity/Q141693997",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "宇都宮藩主",
+  "domainLabel": "宇都宮藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694002",
+  "domain": "http://www.wikidata.org/entity/Q10863265",
+  "back": "http://www.wikidata.org/entity/Q141694002",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "板橋藩主",
+  "domainLabel": "板橋藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694003",
+  "domain": "http://www.wikidata.org/entity/Q10863359",
+  "back": "http://www.wikidata.org/entity/Q141694003",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "鹿沼藩主",
+  "domainLabel": "鹿沼藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694000",
+  "domain": "http://www.wikidata.org/entity/Q10863467",
+  "back": "http://www.wikidata.org/entity/Q141694000",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "那須藩主",
+  "domainLabel": "那須藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694001",
+  "domain": "http://www.wikidata.org/entity/Q10863414",
+  "back": "http://www.wikidata.org/entity/Q141694001",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "高徳藩主",
+  "domainLabel": "高徳藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694006",
+  "domain": "http://www.wikidata.org/entity/Q10863287",
+  "back": "http://www.wikidata.org/entity/Q141694006",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "足利藩主",
+  "domainLabel": "足利藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694007",
+  "domain": "http://www.wikidata.org/entity/Q10863267",
+  "back": "http://www.wikidata.org/entity/Q141694007",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "榎本藩主",
+  "domainLabel": "榎本藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694004",
+  "domain": "http://www.wikidata.org/entity/Q11583112",
+  "back": "http://www.wikidata.org/entity/Q141694004",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "真岡藩主",
+  "domainLabel": "真岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694005",
+  "domain": "http://www.wikidata.org/entity/Q10863368",
+  "back": "http://www.wikidata.org/entity/Q141694005",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下野上田藩主",
+  "domainLabel": "下野上田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694015",
+  "domain": "http://www.wikidata.org/entity/Q10863369",
+  "back": "http://www.wikidata.org/entity/Q141694015",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下野富田藩主",
+  "domainLabel": "下野富田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694018",
+  "domain": "http://www.wikidata.org/entity/Q10863487",
+  "back": "http://www.wikidata.org/entity/Q141694018",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "吹上藩主",
+  "domainLabel": "吹上藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694019",
+  "domain": "http://www.wikidata.org/entity/Q10863460",
+  "back": "http://www.wikidata.org/entity/Q141694019",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "西方藩主",
+  "domainLabel": "西方藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694016",
+  "domain": "http://www.wikidata.org/entity/Q10863509",
+  "back": "http://www.wikidata.org/entity/Q141694016",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "皆川藩主",
+  "domainLabel": "皆川藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694017",
+  "domain": "http://www.wikidata.org/entity/Q10863328",
+  "back": "http://www.wikidata.org/entity/Q141694017",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "小山藩主",
+  "domainLabel": "小山藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694022",
+  "domain": "http://www.wikidata.org/entity/Q10863492",
+  "back": "http://www.wikidata.org/entity/Q141694022",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "常陸松岡藩主",
+  "domainLabel": "常陸松岡藩",
+  "coord": "Point(140.70792 36.730858)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694023",
+  "domain": "http://www.wikidata.org/entity/Q10863370",
+  "back": "http://www.wikidata.org/entity/Q141694023",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下館藩主",
+  "domainLabel": "下館藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694020",
+  "domain": "http://www.wikidata.org/entity/Q10863315",
+  "back": "http://www.wikidata.org/entity/Q141694020",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大宮藩主",
+  "domainLabel": "大宮藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694021",
+  "domain": "http://www.wikidata.org/entity/Q3034461",
+  "back": "http://www.wikidata.org/entity/Q141694021",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "笠間藩主",
+  "domainLabel": "笠間藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694026",
+  "domain": "http://www.wikidata.org/entity/Q10863553",
+  "back": "http://www.wikidata.org/entity/Q141694026",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "谷田部藩主",
+  "domainLabel": "谷田部藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694027",
+  "domain": "http://www.wikidata.org/entity/Q10863279",
+  "back": "http://www.wikidata.org/entity/Q141694027",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "牛久藩主",
+  "domainLabel": "牛久藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694024",
+  "domain": "http://www.wikidata.org/entity/Q3034525",
+  "back": "http://www.wikidata.org/entity/Q141694024",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下妻藩主",
+  "domainLabel": "下妻藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694025",
+  "domain": "http://www.wikidata.org/entity/Q10863434",
+  "back": "http://www.wikidata.org/entity/Q141694025",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "土浦藩主",
+  "domainLabel": "土浦藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694030",
+  "domain": "http://www.wikidata.org/entity/Q10863484",
+  "back": "http://www.wikidata.org/entity/Q141694030",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "保内藩主",
+  "domainLabel": "保内藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694031",
+  "domain": "http://www.wikidata.org/entity/Q10863510",
+  "back": "http://www.wikidata.org/entity/Q141694031",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "真壁藩主",
+  "domainLabel": "真壁藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694028",
+  "domain": "http://www.wikidata.org/entity/Q10863296",
+  "back": "http://www.wikidata.org/entity/Q141694028",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "麻生藩主",
+  "domainLabel": "麻生藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694029",
+  "domain": "http://www.wikidata.org/entity/Q10856234",
+  "back": "http://www.wikidata.org/entity/Q141694029",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "額田藩主",
+  "domainLabel": "額田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694034",
+  "domain": "http://www.wikidata.org/entity/Q10863491",
+  "back": "http://www.wikidata.org/entity/Q141694034",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "常陸北条藩主",
+  "domainLabel": "常陸北条藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694035",
+  "domain": "http://www.wikidata.org/entity/Q10863388",
+  "back": "http://www.wikidata.org/entity/Q141694035",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "志筑藩主",
+  "domainLabel": "志筑藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694032",
+  "domain": "http://www.wikidata.org/entity/Q10855066",
+  "back": "http://www.wikidata.org/entity/Q141694032",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "片野藩主",
+  "domainLabel": "片野藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694033",
+  "domain": "http://www.wikidata.org/entity/Q10855065",
+  "back": "http://www.wikidata.org/entity/Q141694033",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "柿岡藩主",
+  "domainLabel": "柿岡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694038",
+  "domain": "http://www.wikidata.org/entity/Q10863439",
+  "back": "http://www.wikidata.org/entity/Q141694038",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "常陸古渡藩主",
+  "domainLabel": "常陸古渡藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694039",
+  "domain": "http://www.wikidata.org/entity/Q10863274",
+  "back": "http://www.wikidata.org/entity/Q141694039",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "江戸崎藩主",
+  "domainLabel": "江戸崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694036",
+  "domain": "http://www.wikidata.org/entity/Q10856335",
+  "back": "http://www.wikidata.org/entity/Q141694036",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "玉取藩主",
+  "domainLabel": "玉取藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694037",
+  "domain": "http://www.wikidata.org/entity/Q10855302",
+  "back": "http://www.wikidata.org/entity/Q141694037",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "小張藩主",
+  "domainLabel": "小張藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694042",
+  "domain": "http://www.wikidata.org/entity/Q3034518",
+  "back": "http://www.wikidata.org/entity/Q141694042",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "佐貫藩主",
+  "domainLabel": "佐貫藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694043",
+  "domain": "http://www.wikidata.org/entity/Q3034385",
+  "back": "http://www.wikidata.org/entity/Q141694043",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "一宮藩主",
+  "domainLabel": "一宮藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694040",
+  "domain": "http://www.wikidata.org/entity/Q10863554",
+  "back": "http://www.wikidata.org/entity/Q141694040",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "龍ヶ崎藩主",
+  "domainLabel": "龍ヶ崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694041",
+  "domain": "http://www.wikidata.org/entity/Q3034387",
+  "back": "http://www.wikidata.org/entity/Q141694041",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "飯野藩主",
+  "domainLabel": "飯野藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694044",
+  "domain": "http://www.wikidata.org/entity/Q1002840",
+  "back": "http://www.wikidata.org/entity/Q141694044",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "久留里藩主",
+  "domainLabel": "久留里藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694045",
+  "domain": "http://www.wikidata.org/entity/Q3034420",
+  "back": "http://www.wikidata.org/entity/Q141694045",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大多喜藩主",
+  "domainLabel": "大多喜藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694054",
+  "domain": "http://www.wikidata.org/entity/Q10863499",
+  "back": "http://www.wikidata.org/entity/Q141694054",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "松尾藩主",
+  "domainLabel": "松尾藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694055",
+  "domain": "http://www.wikidata.org/entity/Q10863251",
+  "back": "http://www.wikidata.org/entity/Q141694055",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "大網藩主",
+  "domainLabel": "大網藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694053",
+  "domain": "http://www.wikidata.org/entity/Q369285",
+  "back": "http://www.wikidata.org/entity/Q141694053",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "五井藩主",
+  "domainLabel": "五井藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694058",
+  "domain": "http://www.wikidata.org/entity/Q10854976",
+  "back": "http://www.wikidata.org/entity/Q141694058",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "上総苅谷藩主",
+  "domainLabel": "上総苅谷藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694059",
+  "domain": "http://www.wikidata.org/entity/Q10863253",
+  "back": "http://www.wikidata.org/entity/Q141694059",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "姉崎藩主",
+  "domainLabel": "姉崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141694056",
+  "domain": "http://www.wikidata.org/entity/Q10863508",
+  "back": "http://www.wikidata.org/entity/Q141694056",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "百首藩主",
+  "domainLabel": "百首藩"
+ },
+ {
   "pos": "http://www.wikidata.org/entity/Q141733737",
   "domain": "http://www.wikidata.org/entity/Q1005450",
   "back": "http://www.wikidata.org/entity/Q141733737",
@@ -842,11 +1647,12 @@
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141694061",
-  "domain": "http://www.wikidata.org/entity/Q1040575",
+  "domain": "http://www.wikidata.org/entity/Q142534219",
   "back": "http://www.wikidata.org/entity/Q141694061",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "桜井藩主",
-  "domainLabel": "請西藩"
+  "domainLabel": "桜井藩",
+  "coord": "Point(139.9114131 35.3715221)"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141694066",
@@ -1235,6 +2041,7 @@
  {
   "pos": "http://www.wikidata.org/entity/Q141732700",
   "domain": "http://www.wikidata.org/entity/Q141732683",
+  "back": "http://www.wikidata.org/entity/Q141732700",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "東方藩主",
   "domainLabel": "東方藩"
@@ -1242,6 +2049,7 @@
  {
   "pos": "http://www.wikidata.org/entity/Q141732701",
   "domain": "http://www.wikidata.org/entity/Q141732613",
+  "back": "http://www.wikidata.org/entity/Q141732701",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "野本藩主",
   "domainLabel": "野本藩"
@@ -1333,10 +2141,9 @@
  {
   "pos": "http://www.wikidata.org/entity/Q141732946",
   "domain": "http://www.wikidata.org/entity/Q141732887",
-  "back": "http://www.wikidata.org/entity/Q141732946",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "松山新田藩主",
-  "domainLabel": "松山新田藩"
+  "domainLabel": "Q141732887"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141732947",
@@ -1613,811 +2420,6 @@
   "domainLabel": "松長藩"
  },
  {
-  "pos": "http://www.wikidata.org/entity/Q141680190",
-  "domain": "http://www.wikidata.org/entity/Q8192275",
-  "back": "http://www.wikidata.org/entity/Q141680190",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "岡藩主",
-  "domainLabel": "岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680194",
-  "domain": "http://www.wikidata.org/entity/Q12162070",
-  "back": "http://www.wikidata.org/entity/Q141680194",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "東蓮寺藩主",
-  "domainLabel": "東蓮寺藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680192",
-  "domain": "http://www.wikidata.org/entity/Q24900616",
-  "back": "http://www.wikidata.org/entity/Q141680192",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "豊後高松藩主",
-  "domainLabel": "豊後高松藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680206",
-  "domain": "http://www.wikidata.org/entity/Q109359686",
-  "back": "http://www.wikidata.org/entity/Q141680206",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "松崎藩主",
-  "domainLabel": "松崎藩",
-  "coord": "Point(130.580722 33.39625)"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680207",
-  "domain": "http://www.wikidata.org/entity/Q426826",
-  "back": "http://www.wikidata.org/entity/Q141680207",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "久留米藩主",
-  "domainLabel": "久留米藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680205",
-  "domain": "http://www.wikidata.org/entity/Q12077489",
-  "back": "http://www.wikidata.org/entity/Q141680205",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "秋月藩主",
-  "domainLabel": "秋月藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680210",
-  "domain": "http://www.wikidata.org/entity/Q743925",
-  "back": "http://www.wikidata.org/entity/Q141680210",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "唐津藩主",
-  "domainLabel": "唐津藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680208",
-  "domain": "http://www.wikidata.org/entity/Q3034574",
-  "back": "http://www.wikidata.org/entity/Q141680208",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "柳河藩主",
-  "domainLabel": "柳河藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680214",
-  "domain": "http://www.wikidata.org/entity/Q2975995",
-  "back": "http://www.wikidata.org/entity/Q141680214",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "佐賀藩主",
-  "domainLabel": "佐賀藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680215",
-  "domain": "http://www.wikidata.org/entity/Q1067713",
-  "back": "http://www.wikidata.org/entity/Q141680215",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大村藩主",
-  "domainLabel": "大村藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680212",
-  "domain": "http://www.wikidata.org/entity/Q12168152",
-  "back": "http://www.wikidata.org/entity/Q141680212",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "平戸新田藩主",
-  "domainLabel": "平戸新田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680213",
-  "domain": "http://www.wikidata.org/entity/Q3034444",
-  "back": "http://www.wikidata.org/entity/Q141680213",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "蓮池藩主",
-  "domainLabel": "蓮池藩",
-  "coord": "Point(130.358693 33.243671)"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680218",
-  "domain": "http://www.wikidata.org/entity/Q1067706",
-  "back": "http://www.wikidata.org/entity/Q141680218",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "島原藩主",
-  "domainLabel": "島原藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680221",
-  "domain": "http://www.wikidata.org/entity/Q3034437",
-  "back": "http://www.wikidata.org/entity/Q141680221",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "福江藩主",
-  "domainLabel": "福江藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680226",
-  "domain": "http://www.wikidata.org/entity/Q12168171",
-  "back": "http://www.wikidata.org/entity/Q141680226",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "肥後新田藩主",
-  "domainLabel": "肥後新田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680227",
-  "domain": "http://www.wikidata.org/entity/Q1194248",
-  "back": "http://www.wikidata.org/entity/Q141680227",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "熊本藩主",
-  "domainLabel": "熊本藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680225",
-  "domain": "http://www.wikidata.org/entity/Q1067698",
-  "back": "http://www.wikidata.org/entity/Q141680225",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "対馬府中藩主",
-  "domainLabel": "対馬府中藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680231",
-  "domain": "http://www.wikidata.org/entity/Q10863441",
-  "back": "http://www.wikidata.org/entity/Q141680231",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "延岡藩主",
-  "domainLabel": "延岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680228",
-  "domain": "http://www.wikidata.org/entity/Q3034413",
-  "back": "http://www.wikidata.org/entity/Q141680228",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "宇土藩主",
-  "domainLabel": "宇土藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680229",
-  "domain": "http://www.wikidata.org/entity/Q10863437",
-  "back": "http://www.wikidata.org/entity/Q141680229",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "富岡藩主",
-  "domainLabel": "富岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680234",
-  "domain": "http://www.wikidata.org/entity/Q8192240",
-  "back": "http://www.wikidata.org/entity/Q141680234",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "飫肥藩主",
-  "domainLabel": "飫肥藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680235",
-  "domain": "http://www.wikidata.org/entity/Q676187",
-  "back": "http://www.wikidata.org/entity/Q141680235",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "薩摩藩主",
-  "domainLabel": "薩摩藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680232",
-  "domain": "http://www.wikidata.org/entity/Q3034541",
-  "back": "http://www.wikidata.org/entity/Q141680232",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "高鍋藩主",
-  "domainLabel": "高鍋藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680233",
-  "domain": "http://www.wikidata.org/entity/Q10863373",
-  "back": "http://www.wikidata.org/entity/Q141680233",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "佐土原藩主",
-  "domainLabel": "佐土原藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680237",
-  "domain": "http://www.wikidata.org/entity/Q3034455",
-  "back": "http://www.wikidata.org/entity/Q141680237",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "人吉藩主",
-  "domainLabel": "人吉藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680407",
-  "domain": "http://www.wikidata.org/entity/Q10863417",
-  "back": "http://www.wikidata.org/entity/Q141680407",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "豊後高田藩主",
-  "domainLabel": "高田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680405",
-  "domain": "http://www.wikidata.org/entity/Q3034453",
-  "back": "http://www.wikidata.org/entity/Q141680405",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "平戸藩主",
-  "domainLabel": "平戸藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680414",
-  "domain": "http://www.wikidata.org/entity/Q111655770",
-  "back": "http://www.wikidata.org/entity/Q141680414",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "下手渡藩主",
-  "domainLabel": "下手渡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680413",
-  "domain": "http://www.wikidata.org/entity/Q27506184",
-  "back": "http://www.wikidata.org/entity/Q141680413",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "三池藩主",
-  "domainLabel": "三池藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680418",
-  "domain": "http://www.wikidata.org/entity/Q1893606",
-  "back": "http://www.wikidata.org/entity/Q141680418",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "中津藩主",
-  "domainLabel": "中津藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141680419",
-  "domain": "http://www.wikidata.org/entity/Q17224733",
-  "back": "http://www.wikidata.org/entity/Q141680419",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "日田藩主",
-  "domainLabel": "日田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693969",
-  "domain": "http://www.wikidata.org/entity/Q10863258",
-  "back": "http://www.wikidata.org/entity/Q141693969",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "岩富藩主",
-  "domainLabel": "岩富藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693978",
-  "domain": "http://www.wikidata.org/entity/Q1004324",
-  "back": "http://www.wikidata.org/entity/Q141693978",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "安中藩主",
-  "domainLabel": "安中藩",
-  "coord": "Point(138.894031 36.330218)"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693979",
-  "domain": "http://www.wikidata.org/entity/Q10863413",
-  "back": "http://www.wikidata.org/entity/Q141693979",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "高崎藩主",
-  "domainLabel": "高崎藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693977",
-  "domain": "http://www.wikidata.org/entity/Q10863454",
-  "back": "http://www.wikidata.org/entity/Q141693977",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "沼田藩主",
-  "domainLabel": "沼田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693982",
-  "domain": "http://www.wikidata.org/entity/Q3034394",
-  "back": "http://www.wikidata.org/entity/Q141693982",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "小幡藩主",
-  "domainLabel": "小幡藩",
-  "coord": "Point(138.914830555 36.228466666)"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693983",
-  "domain": "http://www.wikidata.org/entity/Q10863401",
-  "back": "http://www.wikidata.org/entity/Q141693983",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "総社藩主",
-  "domainLabel": "総社藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693980",
-  "domain": "http://www.wikidata.org/entity/Q10863241",
-  "back": "http://www.wikidata.org/entity/Q141693980",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "伊勢崎藩主",
-  "domainLabel": "伊勢崎藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693981",
-  "domain": "http://www.wikidata.org/entity/Q3034506",
-  "back": "http://www.wikidata.org/entity/Q141693981",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "七日市藩主",
-  "domainLabel": "七日市藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693986",
-  "domain": "http://www.wikidata.org/entity/Q10863299",
-  "back": "http://www.wikidata.org/entity/Q141693986",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "上野豊岡藩主",
-  "domainLabel": "上野豊岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693987",
-  "domain": "http://www.wikidata.org/entity/Q10863320",
-  "back": "http://www.wikidata.org/entity/Q141693987",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大胡藩主",
-  "domainLabel": "大胡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693984",
-  "domain": "http://www.wikidata.org/entity/Q10863466",
-  "back": "http://www.wikidata.org/entity/Q141693984",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "那波藩主",
-  "domainLabel": "那波藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693985",
-  "domain": "http://www.wikidata.org/entity/Q10863266",
-  "back": "http://www.wikidata.org/entity/Q141693985",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "板鼻藩主",
-  "domainLabel": "板鼻藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693990",
-  "domain": "http://www.wikidata.org/entity/Q10854996",
-  "back": "http://www.wikidata.org/entity/Q141693990",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "上里見藩主",
-  "domainLabel": "上里見藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693991",
-  "domain": "http://www.wikidata.org/entity/Q10863400",
-  "back": "http://www.wikidata.org/entity/Q141693991",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "篠塚藩主",
-  "domainLabel": "篠塚藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693988",
-  "domain": "http://www.wikidata.org/entity/Q10863397",
-  "back": "http://www.wikidata.org/entity/Q141693988",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "白井藩主",
-  "domainLabel": "白井藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693989",
-  "domain": "http://www.wikidata.org/entity/Q10863295",
-  "back": "http://www.wikidata.org/entity/Q141693989",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "青柳藩主",
-  "domainLabel": "青柳藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693994",
-  "domain": "http://www.wikidata.org/entity/Q3034477",
-  "back": "http://www.wikidata.org/entity/Q141693994",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "黒羽藩主",
-  "domainLabel": "黒羽藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693995",
-  "domain": "http://www.wikidata.org/entity/Q10863306",
-  "back": "http://www.wikidata.org/entity/Q141693995",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "喜連川藩主",
-  "domainLabel": "喜連川藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693992",
-  "domain": "http://www.wikidata.org/entity/Q10863294",
-  "back": "http://www.wikidata.org/entity/Q141693992",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "阿保藩主",
-  "domainLabel": "阿保藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693993",
-  "domain": "http://www.wikidata.org/entity/Q10863318",
-  "back": "http://www.wikidata.org/entity/Q141693993",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大田原藩主",
-  "domainLabel": "大田原藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693998",
-  "domain": "http://www.wikidata.org/entity/Q3034496",
-  "back": "http://www.wikidata.org/entity/Q141693998",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "壬生藩主",
-  "domainLabel": "壬生藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693999",
-  "domain": "http://www.wikidata.org/entity/Q10863374",
-  "back": "http://www.wikidata.org/entity/Q141693999",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "佐野藩主",
-  "domainLabel": "佐野藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693996",
-  "domain": "http://www.wikidata.org/entity/Q10863343",
-  "back": "http://www.wikidata.org/entity/Q141693996",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "烏山藩主",
-  "domainLabel": "烏山藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141693997",
-  "domain": "http://www.wikidata.org/entity/Q11449814",
-  "back": "http://www.wikidata.org/entity/Q141693997",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "宇都宮藩主",
-  "domainLabel": "宇都宮藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694002",
-  "domain": "http://www.wikidata.org/entity/Q10863265",
-  "back": "http://www.wikidata.org/entity/Q141694002",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "板橋藩主",
-  "domainLabel": "板橋藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694003",
-  "domain": "http://www.wikidata.org/entity/Q10863359",
-  "back": "http://www.wikidata.org/entity/Q141694003",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "鹿沼藩主",
-  "domainLabel": "鹿沼藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694000",
-  "domain": "http://www.wikidata.org/entity/Q10863467",
-  "back": "http://www.wikidata.org/entity/Q141694000",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "那須藩主",
-  "domainLabel": "那須藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694001",
-  "domain": "http://www.wikidata.org/entity/Q10863414",
-  "back": "http://www.wikidata.org/entity/Q141694001",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "高徳藩主",
-  "domainLabel": "高徳藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694006",
-  "domain": "http://www.wikidata.org/entity/Q10863287",
-  "back": "http://www.wikidata.org/entity/Q141694006",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "足利藩主",
-  "domainLabel": "足利藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694007",
-  "domain": "http://www.wikidata.org/entity/Q10863267",
-  "back": "http://www.wikidata.org/entity/Q141694007",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "榎本藩主",
-  "domainLabel": "榎本藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694004",
-  "domain": "http://www.wikidata.org/entity/Q11583112",
-  "back": "http://www.wikidata.org/entity/Q141694004",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "真岡藩主",
-  "domainLabel": "真岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694005",
-  "domain": "http://www.wikidata.org/entity/Q10863368",
-  "back": "http://www.wikidata.org/entity/Q141694005",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "下野上田藩主",
-  "domainLabel": "下野上田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694015",
-  "domain": "http://www.wikidata.org/entity/Q10863369",
-  "back": "http://www.wikidata.org/entity/Q141694015",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "下野富田藩主",
-  "domainLabel": "下野富田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694018",
-  "domain": "http://www.wikidata.org/entity/Q10863487",
-  "back": "http://www.wikidata.org/entity/Q141694018",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "吹上藩主",
-  "domainLabel": "吹上藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694019",
-  "domain": "http://www.wikidata.org/entity/Q10863460",
-  "back": "http://www.wikidata.org/entity/Q141694019",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "西方藩主",
-  "domainLabel": "西方藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694016",
-  "domain": "http://www.wikidata.org/entity/Q10863509",
-  "back": "http://www.wikidata.org/entity/Q141694016",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "皆川藩主",
-  "domainLabel": "皆川藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694017",
-  "domain": "http://www.wikidata.org/entity/Q10863328",
-  "back": "http://www.wikidata.org/entity/Q141694017",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "小山藩主",
-  "domainLabel": "小山藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694022",
-  "domain": "http://www.wikidata.org/entity/Q10863492",
-  "back": "http://www.wikidata.org/entity/Q141694022",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "常陸松岡藩主",
-  "domainLabel": "常陸松岡藩",
-  "coord": "Point(140.70792 36.730858)"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694023",
-  "domain": "http://www.wikidata.org/entity/Q10863370",
-  "back": "http://www.wikidata.org/entity/Q141694023",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "下館藩主",
-  "domainLabel": "下館藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694020",
-  "domain": "http://www.wikidata.org/entity/Q10863315",
-  "back": "http://www.wikidata.org/entity/Q141694020",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大宮藩主",
-  "domainLabel": "大宮藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694021",
-  "domain": "http://www.wikidata.org/entity/Q3034461",
-  "back": "http://www.wikidata.org/entity/Q141694021",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "笠間藩主",
-  "domainLabel": "笠間藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694026",
-  "domain": "http://www.wikidata.org/entity/Q10863553",
-  "back": "http://www.wikidata.org/entity/Q141694026",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "谷田部藩主",
-  "domainLabel": "谷田部藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694027",
-  "domain": "http://www.wikidata.org/entity/Q10863279",
-  "back": "http://www.wikidata.org/entity/Q141694027",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "牛久藩主",
-  "domainLabel": "牛久藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694024",
-  "domain": "http://www.wikidata.org/entity/Q3034525",
-  "back": "http://www.wikidata.org/entity/Q141694024",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "下妻藩主",
-  "domainLabel": "下妻藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694025",
-  "domain": "http://www.wikidata.org/entity/Q10863434",
-  "back": "http://www.wikidata.org/entity/Q141694025",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "土浦藩主",
-  "domainLabel": "土浦藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694030",
-  "domain": "http://www.wikidata.org/entity/Q10863484",
-  "back": "http://www.wikidata.org/entity/Q141694030",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "保内藩主",
-  "domainLabel": "保内藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694031",
-  "domain": "http://www.wikidata.org/entity/Q10863510",
-  "back": "http://www.wikidata.org/entity/Q141694031",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "真壁藩主",
-  "domainLabel": "真壁藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694028",
-  "domain": "http://www.wikidata.org/entity/Q10863296",
-  "back": "http://www.wikidata.org/entity/Q141694028",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "麻生藩主",
-  "domainLabel": "麻生藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694029",
-  "domain": "http://www.wikidata.org/entity/Q10856234",
-  "back": "http://www.wikidata.org/entity/Q141694029",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "額田藩主",
-  "domainLabel": "額田藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694034",
-  "domain": "http://www.wikidata.org/entity/Q10863491",
-  "back": "http://www.wikidata.org/entity/Q141694034",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "常陸北条藩主",
-  "domainLabel": "常陸北条藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694035",
-  "domain": "http://www.wikidata.org/entity/Q10863388",
-  "back": "http://www.wikidata.org/entity/Q141694035",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "志筑藩主",
-  "domainLabel": "志筑藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694032",
-  "domain": "http://www.wikidata.org/entity/Q10855066",
-  "back": "http://www.wikidata.org/entity/Q141694032",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "片野藩主",
-  "domainLabel": "片野藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694033",
-  "domain": "http://www.wikidata.org/entity/Q10855065",
-  "back": "http://www.wikidata.org/entity/Q141694033",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "柿岡藩主",
-  "domainLabel": "柿岡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694038",
-  "domain": "http://www.wikidata.org/entity/Q10863439",
-  "back": "http://www.wikidata.org/entity/Q141694038",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "常陸古渡藩主",
-  "domainLabel": "常陸古渡藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694039",
-  "domain": "http://www.wikidata.org/entity/Q10863274",
-  "back": "http://www.wikidata.org/entity/Q141694039",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "江戸崎藩主",
-  "domainLabel": "江戸崎藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694036",
-  "domain": "http://www.wikidata.org/entity/Q10856335",
-  "back": "http://www.wikidata.org/entity/Q141694036",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "玉取藩主",
-  "domainLabel": "玉取藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694037",
-  "domain": "http://www.wikidata.org/entity/Q10855302",
-  "back": "http://www.wikidata.org/entity/Q141694037",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "小張藩主",
-  "domainLabel": "小張藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694042",
-  "domain": "http://www.wikidata.org/entity/Q3034518",
-  "back": "http://www.wikidata.org/entity/Q141694042",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "佐貫藩主",
-  "domainLabel": "佐貫藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694043",
-  "domain": "http://www.wikidata.org/entity/Q3034385",
-  "back": "http://www.wikidata.org/entity/Q141694043",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "一宮藩主",
-  "domainLabel": "一宮藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694040",
-  "domain": "http://www.wikidata.org/entity/Q10863554",
-  "back": "http://www.wikidata.org/entity/Q141694040",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "龍ヶ崎藩主",
-  "domainLabel": "龍ヶ崎藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694041",
-  "domain": "http://www.wikidata.org/entity/Q3034387",
-  "back": "http://www.wikidata.org/entity/Q141694041",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "飯野藩主",
-  "domainLabel": "飯野藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694044",
-  "domain": "http://www.wikidata.org/entity/Q1002840",
-  "back": "http://www.wikidata.org/entity/Q141694044",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "久留里藩主",
-  "domainLabel": "久留里藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694045",
-  "domain": "http://www.wikidata.org/entity/Q3034420",
-  "back": "http://www.wikidata.org/entity/Q141694045",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大多喜藩主",
-  "domainLabel": "大多喜藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694054",
-  "domain": "http://www.wikidata.org/entity/Q10863499",
-  "back": "http://www.wikidata.org/entity/Q141694054",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "松尾藩主",
-  "domainLabel": "松尾藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694055",
-  "domain": "http://www.wikidata.org/entity/Q10863251",
-  "back": "http://www.wikidata.org/entity/Q141694055",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "大網藩主",
-  "domainLabel": "大網藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694053",
-  "domain": "http://www.wikidata.org/entity/Q369285",
-  "back": "http://www.wikidata.org/entity/Q141694053",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "五井藩主",
-  "domainLabel": "五井藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694058",
-  "domain": "http://www.wikidata.org/entity/Q10854976",
-  "back": "http://www.wikidata.org/entity/Q141694058",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "上総苅谷藩主",
-  "domainLabel": "上総苅谷藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694059",
-  "domain": "http://www.wikidata.org/entity/Q10863253",
-  "back": "http://www.wikidata.org/entity/Q141694059",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "姉崎藩主",
-  "domainLabel": "姉崎藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141694056",
-  "domain": "http://www.wikidata.org/entity/Q10863508",
-  "back": "http://www.wikidata.org/entity/Q141694056",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "百首藩主",
-  "domainLabel": "百首藩"
- },
- {
   "pos": "http://www.wikidata.org/entity/Q141515630",
   "domain": "http://www.wikidata.org/entity/Q1073012",
   "back": "http://www.wikidata.org/entity/Q141515630",
@@ -2569,14 +2571,6 @@
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "仁賀保藩主",
   "domainLabel": "仁賀保藩"
- },
- {
-  "pos": "http://www.wikidata.org/entity/Q141657998",
-  "domain": "http://www.wikidata.org/entity/Q141654775",
-  "back": "http://www.wikidata.org/entity/Q141657998",
-  "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "出羽松山藩主",
-  "domainLabel": "松山藩"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141657999",
@@ -2883,6 +2877,14 @@
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "岩崎藩主",
   "domainLabel": "岩崎藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141661619",
+  "domain": "http://www.wikidata.org/entity/Q12609769",
+  "back": "http://www.wikidata.org/entity/Q141661619",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "湯本藩主",
+  "domainLabel": "湯本藩"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141661696",
@@ -3293,7 +3295,8 @@
   "back": "http://www.wikidata.org/entity/Q141733950",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "大聖寺藩主",
-  "domainLabel": "大聖寺藩"
+  "domainLabel": "大聖寺藩",
+  "coord": "Point(136.307471944 36.3095)"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141733949",
@@ -3982,7 +3985,7 @@
  {
   "pos": "http://www.wikidata.org/entity/Q141737845",
   "domain": "http://www.wikidata.org/entity/Q123997456",
-  "back": "http://www.wikidata.org/entity/Q141733594",
+  "back": "http://www.wikidata.org/entity/Q141737845",
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "鹿奴藩主",
   "domainLabel": "鹿奴藩"
@@ -4012,20 +4015,157 @@
   "domainLabel": "小諸藩"
  },
  {
-  "pos": "http://www.wikidata.org/entity/Q141786187",
-  "domain": "http://www.wikidata.org/entity/Q141786081",
-  "back": "http://www.wikidata.org/entity/Q141786187",
+  "pos": "http://www.wikidata.org/entity/Q142088710",
+  "domain": "http://www.wikidata.org/entity/Q17227786",
+  "back": "http://www.wikidata.org/entity/Q142088710",
   "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "佐和山藩主",
-  "domainLabel": "佐和山藩"
+  "posLabel": "浦戸藩主",
+  "domainLabel": "浦戸藩",
+  "coord": "Point(133.572 33.497194444)"
  },
  {
-  "pos": "http://www.wikidata.org/entity/Q141661619",
-  "domain": "http://www.wikidata.org/entity/Q141661613",
-  "back": "http://www.wikidata.org/entity/Q141661619",
+  "pos": "http://www.wikidata.org/entity/Q142392329",
+  "domain": "http://www.wikidata.org/entity/Q10863351",
+  "back": "http://www.wikidata.org/entity/Q142392329",
   "p279": "http://www.wikidata.org/entity/Q24887524",
-  "posLabel": "湯本藩主",
-  "domainLabel": "湯本藩"
+  "posLabel": "興国寺藩主",
+  "domainLabel": "興国寺藩",
+  "coord": "Point(138.8071315 35.1414683)"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142505953",
+  "domain": "http://www.wikidata.org/entity/Q10863476",
+  "back": "http://www.wikidata.org/entity/Q142505953",
+  "coord": "Point(138.843888888 37.757777777)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "三根山藩主",
+  "domainLabel": "三根山藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534026",
+  "domain": "http://www.wikidata.org/entity/Q10863540",
+  "back": "http://www.wikidata.org/entity/Q142534026",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "下野山川藩主",
+  "domainLabel": "下野山川藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534136",
+  "domain": "http://www.wikidata.org/entity/Q10863500",
+  "back": "http://www.wikidata.org/entity/Q142534136",
+  "coord": "Point(140.5314302 36.2820537)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "松川藩主",
+  "domainLabel": "松川藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534309",
+  "domain": "http://www.wikidata.org/entity/Q1040575",
+  "back": "http://www.wikidata.org/entity/Q141694061",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "請西藩主",
+  "domainLabel": "請西藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534309",
+  "domain": "http://www.wikidata.org/entity/Q1040575",
+  "back": "http://www.wikidata.org/entity/Q142534309",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "請西藩主",
+  "domainLabel": "請西藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534313",
+  "domain": "http://www.wikidata.org/entity/Q142534278",
+  "back": "http://www.wikidata.org/entity/Q142534313",
+  "coord": "Point(139.9114131 35.3715221)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "貝淵藩主",
+  "domainLabel": "貝淵藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534353",
+  "domain": "http://www.wikidata.org/entity/Q10863536",
+  "back": "http://www.wikidata.org/entity/Q142534353",
+  "coord": "Point(139.9990425 35.9473026)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "守谷藩主",
+  "domainLabel": "守谷藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534399",
+  "domain": "http://www.wikidata.org/entity/Q10863524",
+  "back": "http://www.wikidata.org/entity/Q142534399",
+  "coord": "Point(139.614669 35.6419486)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "舟戸藩主",
+  "domainLabel": "舟戸藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534431",
+  "domain": "http://www.wikidata.org/entity/Q10863428",
+  "back": "http://www.wikidata.org/entity/Q142534431",
+  "coord": "Point(139.127806111 36.193056111)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "八幡山藩主",
+  "domainLabel": "八幡山藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534473",
+  "domain": "http://www.wikidata.org/entity/Q10863525",
+  "back": "http://www.wikidata.org/entity/Q142534473",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "船形藩主",
+  "domainLabel": "船形藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534504",
+  "domain": "http://www.wikidata.org/entity/Q10863506",
+  "back": "http://www.wikidata.org/entity/Q142534504",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "深見藩主",
+  "domainLabel": "深見藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534541",
+  "domain": "http://www.wikidata.org/entity/Q10863344",
+  "back": "http://www.wikidata.org/entity/Q142534541",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "甲府新田藩主",
+  "domainLabel": "甲府新田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534559",
+  "domain": "http://www.wikidata.org/entity/Q142534525",
+  "back": "http://www.wikidata.org/entity/Q142534559",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "甲府新田藩主",
+  "domainLabel": "甲府新田藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534595",
+  "domain": "http://www.wikidata.org/entity/Q10863550",
+  "back": "http://www.wikidata.org/entity/Q142534595",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "茂木藩主",
+  "domainLabel": "茂木藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q142534626",
+  "domain": "http://www.wikidata.org/entity/Q141732722",
+  "back": "http://www.wikidata.org/entity/Q142534626",
+  "coord": "Point(137.5048131 34.8587297)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "半原藩主",
+  "domainLabel": "半原藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141657998",
+  "domain": "http://www.wikidata.org/entity/Q141654775",
+  "back": "http://www.wikidata.org/entity/Q141657998",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "出羽松山藩主",
+  "domainLabel": "松山藩"
  },
  {
   "pos": "http://www.wikidata.org/entity/Q141661695",
@@ -4034,5 +4174,22 @@
   "p279": "http://www.wikidata.org/entity/Q24887524",
   "posLabel": "左沢藩主",
   "domainLabel": "左沢藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141786187",
+  "domain": "http://www.wikidata.org/entity/Q141786081",
+  "back": "http://www.wikidata.org/entity/Q141786187",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "佐和山藩主",
+  "domainLabel": "佐和山藩"
+ },
+ {
+  "pos": "http://www.wikidata.org/entity/Q141945212",
+  "domain": "http://www.wikidata.org/entity/Q141945147",
+  "back": "http://www.wikidata.org/entity/Q141945212",
+  "coord": "Point(130.5553895 32.9320953)",
+  "p279": "http://www.wikidata.org/entity/Q24887524",
+  "posLabel": "高瀬藩主",
+  "domainLabel": "高瀬藩"
  }
 ]

@@ -1035,11 +1035,29 @@
   "id": "Q10521064",
   "name": "本多正永",
   "wikipedia": "本多正永",
-  "primary_domain": "Q10863454",
+  "primary_domain": "Q10863524",
   "has_tenure": true,
-  "gen_label": "沼田藩3代",
+  "gen_label": "舟戸藩2代・沼田藩3代",
   "flags": [],
   "image": null
+ },
+ {
+  "id": "Q10521158",
+  "name": "本多正重",
+  "wikipedia": "本多正重",
+  "primary_domain": "Q10863524",
+  "has_tenure": true,
+  "gen_label": "舟戸藩1代",
+  "flags": [],
+  "image": {
+   "file": "本多正重.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E5%A4%9A%E6%AD%A3%E9%87%8D.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E6%9C%AC%E5%A4%9A%E6%AD%A3%E9%87%8D.jpg/250px-%E6%9C%AC%E5%A4%9A%E6%AD%A3%E9%87%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q10521209",
@@ -3024,13 +3042,13 @@
   "gen_label": "館林藩1代",
   "flags": [],
   "image": {
-   "file": "Sakakibara Yasumasa.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Sakakibara_Yasumasa.jpg",
-   "license": "Public domain",
-   "license_url": null,
-   "author": "不明。",
+   "file": "Portrait of Sakakibara Yasumasa (Copy)(detail).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sakakibara_Yasumasa_(Copy)(detail).jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Copied by Morita Kametarō",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sakakibara_Yasumasa.jpg/250px-Sakakibara_Yasumasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Portrait_of_Sakakibara_Yasumasa_%28Copy%29%28detail%29.jpg/250px-Portrait_of_Sakakibara_Yasumasa_%28Copy%29%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -3585,15 +3603,7 @@
   "has_tenure": true,
   "gen_label": "関宿藩1代",
   "flags": [],
-  "image": {
-   "file": "Sakabejo3.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Sakabejo3.jpg",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Bariston",
-   "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sakabejo3.jpg/250px-Sakabejo3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
+  "image": null
  },
  {
   "id": "Q10729353",
@@ -3689,7 +3699,7 @@
   "wikipedia": "松平定章",
   "primary_domain": "Q141732887",
   "has_tenure": true,
-  "gen_label": "松山新田藩1代",
+  "gen_label": "Q1417328871代",
   "flags": [],
   "image": null
  },
@@ -3729,7 +3739,7 @@
   "wikipedia": "松平定静",
   "primary_domain": "Q141732887",
   "has_tenure": true,
-  "gen_label": "松山新田藩2代・伊予松山藩10代",
+  "gen_label": "Q1417328872代・伊予松山藩10代",
   "flags": [],
   "image": null
  },
@@ -5610,6 +5620,26 @@
   "image": null
  },
  {
+  "id": "Q10860095",
+  "name": "牧野忠泰",
+  "wikipedia": "牧野忠泰",
+  "primary_domain": "Q10863476",
+  "has_tenure": true,
+  "gen_label": "三根山藩1代",
+  "flags": [
+   "no_father"
+  ],
+  "image": {
+   "file": "Makino Tadahiro.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Makino_Tadahiro.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Makino_Tadahiro.jpg/250px-Makino_Tadahiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ },
+ {
   "id": "Q10860106",
   "name": "牧野忠辰",
   "wikipedia": "牧野忠辰",
@@ -7246,6 +7276,18 @@
   "image": null
  },
  {
+  "id": "Q109921507",
+  "name": "明智頼明",
+  "wikipedia": null,
+  "primary_domain": null,
+  "has_tenure": false,
+  "gen_label": "",
+  "flags": [
+   "no_wikipedia"
+  ],
+  "image": null
+ },
+ {
   "id": "Q109936718",
   "name": "浅野長忠",
   "wikipedia": null,
@@ -8587,7 +8629,7 @@
   "wikipedia": "井伊直定",
   "primary_domain": "Q12626275",
   "has_tenure": true,
-  "gen_label": "彦根新田藩1代・彦根藩9代・彦根藩",
+  "gen_label": "彦根新田藩1代・彦根藩9代・彦根藩11代",
   "flags": [],
   "image": null
  },
@@ -8597,7 +8639,7 @@
   "wikipedia": "井伊直幸",
   "primary_domain": "Q1062225",
   "has_tenure": true,
-  "gen_label": "彦根藩11代",
+  "gen_label": "彦根藩12代",
   "flags": [],
   "image": {
    "file": "Ii Naohide.jpg",
@@ -9628,13 +9670,13 @@
   "gen_label": "",
   "flags": [],
   "image": {
-   "file": "Rokugojohi.JPG",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Rokugojohi.JPG",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Greenland4",
+   "file": "Satake Yoshishige em uma cerimônia das cabeças dos inimigos derrotados, por Konkorō.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Satake_Yoshishige_em_uma_cerim%C3%B4nia_das_cabe%C3%A7as_dos_inimigos_derrotados,_por_Konkor%C5%8D.jpg",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "O trabalho foi feito por Konkorō",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rokugojohi.JPG/250px-Rokugojohi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Satake_Yoshishige_em_uma_cerim%C3%B4nia_das_cabe%C3%A7as_dos_inimigos_derrotados%2C_por_Konkor%C5%8D.jpg/250px-Satake_Yoshishige_em_uma_cerim%C3%B4nia_das_cabe%C3%A7as_dos_inimigos_derrotados%2C_por_Konkor%C5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -11906,13 +11948,13 @@
   "gen_label": "宮津藩1代",
   "flags": [],
   "image": {
-   "file": "Kyogoku Takakazu.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Kyogoku_Takakazu.jpg",
+   "file": "Kyōgoku Takatomo(宮津藩主)b.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ky%C5%8Dgoku_Takatomo(%E5%AE%AE%E6%B4%A5%E8%97%A9%E4%B8%BB)b.jpg",
    "license": "Public domain",
    "license_url": null,
-   "author": "不明。",
+   "author": "Unknown authorUnknown author",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kyogoku_Takakazu.jpg/250px-Kyogoku_Takakazu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ky%C5%8Dgoku_Takatomo%28%E5%AE%AE%E6%B4%A5%E8%97%A9%E4%B8%BB%29b.jpg/250px-Ky%C5%8Dgoku_Takatomo%28%E5%AE%AE%E6%B4%A5%E8%97%A9%E4%B8%BB%29b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -12417,7 +12459,7 @@
  },
  {
   "id": "Q11379598",
-  "name": "伊東長とし",
+  "name": "伊東長𫡰",
   "wikipedia": "伊東長とし",
   "primary_domain": "Q1045052",
   "has_tenure": true,
@@ -14467,7 +14509,15 @@
   "has_tenure": true,
   "gen_label": "吉井藩13代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Yoshii Nobunori and his father Uesugi Narinori.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoshii_Nobunori_and_his_father_Uesugi_Narinori.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Yoshii_Nobunori_and_his_father_Uesugi_Narinori.jpg/250px-Yoshii_Nobunori_and_his_father_Uesugi_Narinori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q11412984",
@@ -14963,9 +15013,9 @@
   "id": "Q11423372",
   "name": "土岐定政",
   "wikipedia": "土岐定政",
-  "primary_domain": null,
-  "has_tenure": false,
-  "gen_label": "",
+  "primary_domain": "Q10863536",
+  "has_tenure": true,
+  "gen_label": "守谷藩1代",
   "flags": [],
   "image": null
  },
@@ -14983,9 +15033,9 @@
   "id": "Q11423374",
   "name": "土岐定義",
   "wikipedia": "土岐定義",
-  "primary_domain": "Q10863415",
+  "primary_domain": "Q10863536",
   "has_tenure": true,
-  "gen_label": "高槻藩2代",
+  "gen_label": "守谷藩2代・高槻藩2代",
   "flags": [],
   "image": null
  },
@@ -15193,6 +15243,18 @@
   "has_tenure": true,
   "gen_label": "菰野藩2代",
   "flags": [],
+  "image": null
+ },
+ {
+  "id": "Q11425381",
+  "name": "坂本重治",
+  "wikipedia": "坂本重治",
+  "primary_domain": "Q10863506",
+  "has_tenure": true,
+  "gen_label": "深見藩1代",
+  "flags": [
+   "no_father"
+  ],
   "image": null
  },
  {
@@ -17058,13 +17120,13 @@
   "gen_label": "大田原藩1代",
   "flags": [],
   "image": {
-   "file": "Ootawara Harukiyo.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Ootawara_Harukiyo.jpg",
+   "file": "Ootawara Sukekiyo.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ootawara_Sukekiyo.jpg",
    "license": "Public domain",
    "license_url": null,
    "author": "Unknown authorUnknown author",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ootawara_Harukiyo.jpg/250px-Ootawara_Harukiyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ootawara_Sukekiyo.jpg/250px-Ootawara_Sukekiyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -17709,7 +17771,7 @@
   "wikipedia": "安部信発",
   "primary_domain": "Q10863332",
   "has_tenure": true,
-  "gen_label": "岡部藩13代・岡部藩",
+  "gen_label": "岡部藩13代・半原藩1代",
   "flags": [],
   "image": null
  },
@@ -19370,6 +19432,18 @@
   "image": null
  },
  {
+  "id": "Q11482626",
+  "name": "平岡道弘",
+  "wikipedia": "平岡道弘",
+  "primary_domain": "Q10863525",
+  "has_tenure": true,
+  "gen_label": "船形藩1代",
+  "flags": [
+   "no_father"
+  ],
+  "image": null
+ },
+ {
   "id": "Q11482629",
   "name": "平岡頼勝",
   "wikipedia": "平岡頼勝",
@@ -19843,7 +19917,7 @@
  },
  {
   "id": "Q11502209",
-  "name": "新庄直ハツ",
+  "name": "新庄直𩑛",
   "wikipedia": "新庄直ハツ",
   "primary_domain": "Q10863296",
   "has_tenure": true,
@@ -23942,6 +24016,38 @@
   "image": null
  },
  {
+  "id": "Q11533047",
+  "name": "林忠交",
+  "wikipedia": "林忠交",
+  "primary_domain": "Q1040575",
+  "has_tenure": true,
+  "gen_label": "請西藩2代",
+  "flags": [],
+  "image": null
+ },
+ {
+  "id": "Q11533049",
+  "name": "林忠旭",
+  "wikipedia": "林忠旭",
+  "primary_domain": "Q142534278",
+  "has_tenure": true,
+  "gen_label": "貝淵藩2代・請西藩1代",
+  "flags": [],
+  "image": null
+ },
+ {
+  "id": "Q11533051",
+  "name": "林忠英",
+  "wikipedia": "林忠英",
+  "primary_domain": "Q142534278",
+  "has_tenure": true,
+  "gen_label": "貝淵藩1代",
+  "flags": [
+   "no_father"
+  ],
+  "image": null
+ },
+ {
   "id": "Q11534364",
   "name": "柳沢保光",
   "wikipedia": "柳沢保光",
@@ -24028,9 +24134,7 @@
   "primary_domain": "Q849395",
   "has_tenure": true,
   "gen_label": "黒川藩5代",
-  "flags": [
-   "no_father"
-  ],
+  "flags": [],
   "image": null
  },
  {
@@ -24078,9 +24182,7 @@
   "primary_domain": "Q849395",
   "has_tenure": true,
   "gen_label": "黒川藩6代",
-  "flags": [
-   "no_father"
-  ],
+  "flags": [],
   "image": null
  },
  {
@@ -24125,9 +24227,9 @@
   "id": "Q11534404",
   "name": "柳沢時睦",
   "wikipedia": "柳沢時睦",
-  "primary_domain": "Q849472",
+  "primary_domain": "Q142534525",
   "has_tenure": true,
-  "gen_label": "三日市藩1代",
+  "gen_label": "甲府新田藩1代・三日市藩1代",
   "flags": [],
   "image": null
  },
@@ -24145,9 +24247,9 @@
   "id": "Q11534415",
   "name": "柳沢経隆",
   "wikipedia": "柳沢経隆",
-  "primary_domain": "Q849395",
+  "primary_domain": "Q10863344",
   "has_tenure": true,
-  "gen_label": "黒川藩1代",
+  "gen_label": "甲府新田藩1代・黒川藩1代",
   "flags": [],
   "image": null
  },
@@ -24180,9 +24282,7 @@
   "primary_domain": "Q849395",
   "has_tenure": true,
   "gen_label": "黒川藩3代",
-  "flags": [
-   "no_father"
-  ],
+  "flags": [],
   "image": null
  },
  {
@@ -26575,7 +26675,7 @@
  },
  {
   "id": "Q11551880",
-  "name": "池田忠雄 (岡山藩主)",
+  "name": "池田忠雄",
   "wikipedia": "池田忠雄",
   "primary_domain": "Q10863277",
   "has_tenure": true,
@@ -27433,7 +27533,7 @@
  },
  {
   "id": "Q11557435",
-  "name": "浅野長賢 (広島新田藩主)",
+  "name": "浅野長賢",
   "wikipedia": "浅野長賢 (広島新田藩主)",
   "primary_domain": "Q109359721",
   "has_tenure": true,
@@ -27935,7 +28035,15 @@
   "has_tenure": true,
   "gen_label": "竜田藩2代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Katagiri Takatoshi O-umajirushi.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Katagiri_Takatoshi_O-umajirushi.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Katagiri_Takatoshi_O-umajirushi.jpg/250px-Katagiri_Takatoshi_O-umajirushi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q11569866",
@@ -27947,7 +28055,15 @@
   "flags": [
    "no_father"
   ],
-  "image": null
+  "image": {
+   "file": "片桐門.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%E7%89%87%E6%A1%90%E9%96%80.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "1m064",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%E7%89%87%E6%A1%90%E9%96%80.jpg/250px-%E7%89%87%E6%A1%90%E9%96%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q11569867",
@@ -27959,7 +28075,15 @@
   "flags": [
    "no_father"
   ],
-  "image": null
+  "image": {
+   "file": "片桐門.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%E7%89%87%E6%A1%90%E9%96%80.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "1m064",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%E7%89%87%E6%A1%90%E9%96%80.jpg/250px-%E7%89%87%E6%A1%90%E9%96%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q11569877",
@@ -28541,7 +28665,15 @@
   "has_tenure": true,
   "gen_label": "松代藩7代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Sanada Yukimichi.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sanada_Yukimichi.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sanada_Yukimichi.jpg/250px-Sanada_Yukimichi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q115852",
@@ -30131,7 +30263,7 @@
   "wikipedia": "細川利永",
   "primary_domain": "Q12168171",
   "has_tenure": true,
-  "gen_label": "肥後新田藩10代",
+  "gen_label": "肥後新田藩10代・高瀬藩1代",
   "flags": [],
   "image": {
    "file": "Hosokawa Toshinaga.jpg",
@@ -30339,7 +30471,15 @@
   "has_tenure": true,
   "gen_label": "谷田部藩1代・谷田部藩",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Hosokawa Okimoto.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hosokawa_Okimoto.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hosokawa_Okimoto.jpg/250px-Hosokawa_Okimoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q11605977",
@@ -30445,7 +30585,7 @@
   "wikipedia": "細川興貫",
   "primary_domain": "Q10863553",
   "has_tenure": true,
-  "gen_label": "谷田部藩9代・谷田部藩",
+  "gen_label": "谷田部藩9代・茂木藩2代",
   "flags": [],
   "image": {
    "file": "Hosokawa Okitsura.jpg",
@@ -32835,9 +32975,9 @@
   "id": "Q11644136",
   "name": "酒井忠挙",
   "wikipedia": "酒井忠挙",
-  "primary_domain": "Q10863486",
+  "primary_domain": "Q10863536",
   "has_tenure": true,
-  "gen_label": "前橋藩5代",
+  "gen_label": "守谷藩5代・前橋藩5代",
   "flags": [],
   "image": {
    "file": "Sakai Tadataka2.jpg",
@@ -32954,9 +33094,7 @@
   "primary_domain": "Q56120902",
   "has_tenure": true,
   "gen_label": "敦賀藩8代・小浜藩17代",
-  "flags": [
-   "no_father"
-  ],
+  "flags": [],
   "image": null
  },
  {
@@ -35183,9 +35321,9 @@
   "id": "Q1315878",
   "name": "山内一豊",
   "wikipedia": "山内一豊",
-  "primary_domain": "Q1189704",
+  "primary_domain": "Q17227786",
   "has_tenure": true,
-  "gen_label": "土佐藩1代",
+  "gen_label": "浦戸藩1代・土佐藩1代",
   "flags": [],
   "image": {
    "file": "Yamauchi-Kazutoyo.jpg",
@@ -35454,6 +35592,18 @@
   "image": null
  },
  {
+  "id": "Q136296059",
+  "name": "天野景隆",
+  "wikipedia": null,
+  "primary_domain": null,
+  "has_tenure": false,
+  "gen_label": "",
+  "flags": [
+   "no_wikipedia"
+  ],
+  "image": null
+ },
+ {
   "id": "Q136533607",
   "name": "石野正直",
   "wikipedia": null,
@@ -35540,13 +35690,13 @@
   "gen_label": "米沢藩1代",
   "flags": [],
   "image": {
-   "file": "Uesugi Kagekatsu Portrait Yonezawa City Uesugi Museum.png",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Uesugi_Kagekatsu_Portrait_Yonezawa_City_Uesugi_Museum.png",
+   "file": "Uesugi Kagekatsu.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Uesugi_Kagekatsu.jpg",
    "license": "Public domain",
    "license_url": null,
    "author": "Unknown authorUnknown author",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Uesugi_Kagekatsu_Portrait_Yonezawa_City_Uesugi_Museum.png/250px-Uesugi_Kagekatsu_Portrait_Yonezawa_City_Uesugi_Museum.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Uesugi_Kagekatsu.jpg/250px-Uesugi_Kagekatsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -37642,18 +37792,6 @@
   "image": null
  },
  {
-  "id": "Q141794049",
-  "name": "Q141794049",
-  "wikipedia": null,
-  "primary_domain": null,
-  "has_tenure": false,
-  "gen_label": "",
-  "flags": [
-   "no_wikipedia"
-  ],
-  "image": null
- },
- {
   "id": "Q141794051",
   "name": "菅沼正貞",
   "wikipedia": null,
@@ -37728,6 +37866,18 @@
  {
   "id": "Q141924102",
   "name": "酒井忠崇",
+  "wikipedia": null,
+  "primary_domain": null,
+  "has_tenure": false,
+  "gen_label": "",
+  "flags": [
+   "no_wikipedia"
+  ],
+  "image": null
+ },
+ {
+  "id": "Q142534942",
+  "name": "柳沢里光",
   "wikipedia": null,
   "primary_domain": null,
   "has_tenure": false,
@@ -37840,13 +37990,13 @@
   "gen_label": "",
   "flags": [],
   "image": {
-   "file": "Oda Nobunaga Portrait Sanpoji Yamagata.png",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Oda_Nobunaga_Portrait_Sanpoji_Yamagata.png",
+   "file": "Odanobunaga.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Odanobunaga.jpg",
    "license": "Public domain",
    "license_url": null,
-   "author": "Unknown authorUnknown author",
+   "author": "狩野宗秀 (Kanō Sōshū, 1551 - 1601)",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oda_Nobunaga_Portrait_Sanpoji_Yamagata.png/250px-Oda_Nobunaga_Portrait_Sanpoji_Yamagata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Odanobunaga.jpg/250px-Odanobunaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -38206,6 +38356,24 @@
   "image": null
  },
  {
+  "id": "Q2412891",
+  "name": "林忠崇",
+  "wikipedia": "林忠崇",
+  "primary_domain": "Q1040575",
+  "has_tenure": true,
+  "gen_label": "請西藩3代",
+  "flags": [],
+  "image": {
+   "file": "Hayashi Tadataka 1868.png",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hayashi_Tadataka_1868.png",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hayashi_Tadataka_1868.png/250px-Hayashi_Tadataka_1868.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ },
+ {
   "id": "Q2439046",
   "name": "徳川宗武",
   "wikipedia": "徳川宗武",
@@ -38287,7 +38455,15 @@
   "has_tenure": true,
   "gen_label": "久居藩12代・津藩11代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Todo Takasawa.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Todo_Takasawa.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Todo_Takasawa.jpg/250px-Todo_Takasawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q26213745",
@@ -38325,7 +38501,15 @@
   "has_tenure": true,
   "gen_label": "津藩5代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Todo Takachika.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Todo_Takachika.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Todo_Takachika.jpg/250px-Todo_Takachika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q26222288",
@@ -38837,7 +39021,15 @@
   "has_tenure": true,
   "gen_label": "徳島藩13代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Hachisuka Narihiro.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hachisuka_Narihiro.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hachisuka_Narihiro.jpg/250px-Hachisuka_Narihiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q3125468",
@@ -39154,13 +39346,13 @@
   "gen_label": "姫路藩3代・鳥取藩3代・岡山藩4代",
   "flags": [],
   "image": {
-   "file": "Ikeda Mitsumasa.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Ikeda_Mitsumasa.jpg",
+   "file": "池田 光政.webp",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%E6%B1%A0%E7%94%B0_%E5%85%89%E6%94%BF.webp",
    "license": "Public domain",
    "license_url": null,
    "author": "Unknown authorUnknown author",
    "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ikeda_Mitsumasa.jpg/250px-Ikeda_Mitsumasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E6%B1%A0%E7%94%B0_%E5%85%89%E6%94%BF.webp/250px-%E6%B1%A0%E7%94%B0_%E5%85%89%E6%94%BF.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -39969,7 +40161,7 @@
   "wikipedia": "滝脇信敏",
   "primary_domain": "Q3034398",
   "has_tenure": true,
-  "gen_label": "小島藩11代・請西藩1代",
+  "gen_label": "小島藩11代・桜井藩1代",
   "flags": [],
   "image": null
  },
@@ -40369,6 +40561,24 @@
    "author": "神奈川県立歴史博物館",
    "display": true,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Inaba_Masanari.JPG/250px-Inaba_Masanari.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ },
+ {
+  "id": "Q4352847",
+  "name": "天野康景",
+  "wikipedia": "天野康景",
+  "primary_domain": "Q10863351",
+  "has_tenure": true,
+  "gen_label": "興国寺藩1代",
+  "flags": [],
+  "image": {
+   "file": "Amano Yasukage.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Amano_Yasukage.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "不明、17世紀半ば",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Amano_Yasukage.jpg/250px-Amano_Yasukage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  {
@@ -41079,9 +41289,9 @@
   "id": "Q5369127",
   "name": "松平家清",
   "wikipedia": "松平家清",
-  "primary_domain": "Q858917",
+  "primary_domain": "Q10863428",
   "has_tenure": true,
-  "gen_label": "三河吉田藩1代",
+  "gen_label": "八幡山藩1代・三河吉田藩1代",
   "flags": [],
   "image": {
    "file": "Matsudaira Iekiyo.jpg",
@@ -41563,15 +41773,7 @@
   "has_tenure": true,
   "gen_label": "佐和山藩2代・彦根藩1代・安中藩1代",
   "flags": [],
-  "image": {
-   "file": "Hikone Castle wp.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Hikone_Castle_wp.jpg",
-   "license": "Public domain",
-   "license_url": null,
-   "author": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
-   "display": true,
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hikone_Castle_wp.jpg/250px-Hikone_Castle_wp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
+  "image": null
  },
  {
   "id": "Q5996119",
@@ -41782,9 +41984,9 @@
   "image": {
    "file": "Arima Toyouji2.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Arima_Toyouji2.jpg",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Forewems",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "unknown",
    "display": true,
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Arima_Toyouji2.jpg/250px-Arima_Toyouji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
@@ -43029,7 +43231,7 @@
   "wikipedia": "松平頼之",
   "primary_domain": "Q910006",
   "has_tenure": true,
-  "gen_label": "守山藩7代",
+  "gen_label": "守山藩7代・松川藩1代",
   "flags": [],
   "image": {
    "file": "Matsudaira Yoriyuki.jpg",
@@ -43721,7 +43923,7 @@
  },
  {
   "id": "Q6788072",
-  "name": "松平忠明 (奥平松平家)",
+  "name": "松平忠明",
   "wikipedia": "松平忠明",
   "primary_domain": "Q10863426",
   "has_tenure": true,
@@ -45218,9 +45420,7 @@
   "primary_domain": "Q3034469",
   "has_tenure": true,
   "gen_label": "岸和田藩18代",
-  "flags": [
-   "no_father"
-  ],
+  "flags": [],
   "image": {
    "file": "Nagamoto Okabe 01.jpg",
    "page_url": "https://commons.wikimedia.org/wiki/File:Nagamoto_Okabe_01.jpg",
@@ -45239,7 +45439,15 @@
   "has_tenure": true,
   "gen_label": "小浜藩14代・小浜藩16代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "酒井忠義.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%E9%85%92%E4%BA%95%E5%BF%A0%E7%BE%A9.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Tanaka Yūbi",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%E9%85%92%E4%BA%95%E5%BF%A0%E7%BE%A9.jpg/250px-%E9%85%92%E4%BA%95%E5%BF%A0%E7%BE%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q7402768",
@@ -45435,7 +45643,7 @@
  },
  {
   "id": "Q7559099",
-  "name": "相馬盛胤 (十五代当主)",
+  "name": "相馬盛胤",
   "wikipedia": "相馬盛胤 (十五代当主)",
   "primary_domain": null,
   "has_tenure": false,
@@ -45453,7 +45661,7 @@
  },
  {
   "id": "Q7559115",
-  "name": "相馬義胤 (十六代当主)",
+  "name": "相馬義胤",
   "wikipedia": "相馬義胤 (十六代当主)",
   "primary_domain": null,
   "has_tenure": false,
@@ -46207,7 +46415,15 @@
   "has_tenure": true,
   "gen_label": "小田原藩1代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Site Where Ōkubo Tadachika Confined.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Site_Where_%C5%8Ckubo_Tadachika_Confined.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "立花左近",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Site_Where_%C5%8Ckubo_Tadachika_Confined.jpg/250px-Site_Where_%C5%8Ckubo_Tadachika_Confined.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q8081572",
@@ -46345,9 +46561,9 @@
   "id": "Q8081728",
   "name": "太田資宗",
   "wikipedia": "太田資宗",
-  "primary_domain": "Q3034512",
+  "primary_domain": "Q10863540",
   "has_tenure": true,
-  "gen_label": "西尾藩4代・浜松藩5代",
+  "gen_label": "下野山川藩1代・西尾藩4代・浜松藩5代",
   "flags": [],
   "image": null
  },
@@ -46397,7 +46613,7 @@
   "wikipedia": "太田資美",
   "primary_domain": "Q3034456",
   "has_tenure": true,
-  "gen_label": "掛川藩26代・松尾藩1代・松尾藩2代",
+  "gen_label": "掛川藩26代・松尾藩1代",
   "flags": [],
   "image": {
    "file": "Oota Sukeyoshi.jpg",
@@ -47833,7 +48049,7 @@
   "id": "Q8514148",
   "name": "遠山政亮",
   "wikipedia": "遠山政亮",
-  "primary_domain": "Q141661613",
+  "primary_domain": "Q12609769",
   "has_tenure": true,
   "gen_label": "湯本藩1代・湯長谷藩1代",
   "flags": [],
@@ -48497,7 +48713,7 @@
  },
  {
   "id": "Q8514509",
-  "name": "佐竹義知 (佐竹義祇の長男)",
+  "name": "佐竹義知",
   "wikipedia": "佐竹義知",
   "primary_domain": "Q141654715",
   "has_tenure": true,
@@ -49589,7 +49805,7 @@
   "wikipedia": "土岐頼行",
   "primary_domain": "Q10863415",
   "has_tenure": true,
-  "gen_label": "高槻藩3代・上山藩4代",
+  "gen_label": "高槻藩3代・守谷藩3代・上山藩4代",
   "flags": [],
   "image": null
  },
@@ -50545,7 +50761,15 @@
   "has_tenure": true,
   "gen_label": "泉藩12代",
   "flags": [],
-  "image": null
+  "image": {
+   "file": "Honnda Tadanobu.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Honnda_Tadanobu.jpg",
+   "license": "Public domain",
+   "license_url": null,
+   "author": "Unknown authorUnknown author",
+   "display": true,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Honnda_Tadanobu.jpg/250px-Honnda_Tadanobu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
  },
  {
   "id": "Q8515481",
@@ -51209,9 +51433,9 @@
   "id": "Q936047",
   "name": "堀田正俊",
   "wikipedia": "堀田正俊",
-  "primary_domain": "Q1004324",
+  "primary_domain": "Q10863536",
   "has_tenure": true,
-  "gen_label": "安中藩5代・古河藩13代",
+  "gen_label": "守谷藩4代・安中藩5代・古河藩13代",
   "flags": [],
   "image": null
  },

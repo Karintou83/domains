@@ -19,6 +19,7 @@
   "Q10729347",
   "Q10859999",
   "Q10860072",
+  "Q10860095",
   "Q11161327",
   "Q11161337",
   "Q11364056",
@@ -43,6 +44,7 @@
   "Q11382702",
   "Q11398747",
   "Q11423550",
+  "Q11425381",
   "Q11427205",
   "Q11427207",
   "Q11427644",
@@ -76,6 +78,7 @@
   "Q11480545",
   "Q11480556",
   "Q11480569",
+  "Q11482626",
   "Q11495562",
   "Q11495569",
   "Q11502209",
@@ -86,11 +89,9 @@
   "Q11522938",
   "Q11530449",
   "Q11530597",
+  "Q11533051",
   "Q11534365",
-  "Q11534376",
-  "Q11534386",
   "Q11534420",
-  "Q11534423",
   "Q11534508",
   "Q11534512",
   "Q11534514",
@@ -111,7 +112,6 @@
   "Q11608282",
   "Q11642019",
   "Q11644092",
-  "Q11644157",
   "Q11670089",
   "Q11670091",
   "Q11670099",
@@ -128,7 +128,6 @@
   "Q6636035",
   "Q6637937",
   "Q6638010",
-  "Q7400591",
   "Q8054929",
   "Q8081567"
  ],
@@ -291,20 +290,14 @@
   },
   {
    "person": "http://www.wikidata.org/entity/Q11670105",
-   "other": "http://www.wikidata.org/entity/Q11670096",
-   "otherLabel": "高木正弼",
-   "rel": "http://www.wikidata.org/entity/Q20746725"
-  },
-  {
-   "person": "http://www.wikidata.org/entity/Q11670105",
    "other": "http://www.wikidata.org/entity/Q11670088",
    "otherLabel": "高木正剛",
    "rel": "http://www.wikidata.org/entity/Q20746742"
   },
   {
-   "person": "http://www.wikidata.org/entity/Q11670091",
-   "other": "http://www.wikidata.org/entity/Q11670101",
-   "otherLabel": "高木正明",
+   "person": "http://www.wikidata.org/entity/Q11670105",
+   "other": "http://www.wikidata.org/entity/Q11670096",
+   "otherLabel": "高木正弼",
    "rel": "http://www.wikidata.org/entity/Q20746725"
   },
   {
@@ -312,6 +305,12 @@
    "other": "http://www.wikidata.org/entity/Q11670089",
    "otherLabel": "高木正善",
    "rel": "http://www.wikidata.org/entity/Q20746742"
+  },
+  {
+   "person": "http://www.wikidata.org/entity/Q11670091",
+   "other": "http://www.wikidata.org/entity/Q11670101",
+   "otherLabel": "高木正明",
+   "rel": "http://www.wikidata.org/entity/Q20746725"
   },
   {
    "person": "http://www.wikidata.org/entity/Q11670089",
@@ -339,15 +338,15 @@
   },
   {
    "person": "http://www.wikidata.org/entity/Q11549810",
-   "other": "http://www.wikidata.org/entity/Q11549816",
-   "otherLabel": "永井直輝",
-   "rel": "http://www.wikidata.org/entity/Q20746725"
-  },
-  {
-   "person": "http://www.wikidata.org/entity/Q11549810",
    "other": "http://www.wikidata.org/entity/Q11549813",
    "otherLabel": "永井直諒",
    "rel": "http://www.wikidata.org/entity/Q20746742"
+  },
+  {
+   "person": "http://www.wikidata.org/entity/Q11549810",
+   "other": "http://www.wikidata.org/entity/Q11549816",
+   "otherLabel": "永井直輝",
+   "rel": "http://www.wikidata.org/entity/Q20746725"
   }
  ]
 }

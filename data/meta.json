@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-12T15:48:09+00:00",
+ "generated_at": "2026-12-12T16:27:40+00:00",
  "source": "Wikidata (CC0). 日本語版Wikipediaへのリンクを出典として残す",
  "counts": {
-  "domains": 496,
-  "lords": 4256,
-  "tenures": 4060,
-  "relations": 3784,
-  "rulers": 3417,
+  "domains": 513,
+  "lords": 4267,
+  "tenures": 4082,
+  "relations": 3794,
+  "rulers": 3427,
   "warnings": {
-   "warn": 345,
-   "info": 247
+   "warn": 341,
+   "info": 241
   }
  },
  "regions": [
@@ -24,24 +24,24 @@
  ],
  "by_region": {
   "北海道・東北": {
-   "domains": 53,
+   "domains": 52,
    "lords": 407,
-   "tenures": 433
+   "tenures": 432
   },
   "関東": {
-   "domains": 132,
-   "lords": 836,
-   "tenures": 948
+   "domains": 142,
+   "lords": 850,
+   "tenures": 963
   },
   "北陸": {
-   "domains": 36,
-   "lords": 271,
-   "tenures": 286
+   "domains": 37,
+   "lords": 272,
+   "tenures": 287
   },
   "東海・甲信": {
-   "domains": 74,
-   "lords": 512,
-   "tenures": 554
+   "domains": 76,
+   "lords": 514,
+   "tenures": 556
   },
   "近畿": {
    "domains": 88,
@@ -55,31 +55,31 @@
   },
   "四国": {
    "domains": 13,
-   "lords": 133,
-   "tenures": 137
+   "lords": 132,
+   "tenures": 136
   },
   "九州": {
-   "domains": 41,
+   "domains": 42,
    "lords": 448,
-   "tenures": 458
+   "tenures": 459
   },
   "unknown": {
-   "domains": 24,
-   "lords": 111,
-   "tenures": 111
+   "domains": 28,
+   "lords": 116,
+   "tenures": 116
   }
  },
  "province_source": {
-  "wikidata_direct": 394,
-  "none": 24,
+  "wikidata_direct": 408,
+  "config": 41,
   "wikidata_p131": 29,
-  "config": 42,
+  "none": 28,
   "config_district": 7
  },
  "p1038_skipped_non_adoption": {
   "Q12160962": 5,
   "Q4994791": 1,
-  "Q9238344": 10,
+  "Q9238344": 11,
   "Q20746702": 1,
   "Q2914212": 1,
   "Q19756330": 1,
@@ -87,20 +87,20 @@
   "Q76557": 4,
   "Q11666901": 14,
   "Q15224724": 6,
-  "Q3752578": 22,
+  "Q3752578": 23,
   "Q13204680": 14,
   "Q3238556": 1,
   "Q180472": 3,
   "Q10291472": 4,
   "Q3972282": 1,
   "Q15657883": 2,
+  "Q11921506": 2,
   "Q31819505": 1,
   "Q2096646": 1,
-  "Q402152": 2,
   "Q183905": 1,
+  "Q402152": 2,
   "Q13184390": 1,
-  "Q167918": 2,
-  "Q11921506": 1
+  "Q167918": 2
  },
  "p1039_roles": {
   "Q10291472": {
@@ -236,16 +236,16 @@
  "excluded": {
   "female": 0,
   "parent_gender_unknown": 1,
-  "adoption_edges": 1052
+  "adoption_edges": 1055
  },
  "include_adoption": "roots",
  "adoption_roots": {
-  "roots": 525,
+  "roots": 524,
   "edges": 11,
   "roots_connected": 11,
   "skipped_cycle": 0
  },
  "ancestor_generations": 8,
  "ancestor_keep_generations": 2,
- "ancestors_pruned": 238
+ "ancestors_pruned": 237
 }

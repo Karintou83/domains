@@ -91,6 +91,7 @@
   "Q10520501",
   "Q10520801",
   "Q10521064",
+  "Q10521158",
   "Q10521209",
   "Q10521342",
   "Q10521388",
@@ -510,6 +511,7 @@
   "Q10860091",
   "Q10860092",
   "Q10860093",
+  "Q10860095",
   "Q10860106",
   "Q10860109",
   "Q10860112",
@@ -1417,6 +1419,7 @@
   "Q11423549",
   "Q11423550",
   "Q11423551",
+  "Q11425381",
   "Q1142657",
   "Q11427205",
   "Q11427207",
@@ -1781,6 +1784,7 @@
   "Q11480569",
   "Q11480570",
   "Q11480571",
+  "Q11482626",
   "Q11482629",
   "Q11482630",
   "Q11483744",
@@ -2200,6 +2204,9 @@
   "Q11532531",
   "Q11532532",
   "Q11532533",
+  "Q11533047",
+  "Q11533049",
+  "Q11533051",
   "Q11534364",
   "Q11534365",
   "Q11534368",
@@ -3240,6 +3247,7 @@
   "Q135679000",
   "Q136213135",
   "Q136263991",
+  "Q136296059",
   "Q136433874",
   "Q136533607",
   "Q136535523",
@@ -3427,7 +3435,6 @@
   "Q141794044",
   "Q141794045",
   "Q141794047",
-  "Q141794049",
   "Q141794051",
   "Q141794053",
   "Q141794056",
@@ -3435,6 +3442,7 @@
   "Q141794650",
   "Q141924039",
   "Q141924102",
+  "Q142534942",
   "Q15839246",
   "Q15934258",
   "Q1616582",
@@ -3487,6 +3495,7 @@
   "Q239170",
   "Q23986622",
   "Q2405649",
+  "Q2412891",
   "Q2439046",
   "Q2478488",
   "Q248381",
@@ -3652,6 +3661,7 @@
   "Q4346047",
   "Q4352480",
   "Q4352518",
+  "Q4352847",
   "Q4352879",
   "Q437518",
   "Q4389583",
@@ -4582,6 +4592,10 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsura%20Takanobu%2816th%29cr.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q10521158",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%AC%E5%A4%9A%E6%AD%A3%E9%87%8D.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q10521505",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Honda%20Yasutomo.jpg"
   },
@@ -4711,7 +4725,7 @@
   },
   {
    "item": "http://www.wikidata.org/entity/Q1062738",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakakibara%20Yasumasa.jpg"
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sakakibara%20Yasumasa%20%28Copy%29%28detail%29.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q1065113",
@@ -4768,10 +4782,6 @@
   {
    "item": "http://www.wikidata.org/entity/Q10729337",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsudaira%20Katsushige.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q10729352",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakabejo3.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q10729366",
@@ -4860,6 +4870,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q10860092",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Makino%20Tadanari.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q10860095",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Makino%20Tadahiro.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q10860134",
@@ -5119,15 +5133,11 @@
   },
   {
    "item": "http://www.wikidata.org/entity/Q1133798",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Rokugojohi.JPG"
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Satake%20Yoshishige%20em%20uma%20cerim%C3%B4nia%20das%20cabe%C3%A7as%20dos%20inimigos%20derrotados%2C%20por%20Konkor%C5%8D.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q1135700",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Tadanaga.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1136186",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Yoshinao.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11246183",
@@ -5156,6 +5166,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q11356597",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Miura%20Takatugu.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1136186",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Yoshinao.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11364059",
@@ -5307,7 +5321,7 @@
   },
   {
    "item": "http://www.wikidata.org/entity/Q11374482",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyogoku%20Takakazu.jpg"
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ky%C5%8Dgoku%20Takatomo%28%E5%AE%AE%E6%B4%A5%E8%97%A9%E4%B8%BB%29b.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11374483",
@@ -5470,6 +5484,10 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kitabatake%20Akiyoshi.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q11412577",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yoshii%20Nobunori%20and%20his%20father%20Uesugi%20Narinori.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q11413054",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kikkawa%20Tsunetake.jpg"
   },
@@ -5607,7 +5625,7 @@
   },
   {
    "item": "http://www.wikidata.org/entity/Q11437893",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ootawara%20Harukiyo.jpg"
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ootawara%20Sukekiyo.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11439883",
@@ -6282,12 +6300,24 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mizoguchi%20Shigekatsu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q11569883",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E7%89%87%E6%A1%90%E7%9F%B3%E5%B7%9E%E5%83%8F%20%282%29.jpg"
+   "item": "http://www.wikidata.org/entity/Q11569852",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Katagiri%20Takatoshi%20O-umajirushi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q11569866",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E7%89%87%E6%A1%90%E9%96%80.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q11569867",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E7%89%87%E6%A1%90%E9%96%80.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q115852",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Date%20Tadamune.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q11569883",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E7%89%87%E6%A1%90%E7%9F%B3%E5%B7%9E%E5%83%8F%20%282%29.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11574929",
@@ -6320,6 +6350,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q11583389",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sanada%20Yukimoto.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q11583392",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sanada%20Yukimichi.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11586320",
@@ -6440,6 +6474,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q11605971",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hosokawa%20Tsunatoshi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q11605976",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hosokawa%20Okimoto.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q11605979",
@@ -6662,26 +6700,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Seki%20Nagaharu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q1185372",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Shimazu%20Tadatsune.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1186742",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maeda%20Toshinaga.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1188498",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mizuno%20Tadamasa01.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1194899",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%8A%E6%9D%89%E9%B7%B9%E5%B1%B1.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1194944",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Mitsukuni.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q11661619",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aoki%20Kazushige.jpg"
   },
@@ -6754,6 +6772,26 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ry%C5%ABz%C5%8Dji%20Takahusa.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q1185372",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Shimazu%20Tadatsune.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1186742",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Maeda%20Toshinaga.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1188498",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mizuno%20Tadamasa01.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1194899",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%8A%E6%9D%89%E9%B7%B9%E5%B1%B1.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1194944",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Mitsukuni.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q1194978",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Wakisaka%20Yasuharu.jpg"
   },
@@ -6814,14 +6852,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Uesugi%20Kagekatsu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q1376605",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Uesugi%20Kagekatsu%20Portrait%20Yonezawa%20City%20Uesugi%20Museum.png"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1377984",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Takatora%20imabari%20japan.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q1377984",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Toudou%20Takatora.jpg"
   },
@@ -6834,24 +6864,8 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yamauchi%20Toyomasa.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q1616582",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hosokawa%20Mitsunao.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1631219",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hotta%20Masamori.png"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q1631220",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hotta%20Masanobu.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q171411",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Odanobunaga.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q171411",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Oda%20Nobunaga%20Portrait%20Sanpoji%20Yamagata.png"
   },
   {
    "item": "http://www.wikidata.org/entity/Q171977",
@@ -6882,8 +6896,16 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nabeshima%20Naoharu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q287657",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/1867%20Osaka%20Yoshinobu%20Tokugawa.jpg"
+   "item": "http://www.wikidata.org/entity/Q1616582",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hosokawa%20Mitsunao.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1631219",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hotta%20Masamori.png"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1631220",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hotta%20Masanobu.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q1882775",
@@ -6900,6 +6922,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q2367308",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Shimazu%20Takahisa.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2412891",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hayashi%20Tadataka%201868.png"
   },
   {
    "item": "http://www.wikidata.org/entity/Q2439046",
@@ -6934,14 +6960,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Asano%20Naganao.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q2866316",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naganori%20Asano.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q2900560",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagahide2.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q17192875",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ikeda%20Tsunetoshi.jpg"
   },
@@ -6950,8 +6968,16 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsura%20Takanobu%2817th%29.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q26213743",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Todo%20Takasawa.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q26222261",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Todo%20Takahisa.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q26222264",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Todo%20Takachika.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q26222288",
@@ -6964,6 +6990,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q28131624",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ikeda%20Tsugumasa.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q287657",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/1867%20Osaka%20Yoshinobu%20Tokugawa.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q301167",
@@ -7014,6 +7044,14 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Ieshige.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q2866316",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naganori%20Asano.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2900560",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagahide2.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q2975848",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mizuno%20Tadakuni.jpg"
   },
@@ -7048,6 +7086,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q3125463",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hachisuka%20Muneteru.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3125466",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hachisuka%20Narihiro.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q3125468",
@@ -7103,7 +7145,7 @@
   },
   {
    "item": "http://www.wikidata.org/entity/Q3148401",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ikeda%20Mitsumasa.jpg"
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E6%B1%A0%E7%94%B0%20%E5%85%89%E6%94%BF.webp"
   },
   {
    "item": "http://www.wikidata.org/entity/Q3148404",
@@ -7182,30 +7224,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Honda%20Tadamoto.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q3331290",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuse%20Hirochika%20%E4%B9%85%E4%B8%96%E5%BA%83%E5%91%A8.png"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q3331296",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Masayoshi%20And%20his%20wife.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q3334056",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mouri%20Hidenari.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q3334677",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nabeshima%20Naomasa.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q3335052",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nagai%20Naotsune.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q3335053",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nagai%20Naohiro.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q336383",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tokugawa%20Iesada.jpg"
   },
@@ -7256,6 +7274,30 @@
   {
    "item": "http://www.wikidata.org/entity/Q467417",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait-Honda-Tadakatsu.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3331290",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuse%20Hirochika%20%E4%B9%85%E4%B8%96%E5%BA%83%E5%91%A8.png"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3331296",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Masayoshi%20And%20his%20wife.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3334056",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Mouri%20Hidenari.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3334677",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nabeshima%20Naomasa.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3335052",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nagai%20Naotsune.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3335053",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nagai%20Naohiro.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q3335080",
@@ -7342,6 +7384,10 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Masanari.JPG"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q4352847",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Amano%20Yasukage.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q4666449",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/AbeTadaaki.jpg"
   },
@@ -7356,26 +7402,6 @@
   {
    "item": "http://www.wikidata.org/entity/Q4761546",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%AE%89%E6%9D%B1%20%E6%84%9B%E5%AD%A3.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q4778829",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aoyama%20Munetoshi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q4778838",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aoyama%20Tadatoshi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q4790672",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arima%20Naozumi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q4803532",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/ASANO%20Nagakoto.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q4805073",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ashikaga%20Mochijuji%20color.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q521070",
@@ -7402,8 +7428,24 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyogoku%20takatsugu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q606867",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arima%20Toyouji2.jpg"
+   "item": "http://www.wikidata.org/entity/Q4778829",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aoyama%20Munetoshi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4778838",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Aoyama%20Tadatoshi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4790672",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arima%20Naozumi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4803532",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/ASANO%20Nagakoto.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4805073",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ashikaga%20Mochijuji%20color.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q5227519",
@@ -7522,10 +7564,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kinoshita%20Iesada.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q5994900",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hikone%20Castle%20wp.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q5996119",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ikoma%20Takatoshi.jpg"
   },
@@ -7542,20 +7580,12 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Masanori.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q6013303",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Masayoshi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q6013318",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Yoshimichi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q6036674",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%95%E4%B8%8A%E6%AD%A3%E7%9B%B4.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q55525342",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Itakura%20Yoshishige.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q606867",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Arima%20Toyouji2.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q610933",
@@ -7572,6 +7602,18 @@
   {
    "item": "http://www.wikidata.org/entity/Q656135",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Shimazu%20Hisamitsu%20%E5%B3%B6%E6%B4%A5%E4%B9%85%E5%85%89.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6013303",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Masayoshi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6013318",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Inaba%20Yoshimichi.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6036674",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%95%E4%B8%8A%E6%AD%A3%E7%9B%B4.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q6092510",
@@ -7754,10 +7796,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsudaira%20Tadaaki.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q705147",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nabeshima%20Naoyoshi.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q6788127",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Matsumae-Takahiro-1864.jpg"
   },
@@ -7878,20 +7916,8 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nishio%20Tadaatsu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q7041862",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagakuni.JPG"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q7041864",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagahiro.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q7041869",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagatomi-2.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q7079838",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ogasawara%20Tadanobu.jpg"
+   "item": "http://www.wikidata.org/entity/Q705147",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nabeshima%20Naoyoshi.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q711001",
@@ -7914,8 +7940,20 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Itakura%20Katsushige.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q798628",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Doi%20Toshitsura.jpg"
+   "item": "http://www.wikidata.org/entity/Q7041862",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagakuni.JPG"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7041864",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagahiro.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7041869",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagatomi-2.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7079838",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ogasawara%20Tadanobu.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q7079842",
@@ -7964,6 +8002,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q7400591",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Nagamoto%20Okabe%2001.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7402766",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E9%85%92%E4%BA%95%E5%BF%A0%E7%BE%A9.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q7402768",
@@ -8074,24 +8116,8 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tsugaru%20Yukitsugu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q8010346",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naito%20Ienaga%20and%20his%20wife.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q8012956",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Masakoto%20Abe.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q8012981",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Masakiyo.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q8013051",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%B3%B6%E6%B4%A5%E9%87%8D%E8%B1%AA.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q8013088",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagaakira.jpg"
+   "item": "http://www.wikidata.org/entity/Q798628",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Doi%20Toshitsura.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q837166",
@@ -8100,10 +8126,6 @@
   {
    "item": "http://www.wikidata.org/entity/Q837231",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Prince%20Sanehito.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q837236",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hoshina%20Masayuki.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q837236",
@@ -8190,12 +8212,24 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yanagisawa%20Yoshiyasu.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q847002",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Satake%20Yoshiatsu.jpg"
+   "item": "http://www.wikidata.org/entity/Q8010346",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naito%20Ienaga%20and%20his%20wife.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q849070",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hiraiwa%20Chikayoshi.jpg"
+   "item": "http://www.wikidata.org/entity/Q8012956",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Masakoto%20Abe.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8012981",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Masakiyo.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8013051",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%B3%B6%E6%B4%A5%E9%87%8D%E8%B1%AA.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8013088",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagaakira.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q8014919",
@@ -8204,6 +8238,10 @@
   {
    "item": "http://www.wikidata.org/entity/Q8054928",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yonekura%20Masakoto.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8081570",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Site%20Where%20%C5%8Ckubo%20Tadachika%20Confined.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q8081574",
@@ -8248,6 +8286,14 @@
   {
    "item": "http://www.wikidata.org/entity/Q8190896",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Uwajima%20Date%20Togakuji%20Cemetery%2003.JPG"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q847002",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Satake%20Yoshiatsu.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q849070",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Hiraiwa%20Chikayoshi.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q8513830",
@@ -8562,14 +8608,6 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakai%20Tadamichi.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q8515243",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakai%20Tadazumi.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q8515268",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakakibara%20Tadatsugu.jpg"
-  },
-  {
    "item": "http://www.wikidata.org/entity/Q851776",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Uesugi%20Narinori.jpg"
   },
@@ -8598,40 +8636,12 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Date%20Munenari%20%28coloured%29.jpeg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q869401",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Okubo%20Tadayo.jpg"
+   "item": "http://www.wikidata.org/entity/Q8515243",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakai%20Tadazumi.jpg"
   },
   {
-   "item": "http://www.wikidata.org/entity/Q873166",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ishikawa%20Kazumasa%20in%20Nagashino.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q877175",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naotaka%20Ii.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q906580",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gam%C5%8D%20Ujisato%20%28Saik%C5%8Dji%20Nishiazu%29.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q907019",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Kuroda%20Yoshitaka2.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q907019",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yoshitaka%20Kuroda.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q907127",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E9%95%B7%E6%99%82.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q909029",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tugaru%20Tamenobu.jpg"
-  },
-  {
-   "item": "http://www.wikidata.org/entity/Q909763",
-   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagashige.jpg"
+   "item": "http://www.wikidata.org/entity/Q8515268",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Sakakibara%20Tadatsugu.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q8515291",
@@ -8658,12 +8668,48 @@
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Itakura%20Katsusato.jpg"
   },
   {
+   "item": "http://www.wikidata.org/entity/Q8515475",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Honnda%20Tadanobu.jpg"
+  },
+  {
    "item": "http://www.wikidata.org/entity/Q8515516",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Honnda%20Tadatoshi.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q8515901",
    "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Souma%20Takatane.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q869401",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Okubo%20Tadayo.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q873166",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Ishikawa%20Kazumasa%20in%20Nagashino.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q877175",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Naotaka%20Ii.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q906580",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Gam%C5%8D%20Ujisato%20%28Saik%C5%8Dji%20Nishiazu%29.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q907019",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Yoshitaka%20Kuroda.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q907127",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E9%95%B7%E6%99%82.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q909029",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Tugaru%20Tamenobu.jpg"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q909763",
+   "img": "http://commons.wikimedia.org/wiki/Special:FilePath/Niwa%20Nagashige.jpg"
   },
   {
    "item": "http://www.wikidata.org/entity/Q910241",
